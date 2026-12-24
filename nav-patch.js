@@ -6,7 +6,7 @@
     { label: 'Portföy', href: '/product' },
     { label: 'Mobil Uygulama Hizmetleri', href: '/ajans' },
     { label: 'Sağlık Sektörü Çözümleri', href: '/saglik' },
-    { label: 'Araç Kiralama ve Lojistik', href: '/lojistik' },
+    { label: 'Üretici ve Toptancı Çözümleri', href: '/firma-uygulamasi' },
     { label: 'E-ticaret', href: '/eticaret' }
   ];
 
