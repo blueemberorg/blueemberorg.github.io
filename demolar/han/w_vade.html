@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head><meta charset="utf-8"/><meta name="robots" content="noindex"><link rel="stylesheet" href="../f/f.css"><style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.left-0{left:0}.left-3\.5{left:.875rem}.left-72{left:18rem}.right-0{right:0}.right-2{right:.5rem}.top-0{top:0}.top-1\/2{top:50%}.top-2{top:.5rem}.z-40{z-index:40}.z-50{z-index:50}.ml-1{margin-left:.25rem}.mt-1{margin-top:.25rem}.mt-space-md{margin-top:1rem}.mt-space-sm{margin-top:.5rem}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-20{height:5rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-72{width:18rem}.w-9{width:2.25rem}.w-auto{width:auto}.w-full{width:100%}.w-px{width:1px}.min-w-0{min-width:0}.max-w-\[92\%\]{max-width:92%}.max-w-lg{max-width:32rem}.flex-1{flex:1 1 0%}.border-collapse{border-collapse:collapse}.-translate-y-1\/2{--tw-translate-y:-50%}.-translate-y-1\/2,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes ping{75%,to{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0,0,.2,1) infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}@keyframes spin{to{transform:rotate(1turn)}}.animate-spin{animation:spin 1s linear infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-gutter{gap:1.25rem}.gap-space-lg{gap:1.5rem}.gap-space-md{gap:1rem}.gap-space-sm{gap:.5rem}.gap-space-xs{gap:.25rem}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-surface-container-high\/40>:not([hidden])~:not([hidden]){border-color:rgba(222,233,252,.4)}.self-start{align-self:flex-start}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.125rem}.rounded-full{border-radius:.75rem}.rounded-lg{border-radius:.25rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.5rem}.rounded-tl-none{border-top-left-radius:0}.bg-error-container{--tw-bg-opacity:1;background-color:rgb(255 218 214/var(--tw-bg-opacity,1))}.bg-error-container\/40{background-color:hsla(6,100%,92%,.4)}.bg-on-primary\/20{background-color:hsla(0,0%,100%,.2)}.bg-outline{--tw-bg-opacity:1;background-color:rgb(144 112 105/var(--tw-bg-opacity,1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(181 29 4/var(--tw-bg-opacity,1))}.bg-primary-container{--tw-bg-opacity:1;background-color:rgb(217 56 30/var(--tw-bg-opacity,1))}.bg-secondary{--tw-bg-opacity:1;background-color:rgb(0 110 45/var(--tw-bg-opacity,1))}.bg-secondary-container{--tw-bg-opacity:1;background-color:rgb(124 249 148/var(--tw-bg-opacity,1))}.bg-secondary-container\/40{background-color:rgba(124,249,148,.4)}.bg-secondary-container\/60{background-color:rgba(124,249,148,.6)}.bg-secondary-fixed-dim{--tw-bg-opacity:1;background-color:rgb(98 223 125/var(--tw-bg-opacity,1))}.bg-surface{--tw-bg-opacity:1;background-color:rgb(248 249 255/var(--tw-bg-opacity,1))}.bg-surface-container{--tw-bg-opacity:1;background-color:rgb(230 238 255/var(--tw-bg-opacity,1))}.bg-surface-container-high{--tw-bg-opacity:1;background-color:rgb(222 233 252/var(--tw-bg-opacity,1))}.bg-surface-container-highest{--tw-bg-opacity:1;background-color:rgb(217 227 246/var(--tw-bg-opacity,1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(239 244 255/var(--tw-bg-opacity,1))}.bg-surface-container-low\/70{background-color:rgba(239,244,255,.7)}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-surface-container-lowest\/80{background-color:hsla(0,0%,100%,.8)}.bg-surface-container-lowest\/95{background-color:hsla(0,0%,100%,.95)}.bg-tertiary{--tw-bg-opacity:1;background-color:rgb(163 57 0/var(--tw-bg-opacity,1))}.bg-tertiary-container{--tw-bg-opacity:1;background-color:rgb(204 73 0/var(--tw-bg-opacity,1))}.bg-tertiary-fixed{--tw-bg-opacity:1;background-color:rgb(255 219 206/var(--tw-bg-opacity,1))}.bg-tertiary-fixed\/10{background-color:rgba(255,219,206,.1)}.bg-tertiary-fixed\/40{background-color:rgba(255,219,206,.4)}.bg-tertiary-fixed\/60{background-color:rgba(255,219,206,.6)}.bg-white\/20{background-color:hsla(0,0%,100%,.2)}.object-contain{-o-object-fit:contain;object-fit:contain}.object-cover{-o-object-fit:cover;object-fit:cover}.p-2{padding:.5rem}.p-3\.5{padding:.875rem}.p-space-lg{padding:1.5rem}.p-space-md{padding:1rem}.p-space-sm{padding:.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-space-lg{padding-left:1.5rem;padding-right:1.5rem}.px-space-md{padding-left:1rem;padding-right:1rem}.px-space-sm{padding-left:.5rem;padding-right:.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-space-lg{padding-top:1.5rem;padding-bottom:1.5rem}.py-space-md{padding-top:1rem;padding-bottom:1rem}.py-space-sm{padding-top:.5rem;padding-bottom:.5rem}.py-space-xs{padding-top:.25rem;padding-bottom:.25rem}.pl-11{padding-left:2.75rem}.pl-72{padding-left:18rem}.pl-space-xs{padding-left:.25rem}.pr-4{padding-right:1rem}.pt-20{padding-top:5rem}.pt-space-sm{padding-top:.5rem}.pt-space-xs{padding-top:.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-body-md,.font-body-sm,.font-data-mono,.font-headline-sm,.font-headline-xl,.font-label-lg,.font-label-md,.font-label-sm{font-family:Plus Jakarta Sans}.text-\[14px\]{font-size:14px}.text-\[15px\]{font-size:15px}.text-\[16px\]{font-size:16px}.text-\[18px\]{font-size:18px}.text-\[20px\]{font-size:20px}.text-\[22px\]{font-size:22px}.text-\[24px\]{font-size:24px}.text-\[28px\]{font-size:28px}.text-body-md{font-size:14px;line-height:20px;font-weight:400}.text-body-sm{font-size:13px;line-height:18px;font-weight:400}.text-data-mono{font-size:14px;line-height:20px;font-weight:600}.text-headline-sm{font-size:18px;line-height:24px;font-weight:600}.text-headline-xl{font-size:32px;line-height:40px;font-weight:800}.text-label-lg{font-size:14px;line-height:20px;font-weight:600}.text-label-md{font-size:12px;line-height:16px;font-weight:600}.text-label-sm{font-size:11px;line-height:14px;font-weight:700}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-on-error-container{--tw-text-opacity:1;color:rgb(147 0 10/var(--tw-text-opacity,1))}.text-on-primary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-on-primary-container{--tw-text-opacity:1;color:rgb(255 252 255/var(--tw-text-opacity,1))}.text-on-secondary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-on-secondary-container{--tw-text-opacity:1;color:rgb(0 114 48/var(--tw-text-opacity,1))}.text-on-surface{--tw-text-opacity:1;color:rgb(18 28 42/var(--tw-text-opacity,1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(91 64 59/var(--tw-text-opacity,1))}.text-on-tertiary-fixed{--tw-text-opacity:1;color:rgb(55 14 0/var(--tw-text-opacity,1))}.text-outline{--tw-text-opacity:1;color:rgb(144 112 105/var(--tw-text-opacity,1))}.text-primary{--tw-text-opacity:1;color:rgb(181 29 4/var(--tw-text-opacity,1))}.text-secondary{--tw-text-opacity:1;color:rgb(0 110 45/var(--tw-text-opacity,1))}.text-tertiary{--tw-text-opacity:1;color:rgb(163 57 0/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-white\/80{color:hsla(0,0%,100%,.8)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-70{opacity:.7}.opacity-75{opacity:.75}.shadow-\[0_1px_8px_rgba\(0\2c 0\2c 0\2c 0\.04\)\]{--tw-shadow:0 1px 8px rgba(0,0,0,.04);--tw-shadow-colored:0 1px 8px var(--tw-shadow-color)}.shadow-\[0_1px_8px_rgba\(0\2c 0\2c 0\2c 0\.04\)\],.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.outline{outline-style:solid}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.placeholder\:text-on-surface-variant::-moz-placeholder{--tw-text-opacity:1;color:rgb(91 64 59/var(--tw-text-opacity,1))}.placeholder\:text-on-surface-variant::placeholder{--tw-text-opacity:1;color:rgb(91 64 59/var(--tw-text-opacity,1))}.after\:absolute:after{content:var(--tw-content);position:absolute}.after\:left-\[2px\]:after{content:var(--tw-content);left:2px}.after\:top-\[2px\]:after{content:var(--tw-content);top:2px}.after\:h-5:after{content:var(--tw-content);height:1.25rem}.after\:w-5:after{content:var(--tw-content);width:1.25rem}.after\:rounded-full:after{content:var(--tw-content);border-radius:.75rem}.after\:bg-surface-container-lowest:after{content:var(--tw-content);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.after\:transition-all:after{content:var(--tw-content);transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.after\:content-\[\'\'\]:after{--tw-content:"";content:var(--tw-content)}.hover\:bg-on-secondary-container:hover{--tw-bg-opacity:1;background-color:rgb(0 114 48/var(--tw-bg-opacity,1))}.hover\:bg-primary-container:hover{--tw-bg-opacity:1;background-color:rgb(217 56 30/var(--tw-bg-opacity,1))}.hover\:bg-surface-container:hover{--tw-bg-opacity:1;background-color:rgb(230 238 255/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-low:hover{--tw-bg-opacity:1;background-color:rgb(239 244 255/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-low\/50:hover{background-color:rgba(239,244,255,.5)}.hover\:bg-surface-variant:hover{--tw-bg-opacity:1;background-color:rgb(217 227 246/var(--tw-bg-opacity,1))}.hover\:text-on-surface:hover{--tw-text-opacity:1;color:rgb(18 28 42/var(--tw-text-opacity,1))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(181 29 4/var(--tw-text-opacity,1))}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.focus\:bg-surface-container-lowest:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-primary:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(181 29 4/var(--tw-ring-opacity,1))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.peer:checked~.peer-checked\:bg-secondary{--tw-bg-opacity:1;background-color:rgb(0 110 45/var(--tw-bg-opacity,1))}.peer:checked~.peer-checked\:after\:translate-x-full:after{content:var(--tw-content);--tw-translate-x:100%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.peer:checked~.peer-checked\:after\:border-white:after{content:var(--tw-content);--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.peer:focus~.peer-focus\:outline-none{outline:2px solid transparent;outline-offset:2px}@media (min-width:640px){.sm\:flex{display:flex}.sm\:flex-row{flex-direction:row}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1024px){.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}}@media (min-width:1280px){.xl\:flex{display:flex}.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (min-width:1536px){.\32xl\:col-span-3{grid-column:span 3/span 3}.\32xl\:col-span-9{grid-column:span 9/span 9}.\32xl\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}}</style><script src="cfg.js"></script><script src="../f/y.js"></script><script src="../f/n.js"></script><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>.absolute.-right-4.-bottom-4.rounded-full.pointer-events-none{display:none}</style></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-20 px-space-lg flex items-center gap-space-md bg-surface-container-lowest"><img alt="Han Tavukçuluk Logo" class="h-10 w-auto object-contain" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNkOTM4MWUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4ZjExMDAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI5IiBmaWxsPSJ1cmwoI2cpIi8+PHRleHQgeD0iMjAiIHk9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjgwMCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiI+SDwvdGV4dD48L3N2Zz4="/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">Han Tavukçuluk</span><span class="font-label-md text-label-md text-on-surface-variant truncate">Toptan Gıda &amp; Şarküteri</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Yönetim Menüsü</div></div><nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="ozet" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span>Özet</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="depo-stok" href="#"><span class="material-symbols-outlined text-[22px]">warehouse</span><span>Depo Stok</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="arac-yukleme" href="#"><span class="material-symbols-outlined text-[22px]">local_shipping</span><span>Araç Yükleme</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="cariler" href="#"><span class="material-symbols-outlined text-[22px]">group</span><span>Cariler</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-3 transition-all bg-primary-container text-on-primary-container font-bold rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-path="vade-takibi" href="#"><span class="material-symbols-outlined text-[22px]">pending_actions</span><span>Vade Takibi</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="rotalar" href="#"><span class="material-symbols-outlined text-[22px]">alt_route</span><span>Rotalar</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="raporlar" href="#"><span class="material-symbols-outlined text-[22px]">analytics</span><span>Raporlar</span></a></nav></div><div class="p-space-md"><div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-md text-label-md text-on-surface-variant">Sistem Durumu</span><span class="h-2.5 w-2.5 rounded-full bg-secondary"></span></div><span class="font-body-sm text-body-sm text-on-surface">Depo Ağı &amp; Tartım Aktif</span><span class="font-label-sm text-label-sm text-on-surface-variant">v2.4 - Çevrimiçi</span></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-20 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-xl"><span class="material-symbols-outlined text-primary text-[20px]">calendar_today</span><span class="font-label-lg text-label-lg text-on-surface">14 Mayıs Çarşamba</span><span class="text-on-surface-variant font-body-sm text-body-sm">• Depo &amp; Dağıtım</span></div><div class="hidden xl:flex items-center gap-space-xs"><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low"><span class="h-2 w-2 rounded-full bg-secondary"></span><span class="font-label-md text-label-md text-on-surface">Araç 1</span><span class="font-data-mono text-data-mono text-on-surface-variant">34 HN 101</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-secondary-container text-on-secondary-container">Dağıtımda</span></div><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low"><span class="h-2 w-2 rounded-full bg-tertiary-container"></span><span class="font-label-md text-label-md text-on-surface">Araç 2</span><span class="font-data-mono text-data-mono text-on-surface-variant">34 HN 202</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed">Yükleniyor</span></div><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low"><span class="h-2 w-2 rounded-full bg-outline"></span><span class="font-label-md text-label-md text-on-surface">Araç 3</span><span class="font-data-mono text-data-mono text-on-surface-variant">34 HN 303</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant">Hazır</span></div></div></div><div class="flex items-center gap-space-md"><button aria-label="Vadesi Geçmiş Ödeme Bildirimleri" class="relative p-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2 right-2 flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span></span></button><div class="h-8 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="flex flex-col text-right hidden sm:flex"><span class="font-label-lg text-label-lg text-on-surface">Mehmet Han</span><span class="font-label-md text-label-md text-on-surface-variant">İşletme Sahibi</span></div><img alt="Mehmet Han Profil Fotoğrafı" class="w-10 h-10 rounded-full object-cover shadow-[0_1px_8px_rgba(0,0,0,0.04)]" src="data:image/jpeg;base64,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"/></div></div></header><main class="relative w-full pt-20 px-space-lg py-space-lg flex-1 bg-surface"><div class="flex flex-col w-full gap-space-lg">
+<!-- Top Operational Banner & KPIs -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter">
+<!-- KPI 1: Vadesi Geçmiş Alacak (High Alert Red) -->
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between group hover:shadow-md transition-all">
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-primary"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Toplam Vadesi Geçmiş</span>
+<span class="font-headline-xl text-headline-xl text-primary mt-1 tracking-tight">₺68.200</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-error-container/40 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="inline-flex items-center gap-1 font-label-md text-label-md px-2 py-0.5 rounded-full bg-error-container text-on-error-container">
+<span class="material-symbols-outlined text-[14px]">error_outline</span> 14 Cari Hesap
+        </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Acil Takipte</span>
+</div>
+</div>
+<!-- KPI 2: Yaklaşan Vadeler (Amber / Warning) -->
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between group hover:shadow-md transition-all">
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-tertiary"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Yaklaşan Vadeler (Bu Hafta)</span>
+<span class="font-headline-xl text-headline-xl text-tertiary mt-1 tracking-tight">₺84.500</span>
+</div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed/60 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="inline-flex items-center gap-1 font-label-md text-label-md px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">pending</span> 22 Cari Hesap
+        </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">7 Gün İçi</span>
+</div>
+</div>
+<!-- KPI 3: Tahsilat Başarısı (Success Emerald) -->
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between group hover:shadow-md transition-all">
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-secondary"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Zamanında Tahsilat</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-headline-xl text-headline-xl text-secondary tracking-tight">%82</span>
+<span class="font-label-sm text-label-sm text-secondary flex items-center">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>+4.2%
+            </span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-xl bg-secondary-container/60 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center gap-3">
+<div class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 82%"></div>
+</div>
+<span class="font-data-mono text-data-mono text-on-surface-variant whitespace-nowrap">Hedef: %85</span>
+</div>
+</div>
+<!-- KPI 4: Otomatik Servis & Toggle (System Automation Card) -->
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between group hover:shadow-md transition-all">
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-secondary-fixed-dim"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">WhatsApp Otomasyonu</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Sabah Ekstresi</span>
+</div>
+<!-- Toggle Component -->
+<label class="relative inline-flex items-center cursor-pointer select-none" id="whatsapp-service-toggle">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<div class="mt-space-sm flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-secondary font-label-md text-label-md">
+<span class="h-2 w-2 rounded-full bg-secondary"></span>
+<span>Aktif • Her Sabah 09:30</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">
+          Vadesi gelen carilere nazik ekstresi otomatik gönderilir.
+        </p>
+</div>
+</div>
+</div>
+<!-- Primary Action Bar & Filters -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<!-- Search & Text Filter -->
+<div class="relative flex-1 max-w-lg">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full h-11 pl-11 pr-4 bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md rounded-xl focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="debt-search-input" placeholder="Müşteri adı, şoför veya telefon ara..." type="text"/>
+</div>
+<!-- High-Impact Action CTAs -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="h-11 px-space-md rounded-xl bg-surface-container-low hover:bg-surface-variant text-on-surface font-label-lg text-label-lg flex items-center gap-2 transition-all" id="btn-excel-export" type="button">
+<span class="material-symbols-outlined text-[20px]">file_download</span>
+<span>Excel Borç Yaşlandırma</span>
+</button>
+<button class="h-11 px-space-lg rounded-xl bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg flex items-center gap-2.5 shadow-sm transition-all transform active:scale-95" id="btn-bulk-whatsapp" type="button">
+<span class="material-symbols-outlined text-[20px]">send_to_mobile</span>
+<span>Toplu WhatsApp Hatırlatması Gönder</span>
+<span class="px-2 py-0.5 rounded-full bg-on-primary/20 text-on-primary font-label-sm text-label-sm">14 Müşteri</span>
+</button>
+</div>
+</div>
+<!-- Segmented Tab Navigation -->
+<div class="flex flex-wrap items-center gap-2 pt-space-xs">
+<button class="filter-tab px-4 py-2 rounded-xl font-label-lg text-label-lg bg-surface-container text-on-surface font-bold transition-all" data-filter="all" type="button">
+        Tümü <span class="ml-1 opacity-70">(36)</span>
+</button>
+<button class="filter-tab px-4 py-2 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface flex items-center gap-1.5 transition-all" data-filter="overdue" type="button">
+<span class="material-symbols-outlined text-primary text-[18px]">error</span>
+<span>Vadesi Geçenler</span>
+<span class="px-1.5 py-0.2 rounded-md bg-error-container text-on-error-container font-label-sm text-label-sm">14</span>
+</button>
+<button class="filter-tab px-4 py-2 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface flex items-center gap-1.5 transition-all" data-filter="imminent" type="button">
+<span class="material-symbols-outlined text-tertiary text-[18px]">hourglass_top</span>
+<span>Bugün &amp; Yarın Dolanlar</span>
+<span class="px-1.5 py-0.2 rounded-md bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">8</span>
+</button>
+<button class="filter-tab px-4 py-2 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface flex items-center gap-1.5 transition-all" data-filter="week" type="button">
+<span class="material-symbols-outlined text-secondary text-[18px]">event_note</span>
+<span>Bu Hafta İçindekiler</span>
+<span class="px-1.5 py-0.2 rounded-md bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">14</span>
+</button>
+</div>
+</div>
+<!-- Main Content Grid: Detailed Ledger Table + Live Message Preview Sidepanel -->
+<div class="grid grid-cols-1 2xl:grid-cols-12 gap-gutter items-start">
+<!-- Customer Due Date & Debt Table (8 or 9 cols on 2xl) -->
+<div class="2xl:col-span-9 bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="px-space-lg py-space-md bg-surface-container-lowest flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">account_balance_wallet</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Cari Vade ve Tahsilat Takip Çizelgesi</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tüm Tutarlar KDV Dahildir</span>
+</div>
+<!-- Table Wrapper with horizontal scrolling capability -->
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse" id="debt-table">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-md text-label-md uppercase tracking-wider">
+<th class="py-3 px-4">Durum</th>
+<th class="py-3 px-4">Cari Adı &amp; Şoför / Bölge</th>
+<th class="py-3 px-4">İletişim / WhatsApp</th>
+<th class="py-3 px-4">Fatura &amp; Vade Tarihi</th>
+<th class="py-3 px-4">Gecikme / Kalan</th>
+<th class="py-3 px-4 text-right">Alacak Tutarı</th>
+<th class="py-3 px-4">WhatsApp Bildirimi</th>
+<th class="py-3 px-4 text-center">Hızlı İşlem</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40 font-body-md text-body-md text-on-surface">
+<!-- Row 1: Bereket Şarküteri (6 Days Overdue) -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group cursor-pointer" onclick="selectCustomer('Bereket Şarküteri &amp; Market', '₺24.850,00', '08.05.2024', '0532 999 12 34', 'Araç 1 (Ahmet)')">
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-md text-label-md bg-error-container text-on-error-container">
+<span class="h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+                  Vadesi Geçti (6 Gün)
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">Bereket Şarküteri &amp; Market</span>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">local_shipping</span>
+<span>Kadıköy • Araç 1 (Ahmet)</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<a class="font-data-mono text-data-mono text-on-surface hover:text-primary transition-colors flex items-center gap-1.5" href="tel:05329991234">
+<span class="material-symbols-outlined text-[16px] text-secondary">call</span>
+                  0532 999 12 34
+                </a>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Vade: 08.05.2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fatura: 08.05.2024</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-primary font-bold bg-error-container/40 px-2 py-0.5 rounded">
+                  -6 Gün Gecikme
+                </span>
+</td>
+<td class="py-3.5 px-4 text-right whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight font-extrabold">
+                  ₺24.850,00
+                </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">done_all</span>
+<span>Son Gönderim: Dün 10:15 <span class="text-secondary font-semibold">(İletildi)</span></span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-center whitespace-nowrap">
+<div class="flex items-center justify-center gap-2">
+<button class="px-2.5 py-1.5 bg-secondary hover:bg-on-secondary-container text-on-secondary rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all shadow-sm" title="WhatsApp Gönder" type="button">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Gönder</span>
+</button>
+<button class="px-2.5 py-1.5 bg-surface-container-high hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all" title="Tahsilat Kaydet" type="button">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span>Tahsilat Al</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Rumeli Peynircisi (4 Days Overdue) -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group cursor-pointer" onclick="selectCustomer('Rumeli Peynircisi', '₺18.200,00', '10.05.2024', '0542 777 33 22', 'Araç 2 (Murat)')">
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-md text-label-md bg-error-container text-on-error-container">
+<span class="h-2 w-2 rounded-full bg-primary"></span>
+                  Vadesi Geçti (4 Gün)
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">Rumeli Peynircisi</span>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">local_shipping</span>
+<span>Beşiktaş • Araç 2 (Murat)</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<a class="font-data-mono text-data-mono text-on-surface hover:text-primary transition-colors flex items-center gap-1.5" href="tel:05427773322">
+<span class="material-symbols-outlined text-[16px] text-secondary">call</span>
+                  0542 777 33 22
+                </a>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Vade: 10.05.2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fatura: 10.05.2024</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-primary font-bold bg-error-container/40 px-2 py-0.5 rounded">
+                  -4 Gün Gecikme
+                </span>
+</td>
+<td class="py-3.5 px-4 text-right whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight font-extrabold">
+                  ₺18.200,00
+                </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-outline text-[16px]">hourglass_empty</span>
+<span class="text-on-surface-variant">Gönderilmedi</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-center whitespace-nowrap">
+<div class="flex items-center justify-center gap-2">
+<button class="px-2.5 py-1.5 bg-secondary hover:bg-on-secondary-container text-on-secondary rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Gönder</span>
+</button>
+<button class="px-2.5 py-1.5 bg-surface-container-high hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span>Tahsilat Al</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Yıldız Büfe (2 Days Overdue) -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group cursor-pointer" onclick="selectCustomer('Yıldız Büfe', '₺9.400,00', '12.05.2024', '0533 111 44 55', 'Araç 2 (Murat)')">
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-md text-label-md bg-error-container text-on-error-container">
+<span class="h-2 w-2 rounded-full bg-primary"></span>
+                  Vadesi Geçti (2 Gün)
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">Yıldız Büfe</span>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">local_shipping</span>
+<span>Şişli • Araç 2 (Murat)</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<a class="font-data-mono text-data-mono text-on-surface hover:text-primary transition-colors flex items-center gap-1.5" href="tel:05331114455">
+<span class="material-symbols-outlined text-[16px] text-secondary">call</span>
+                  0533 111 44 55
+                </a>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Vade: 12.05.2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fatura: 12.05.2024</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-primary font-bold bg-error-container/40 px-2 py-0.5 rounded">
+                  -2 Gün Gecikme
+                </span>
+</td>
+<td class="py-3.5 px-4 text-right whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight font-extrabold">
+                  ₺9.400,00
+                </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">done</span>
+<span>Son Gönderim: Bugün 09:30</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-center whitespace-nowrap">
+<div class="flex items-center justify-center gap-2">
+<button class="px-2.5 py-1.5 bg-secondary hover:bg-on-secondary-container text-on-secondary rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Gönder</span>
+</button>
+<button class="px-2.5 py-1.5 bg-surface-container-high hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span>Tahsilat Al</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Çamlıca Süpermarket (Due Today) -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group cursor-pointer bg-tertiary-fixed/10" onclick="selectCustomer('Çamlıca Süpermarket', '₺15.750,00', '14.05.2024', '0536 555 66 77', 'Araç 3 (Emre)')">
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-md text-label-md bg-tertiary-fixed text-on-tertiary-fixed font-bold">
+<span class="h-2 w-2 rounded-full bg-tertiary animate-ping"></span>
+                  Bugün Son Gün
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">Çamlıca Süpermarket</span>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">local_shipping</span>
+<span>Ümraniye • Araç 3 (Emre)</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<a class="font-data-mono text-data-mono text-on-surface hover:text-primary transition-colors flex items-center gap-1.5" href="tel:05365556677">
+<span class="material-symbols-outlined text-[16px] text-secondary">call</span>
+                  0536 555 66 77
+                </a>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Vade: 14.05.2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fatura: 07.05.2024</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-tertiary font-bold bg-tertiary-fixed/40 px-2 py-0.5 rounded">
+                  0 Gün (Bugün)
+                </span>
+</td>
+<td class="py-3.5 px-4 text-right whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm text-tertiary tracking-tight font-extrabold">
+                  ₺15.750,00
+                </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">mark_email_read</span>
+<span>Otomatik Gönderildi</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-center whitespace-nowrap">
+<div class="flex items-center justify-center gap-2">
+<button class="px-2.5 py-1.5 bg-secondary hover:bg-on-secondary-container text-on-secondary rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Gönder</span>
+</button>
+<button class="px-2.5 py-1.5 bg-surface-container-high hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span>Tahsilat Al</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Anadolu Gurme Kasap (Due Tomorrow) -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group cursor-pointer" onclick="selectCustomer('Anadolu Gurme Kasap', '₺12.300,00', '15.05.2024', '0532 333 88 00', 'Araç 1 (Ahmet)')">
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-md text-label-md bg-surface-container-highest text-on-surface-variant font-semibold">
+<span class="h-2 w-2 rounded-full bg-outline"></span>
+                  Yarın Vadesi Doluyor
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">Anadolu Gurme Kasap</span>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">local_shipping</span>
+<span>Maltepe • Araç 1 (Ahmet)</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<a class="font-data-mono text-data-mono text-on-surface hover:text-primary transition-colors flex items-center gap-1.5" href="tel:05323338800">
+<span class="material-symbols-outlined text-[16px] text-secondary">call</span>
+                  0532 333 88 00
+                </a>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Vade: 15.05.2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fatura: 08.05.2024</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold bg-surface-container px-2 py-0.5 rounded">
+                  +1 Gün Kaldı
+                </span>
+</td>
+<td class="py-3.5 px-4 text-right whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">
+                  ₺12.300,00
+                </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-outline text-[16px]">alarm</span>
+<span>Hatırlatma Planlandı</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-center whitespace-nowrap">
+<div class="flex items-center justify-center gap-2">
+<button class="px-2.5 py-1.5 bg-secondary hover:bg-on-secondary-container text-on-secondary rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Gönder</span>
+</button>
+<button class="px-2.5 py-1.5 bg-surface-container-high hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span>Tahsilat Al</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6: Lezzet Durağı Lokantası (3 Days Left) -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group cursor-pointer" onclick="selectCustomer('Lezzet Durağı Lokantası', '₺21.500,00', '17.05.2024', '0535 222 99 11', 'Araç 1 (Ahmet)')">
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-label-md text-label-md bg-secondary-container text-on-secondary-container font-semibold">
+<span class="h-2 w-2 rounded-full bg-secondary"></span>
+                  3 Gün Kaldı
+                </span>
+</td>
+<td class="py-3.5 px-4">
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">Lezzet Durağı Lokantası</span>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">local_shipping</span>
+<span>Üsküdar • Araç 1 (Ahmet)</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<a class="font-data-mono text-data-mono text-on-surface hover:text-primary transition-colors flex items-center gap-1.5" href="tel:05352229911">
+<span class="material-symbols-outlined text-[16px] text-secondary">call</span>
+                  0535 222 99 11
+                </a>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Vade: 17.05.2024</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fatura: 10.05.2024</span>
+</div>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="font-label-lg text-label-lg text-secondary font-bold bg-secondary-container/40 px-2 py-0.5 rounded">
+                  +3 Gün Kaldı
+                </span>
+</td>
+<td class="py-3.5 px-4 text-right whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">
+                  ₺21.500,00
+                </span>
+</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-outline text-[16px]">schedule</span>
+<span>Beklemede</span>
+</div>
+</td>
+<td class="py-3.5 px-4 text-center whitespace-nowrap">
+<div class="flex items-center justify-center gap-2">
+<button class="px-2.5 py-1.5 bg-secondary hover:bg-on-secondary-container text-on-secondary rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Gönder</span>
+</button>
+<button class="px-2.5 py-1.5 bg-surface-container-high hover:bg-surface-container text-on-surface rounded-lg font-label-md text-label-md flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span>Tahsilat Al</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer / Quick Stats -->
+<div class="px-space-lg py-3 bg-surface-container-low flex flex-col sm:flex-row items-center justify-between text-on-surface-variant font-body-sm text-body-sm gap-2">
+<div class="flex items-center gap-2">
+<span>Toplam 6 kayıt gösteriliyor (Filtrelenen: 36 Cari)</span>
+<span class="text-outline">•</span>
+<span class="text-primary font-bold">Gecikmiş Toplam: ₺52.450,00</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container" type="button">Önceki</button>
+<span class="font-data-mono text-data-mono font-bold text-on-surface px-2">1 / 6</span>
+<button class="px-3 py-1 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container" type="button">Sonraki</button>
+</div>
+</div>
+</div>
+<!-- Right Side Card: Live WhatsApp Preview & Configuration (3 cols on 2xl) -->
+<div class="2xl:col-span-3 flex flex-col gap-gutter">
+<!-- WhatsApp Preview Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- WhatsApp Header -->
+<div class="bg-secondary px-space-md py-3.5 text-on-secondary flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center font-bold text-white">
+<span class="material-symbols-outlined text-[20px]">store</span>
+</div>
+<div class="flex flex-col leading-tight">
+<span class="font-label-lg text-label-lg text-white font-bold" id="preview-target-name">Bereket Şarküteri</span>
+<span class="font-label-sm text-label-sm text-white/80" id="preview-target-phone">0532 999 12 34</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-white/80">more_vert</span>
+</div>
+<!-- WhatsApp Chat Background Canvas -->
+<div class="p-space-md bg-surface-container-low/70 flex flex-col gap-3 relative">
+<!-- Chat Timestamp Chip -->
+<div class="self-center bg-surface-container-lowest/80 px-2.5 py-0.5 rounded-full font-label-sm text-label-sm text-on-surface-variant shadow-sm">
+            Bugün 09:30
+          </div>
+<!-- Message Bubble -->
+<div class="self-start max-w-[92%] bg-surface-container-lowest rounded-xl rounded-tl-none p-3.5 shadow-sm text-on-surface font-body-sm text-body-sm flex flex-col gap-2 relative">
+<div class="font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+<span>Han Tavukçuluk Muhasebe &amp; Dağıtım</span>
+</div>
+<p class="leading-relaxed" id="whatsapp-message-text">
+              Sayın <strong class="text-on-surface font-bold" id="template-customer-name">Bereket Şarküteri &amp; Market</strong>, 
+              Han Tavukçuluk olarak kayıtlarımızda <span class="font-bold text-primary" id="template-due-date">08.05.2024</span> vadeli 
+              <strong class="text-primary font-bold" id="template-amount">₺24.850,00</strong> tutarında açık bakiyeniz bulunmaktadır. 
+              Ödemenizi dağıtım aracımıza nakit/kredi kartı ile veya şirket IBAN adresimize iletebilirsiniz. Hayırlı işler dileriz.
+            </p>
+<div class="flex items-center justify-end gap-1 font-label-sm text-label-sm text-on-surface-variant mt-1">
+<span>09:30</span>
+<span class="material-symbols-outlined text-[14px] text-secondary">done_all</span>
+</div>
+</div>
+<!-- Context Pill -->
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm px-1">
+<span id="preview-driver-info">Dağıtım: Araç 1 (Ahmet)</span>
+<span class="text-secondary font-semibold">Resmi Şablon (Onaylı)</span>
+</div>
+</div>
+<!-- Action / Controls for Template -->
+<div class="p-space-md bg-surface-container-lowest flex flex-col gap-2.5">
+<button class="w-full h-10 px-4 rounded-xl bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold flex items-center justify-center gap-2 transition-all" id="btn-edit-template" type="button">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+<span>Şablonu Düzenle</span>
+</button>
+<button class="w-full h-10 px-4 rounded-xl bg-secondary text-on-secondary hover:bg-on-secondary-container font-label-md text-label-md font-semibold flex items-center justify-center gap-2 shadow-sm transition-all" id="btn-send-single-whatsapp" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Seçili Müşteriye Hemen Gönder</span>
+</button>
+</div>
+</div>
+<!-- Quick Delivery Route Contact Assistant -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Araç Tahsilat Durumu</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container text-on-surface-variant">Canlı Saha</span>
+</div>
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="h-2.5 w-2.5 rounded-full bg-secondary"></span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Araç 1 (Ahmet) - Kadıköy</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">4 Cari • Toplam ₺58.650</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-secondary">₺32.000 Alındı</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="h-2.5 w-2.5 rounded-full bg-tertiary-container"></span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Araç 2 (Murat) - Beşiktaş</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">5 Cari • Toplam ₺27.600</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-tertiary">₺9.400 Alındı</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="h-2.5 w-2.5 rounded-full bg-outline"></span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Araç 3 (Emre) - Ümraniye</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">3 Cari • Toplam ₺15.750</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant">Henüz Başlamadı</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript for Live Updates, Filtering, and Template Previews -->
+<script>
+    // Customer Selection to Update WhatsApp Preview Card dynamically
+    function selectCustomer(name, amount, dueDate, phone, driver) {
+      const targetNameEl = document.getElementById('preview-target-name');
+      const targetPhoneEl = document.getElementById('preview-target-phone');
+      const tmplNameEl = document.getElementById('template-customer-name');
+      const tmplAmountEl = document.getElementById('template-amount');
+      const tmplDueDateEl = document.getElementById('template-due-date');
+      const driverInfoEl = document.getElementById('preview-driver-info');
+
+      if (targetNameEl) targetNameEl.textContent = name;
+      if (targetPhoneEl) targetPhoneEl.textContent = phone;
+      if (tmplNameEl) tmplNameEl.textContent = name;
+      if (tmplAmountEl) tmplAmountEl.textContent = amount;
+      if (tmplDueDateEl) tmplDueDateEl.textContent = dueDate;
+      if (driverInfoEl) driverInfoEl.textContent = 'Dağıtım: ' + driver;
+    }
+
+    // Tab Filters
+    const tabs = document.querySelectorAll('.filter-tab');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', function() {
+        tabs.forEach(t => {
+          t.classList.remove('bg-surface-container', 'text-on-surface', 'font-bold');
+          t.classList.add('text-on-surface-variant');
+        });
+        this.classList.add('bg-surface-container', 'text-on-surface', 'font-bold');
+        this.classList.remove('text-on-surface-variant');
+      });
+    });
+
+    // Search filter micro-interaction
+    const searchInput = document.getElementById('debt-search-input');
+    const tableRows = document.querySelectorAll('#debt-table tbody tr');
+
+    if (searchInput) {
+      searchInput.addEventListener('input', function(e) {
+        const query = e.target.value.toLowerCase().trim();
+        tableRows.forEach(row => {
+          const text = row.innerText.toLowerCase();
+          if (text.includes(query)) {
+            row.style.display = '';
+          } else {
+            row.style.display = 'none';
+          }
+        });
+      });
+    }
+
+    // Bulk WhatsApp Notification Feedback
+    const bulkBtn = document.getElementById('btn-bulk-whatsapp');
+    if (bulkBtn) {
+      bulkBtn.addEventListener('click', function() {
+        const originalText = this.innerHTML;
+        this.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">autorenew</span><span>Gönderiliyor...</span>';
+        this.disabled = true;
+        setTimeout(() => {
+          this.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span><span>14 Hatırlatma Gönderildi!</span>';
+          this.classList.remove('bg-primary');
+          this.classList.add('bg-secondary');
+          setTimeout(() => {
+            this.innerHTML = originalText;
+            this.classList.remove('bg-secondary');
+            this.classList.add('bg-primary');
+            this.disabled = false;
+          }, 2500);
+        }, 1200);
+      });
+    }
+
+    // Excel Export Simulated Micro-Interaction
+    const excelBtn = document.getElementById('btn-excel-export');
+    if (excelBtn) {
+      excelBtn.addEventListener('click', function() {
+        const original = this.innerHTML;
+        this.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">sync</span><span>İndiriliyor...</span>';
+        setTimeout(() => {
+          this.innerHTML = '<span class="material-symbols-outlined text-secondary text-[20px]">check</span><span>Excel Hazırlandı</span>';
+          setTimeout(() => {
+            this.innerHTML = original;
+          }, 2000);
+        }, 1000);
+      });
+    }
+
+    // Single send button action
+    const singleSendBtn = document.getElementById('btn-send-single-whatsapp');
+    if (singleSendBtn) {
+      singleSendBtn.addEventListener('click', function() {
+        const custName = document.getElementById('template-customer-name').innerText;
+        alert(custName + ' müşterisine hatırlatma mesajı WhatsApp Gateway üzerinden iletildi.');
+      });
+    }
+
+    // Template edit action
+    const editTemplateBtn = document.getElementById('btn-edit-template');
+    if (editTemplateBtn) {
+      editTemplateBtn.addEventListener('click', function() {
+        const newMsg = prompt("WhatsApp Hatırlatma Şablonu Düzenle:", document.getElementById('whatsapp-message-text').innerText.trim());
+        if (newMsg) {
+          document.getElementById('whatsapp-message-text').innerText = newMsg;
+        }
+      });
+    }
+  </script>
+</div></main></div></body></html>

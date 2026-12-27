@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/><meta name="robots" content="noindex"><link rel="stylesheet" href="../f/f.css"><style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}input:where(:not([type])),input:where([type=date]),input:where([type=datetime-local]),input:where([type=email]),input:where([type=month]),input:where([type=number]),input:where([type=password]),input:where([type=search]),input:where([type=tel]),input:where([type=text]),input:where([type=time]),input:where([type=url]),input:where([type=week]),select,select:where([multiple]),textarea{-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0;padding:.5rem .75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000}input:where(:not([type])):focus,input:where([type=date]):focus,input:where([type=datetime-local]):focus,input:where([type=email]):focus,input:where([type=month]):focus,input:where([type=number]):focus,input:where([type=password]):focus,input:where([type=search]):focus,input:where([type=tel]):focus,input:where([type=text]):focus,input:where([type=time]):focus,input:where([type=url]):focus,input:where([type=week]):focus,select:focus,select:where([multiple]):focus,textarea:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow);border-color:#2563eb}input::-moz-placeholder,textarea::-moz-placeholder{color:#6b7280;opacity:1}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-meridiem-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-year-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3E%3C/svg%3E");background-position:right .5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;-webkit-print-color-adjust:exact;print-color-adjust:exact}select:where([multiple]),select:where([size]:not([size="1"])){background-image:none;background-position:0 0;background-repeat:unset;background-size:initial;padding-right:.75rem;-webkit-print-color-adjust:unset;print-color-adjust:unset}input:where([type=checkbox]),input:where([type=radio]){-webkit-appearance:none;-moz-appearance:none;appearance:none;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;-moz-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}input:where([type=checkbox]){border-radius:0}input:where([type=radio]){border-radius:100%}input:where([type=checkbox]):focus,input:where([type=radio]):focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}input:where([type=checkbox]):checked,input:where([type=radio]):checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:50%;background-repeat:no-repeat}input:where([type=checkbox]):checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' viewBox='0 0 16 16'%3E%3Cpath d='M12.207 4.793a1 1 0 0 1 0 1.414l-5 5a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L6.5 9.086l4.293-4.293a1 1 0 0 1 1.414 0'/%3E%3C/svg%3E")}@media (forced-colors:active) {input:where([type=checkbox]):checked{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}input:where([type=radio]):checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='3'/%3E%3C/svg%3E")}@media (forced-colors:active) {input:where([type=radio]):checked{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}input:where([type=checkbox]):checked:focus,input:where([type=checkbox]):checked:hover,input:where([type=radio]):checked:focus,input:where([type=radio]):checked:hover{border-color:transparent;background-color:currentColor}input:where([type=checkbox]):indeterminate{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3E%3Cpath stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3E%3C/svg%3E");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:50%;background-repeat:no-repeat}@media (forced-colors:active) {input:where([type=checkbox]):indeterminate{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}input:where([type=checkbox]):indeterminate:focus,input:where([type=checkbox]):indeterminate:hover{border-color:transparent;background-color:currentColor}input:where([type=file]){background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}input:where([type=file]):focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.left-0{left:0}.left-3\.5{left:.875rem}.right-2{right:.5rem}.right-3{right:.75rem}.top-0{top:0}.top-1\/2{top:50%}.top-2{top:.5rem}.top-24{top:6rem}.z-30{z-index:30}.z-40{z-index:40}.col-span-2{grid-column:span 2/span 2}.mb-6,.mb-space-lg{margin-bottom:1.5rem}.ml-64{margin-left:16rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-2{height:.5rem}.h-9{height:2.25rem}.h-screen{height:100vh}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:.5rem}.w-64{width:16rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.appearance-none{-webkit-appearance:none;-moz-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-4{gap:1rem}.gap-space-lg{gap:1.5rem}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-surface-container>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(236 238 240/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-error\/40{border-color:rgba(186,26,26,.4)}.border-outline-variant\/40{border-color:rgba(197,198,208,.4)}.border-outline-variant\/60{border-color:rgba(197,198,208,.6)}.border-surface-container{--tw-border-opacity:1;border-color:rgb(236 238 240/var(--tw-border-opacity,1))}.bg-background{--tw-bg-opacity:1;background-color:rgb(247 249 251/var(--tw-bg-opacity,1))}.bg-error-container\/20{background-color:hsla(6,100%,92%,.2)}.bg-on-primary\/10{background-color:hsla(0,0%,100%,.1)}.bg-primary-container{--tw-bg-opacity:1;background-color:rgb(20 37 79/var(--tw-bg-opacity,1))}.bg-primary-container\/10{background-color:rgba(20,37,79,.1)}.bg-primary-fixed{--tw-bg-opacity:1;background-color:rgb(219 225 255/var(--tw-bg-opacity,1))}.bg-primary-fixed\/35{background-color:rgba(219,225,255,.35)}.bg-secondary-container{--tw-bg-opacity:1;background-color:rgb(254 152 36/var(--tw-bg-opacity,1))}.bg-secondary-fixed{--tw-bg-opacity:1;background-color:rgb(255 220 192/var(--tw-bg-opacity,1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(242 244 246/var(--tw-bg-opacity,1))}.bg-surface-container-low\/70{background-color:rgba(242,244,246,.7)}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-tertiary-fixed{--tw-bg-opacity:1;background-color:rgb(255 220 196/var(--tw-bg-opacity,1))}.p-2{padding:.5rem}.p-3{padding:.75rem}.p-space-lg{padding:1.5rem}.p-space-md{padding:1rem}.p-space-xl{padding:2rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-space-xl{padding-left:2rem;padding-right:2rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-space-md{padding-top:1rem}.pb-space-md,.py-space-md{padding-bottom:1rem}.pl-10{padding-left:2.5rem}.pl-2{padding-left:.5rem}.pl-4{padding-left:1rem}.pr-10{padding-right:2.5rem}.pr-4{padding-right:1rem}.pt-2{padding-top:.5rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-body-md{font-family:Inter}.font-headline-md,.font-headline-sm{font-family:Plus Jakarta Sans}.font-label-lg,.font-label-md,.font-label-sm{font-family:Inter}.font-title-lg{font-family:Plus Jakarta Sans}.font-title-md{font-family:Inter}.text-\[16px\]{font-size:16px}.text-\[18px\]{font-size:18px}.text-\[20px\]{font-size:20px}.text-\[22px\]{font-size:22px}.text-body-md{font-size:14px;line-height:20px;font-weight:400}.text-headline-md{font-size:24px;line-height:32px;letter-spacing:-.01em;font-weight:700}.text-headline-sm{font-size:20px;line-height:28px;font-weight:600}.text-label-lg{font-size:14px;line-height:20px;letter-spacing:.01em;font-weight:600}.text-label-md{font-size:12px;line-height:16px;letter-spacing:.02em;font-weight:600}.text-label-sm{font-size:11px;line-height:14px;letter-spacing:.02em;font-weight:500}.text-title-lg{font-size:18px;line-height:24px;font-weight:600}.text-title-md{font-size:16px;line-height:22px;font-weight:600}.font-bold{font-weight:700}.leading-tight{line-height:1.25}.text-error{--tw-text-opacity:1;color:rgb(186 26 26/var(--tw-text-opacity,1))}.text-on-primary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-on-primary-container{--tw-text-opacity:1;color:rgb(125 141 189/var(--tw-text-opacity,1))}.text-on-primary-fixed{--tw-text-opacity:1;color:rgb(6 25 67/var(--tw-text-opacity,1))}.text-on-secondary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-on-secondary-fixed{--tw-text-opacity:1;color:rgb(45 22 0/var(--tw-text-opacity,1))}.text-on-surface{--tw-text-opacity:1;color:rgb(25 28 30/var(--tw-text-opacity,1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(69 70 79/var(--tw-text-opacity,1))}.text-on-tertiary-fixed{--tw-text-opacity:1;color:rgb(48 20 0/var(--tw-text-opacity,1))}.text-primary{--tw-text-opacity:1;color:rgb(0 16 54/var(--tw-text-opacity,1))}.text-primary-container{--tw-text-opacity:1;color:rgb(20 37 79/var(--tw-text-opacity,1))}.text-secondary-container{--tw-text-opacity:1;color:rgb(254 152 36/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-md,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.outline{outline-style:solid}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-200{transition-duration:.2s}.selection\:bg-primary-fixed ::-moz-selection{--tw-bg-opacity:1;background-color:rgb(219 225 255/var(--tw-bg-opacity,1))}.selection\:bg-primary-fixed ::selection{--tw-bg-opacity:1;background-color:rgb(219 225 255/var(--tw-bg-opacity,1))}.selection\:text-primary ::-moz-selection{--tw-text-opacity:1;color:rgb(0 16 54/var(--tw-text-opacity,1))}.selection\:text-primary ::selection{--tw-text-opacity:1;color:rgb(0 16 54/var(--tw-text-opacity,1))}.selection\:bg-primary-fixed::-moz-selection{--tw-bg-opacity:1;background-color:rgb(219 225 255/var(--tw-bg-opacity,1))}.selection\:bg-primary-fixed::selection{--tw-bg-opacity:1;background-color:rgb(219 225 255/var(--tw-bg-opacity,1))}.selection\:text-primary::-moz-selection{--tw-text-opacity:1;color:rgb(0 16 54/var(--tw-text-opacity,1))}.selection\:text-primary::selection{--tw-text-opacity:1;color:rgb(0 16 54/var(--tw-text-opacity,1))}.placeholder\:text-on-surface-variant::-moz-placeholder{--tw-text-opacity:1;color:rgb(69 70 79/var(--tw-text-opacity,1))}.placeholder\:text-on-surface-variant::placeholder{--tw-text-opacity:1;color:rgb(69 70 79/var(--tw-text-opacity,1))}.hover\:bg-error-container\/40:hover{background-color:hsla(6,100%,92%,.4)}.hover\:bg-primary:hover{--tw-bg-opacity:1;background-color:rgb(0 16 54/var(--tw-bg-opacity,1))}.hover\:bg-primary-container:hover{--tw-bg-opacity:1;background-color:rgb(20 37 79/var(--tw-bg-opacity,1))}.hover\:bg-primary-fixed\/45:hover{background-color:rgba(219,225,255,.45)}.hover\:bg-surface-container:hover{--tw-bg-opacity:1;background-color:rgb(236 238 240/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-low\/60:hover{background-color:rgba(242,244,246,.6)}.hover\:text-on-primary:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:text-on-surface:hover{--tw-text-opacity:1;color:rgb(25 28 30/var(--tw-text-opacity,1))}.hover\:opacity-95:hover{opacity:.95}.focus\:border-primary-container:focus{--tw-border-opacity:1;border-color:rgb(20 37 79/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-primary-container:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 37 79/var(--tw-ring-opacity,1))}.active\:scale-\[0\.98\]:active{--tw-scale-x:0.98;--tw-scale-y:0.98;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.dark\:bg-inverse-surface:is(.dark *){--tw-bg-opacity:1;background-color:rgb(45 49 51/var(--tw-bg-opacity,1))}.dark\:bg-primary:is(.dark *){--tw-bg-opacity:1;background-color:rgb(0 16 54/var(--tw-bg-opacity,1))}.dark\:text-inverse-on-surface:is(.dark *){--tw-text-opacity:1;color:rgb(239 241 243/var(--tw-text-opacity,1))}.dark\:text-inverse-primary:is(.dark *){--tw-text-opacity:1;color:rgb(182 197 249/var(--tw-text-opacity,1))}.dark\:text-secondary-fixed:is(.dark *){--tw-text-opacity:1;color:rgb(255 220 192/var(--tw-text-opacity,1))}.dark\:shadow-none:is(.dark *){--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.dark\:hover\:text-inverse-on-surface:hover:is(.dark *){--tw-text-opacity:1;color:rgb(239 241 243/var(--tw-text-opacity,1))}@media (min-width:640px){.sm\:flex{display:flex}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}}@media (min-width:1280px){.xl\:col-span-4{grid-column:span 4/span 4}.xl\:col-span-8{grid-column:span 8/span 8}.xl\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}}</style><script src="cfg.js"></script><script src="../f/y.js"></script><script src="../f/n.js"></script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Araç Kapımda – Müşteriler</title>
+
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .navy-card-shadow {
+      box-shadow: 0 8px 24px rgba(20, 37, 79, 0.06);
+    }
+    .navy-panel-shadow {
+      box-shadow: 0 12px 32px rgba(20, 37, 79, 0.10);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-primary">
+<!-- SideNavBar -->
+<aside class="fixed top-0 left-0 h-screen w-64 flex flex-col justify-between p-space-md z-40 bg-primary-container dark:bg-primary shadow-md dark:shadow-none">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 py-3 mb-6">
+<div class="w-10 h-10 rounded-xl bg-secondary-container flex items-center justify-center text-on-secondary shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+</div>
+<div class="flex flex-col">
+<span class="text-title-lg font-title-lg font-bold text-on-primary dark:text-inverse-on-surface leading-tight">Araç Kapımda</span>
+<span class="text-label-sm font-label-sm text-on-primary-container">Admin Paneli</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Ana Menü" class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg text-on-primary-container dark:text-inverse-primary hover:text-on-primary dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span>Özet</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg text-on-primary-container dark:text-inverse-primary hover:text-on-primary dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">swap_horiz</span>
+<span>İşlemler</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg text-on-primary-container dark:text-inverse-primary hover:text-on-primary dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+<span>Temsilciler</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg text-on-primary-container dark:text-inverse-primary hover:text-on-primary dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span>Ödemeler</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg text-on-primary-container dark:text-inverse-primary hover:text-on-primary dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+<span>Hakediş</span>
+</a>
+<!-- Active Tab: Müşteriler -->
+<a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg bg-on-primary/10 text-secondary-container dark:text-secondary-fixed font-bold active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">group</span>
+<span>Müşteriler</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg text-on-primary-container dark:text-inverse-primary hover:text-on-primary dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">assignment</span>
+<span>Başvurular</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg text-on-primary-container dark:text-inverse-primary hover:text-on-primary dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span>Ayarlar</span>
+</a>
+</nav>
+</div>
+<!-- Footer Action -->
+<div class="pt-4">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-label-lg font-label-lg text-on-primary-container dark:text-inverse-primary hover:text-on-primary dark:hover:text-inverse-on-surface active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Admin – Çıkış</span>
+</a>
+</div>
+</aside>
+<!-- Main Wrapper -->
+<div class="ml-64 min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-30 flex justify-between items-center w-full px-space-xl py-space-md bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<!-- Left: Search Bar -->
+<div class="flex items-center gap-4 flex-1 max-w-md">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2 rounded-xl bg-surface-container-low border border-outline-variant/40 text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all" placeholder="Panelde ara..." type="text"/>
+</div>
+</div>
+<!-- Right: Period Action & Admin Profile -->
+<div class="flex items-center gap-4">
+<button class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-surface-container-low text-primary font-label-md text-label-md hover:bg-surface-container active:scale-[0.98] transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>Bu ay</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<button aria-label="Bildirimler" class="relative p-2 rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-secondary-container"></span>
+</button>
+<div class="flex items-center gap-2.5 pl-2">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-md text-label-md">
+            AK
+          </div>
+<div class="hidden sm:flex flex-col text-left">
+<span class="text-label-md font-label-md text-on-surface">Admin</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Yönetici</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 p-space-xl">
+<!-- Page Title & Count -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-space-lg">
+<div>
+<h1 class="text-headline-md font-headline-md text-primary">Müşteriler</h1>
+<p class="text-body-md font-body-md text-on-surface-variant mt-1">1.284 kayıtlı müşteri</p>
+</div>
+<!-- Filter & Search Bar -->
+<div class="flex flex-wrap items-center gap-3">
+<div class="relative w-64">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-surface-container-lowest border border-outline-variant/60 text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all" id="customerSearch" placeholder="Ad, telefon" type="text"/>
+</div>
+<div class="relative">
+<select aria-label="İl Filtresi" class="appearance-none pl-4 pr-10 py-2.5 rounded-xl bg-surface-container-lowest border border-outline-variant/60 text-body-md font-body-md text-on-surface focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all cursor-pointer" id="cityFilter">
+<option value="">Tüm İller</option>
+<option value="İzmir">İzmir</option>
+<option value="İstanbul">İstanbul</option>
+<option value="Bursa">Bursa</option>
+<option value="Antalya">Antalya</option>
+<option value="Ankara">Ankara</option>
+<option value="Konya">Konya</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Master-Detail Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- Left: Customer Table (8 cols on xl) -->
+<div class="xl:col-span-8 bg-surface-container-lowest rounded-2xl navy-card-shadow overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/70 text-on-surface-variant text-label-md font-label-md">
+<th class="py-3.5 px-4">Müşteri</th>
+<th class="py-3.5 px-3">Telefon</th>
+<th class="py-3.5 px-3">İl</th>
+<th class="py-3.5 px-3">Kayıt tarihi</th>
+<th class="py-3.5 px-3 text-center">Toplam işlem</th>
+<th class="py-3.5 px-3 text-center">Tamamlanan</th>
+<th class="py-3.5 px-3 text-right">Toplam ödeme</th>
+<th class="py-3.5 px-3">Son işlem tarihi</th>
+<th class="py-3.5 px-4 text-right">Aksiyon</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container text-body-md font-body-md" id="customerTableBody">
+<!-- Row 1: Ahmet Kaya (Selected by default) -->
+<tr class="customer-row cursor-pointer bg-primary-fixed/35 hover:bg-primary-fixed/45 transition-colors" data-customer-id="1">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-label-md font-label-md shrink-0">AK</div>
+<span class="font-title-md text-title-md text-primary whitespace-nowrap">Ahmet Kaya</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">0532 418 29 10</td>
+<td class="py-3.5 px-3 text-on-surface whitespace-nowrap">İzmir</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">14.01.2025</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">2</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">1</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-primary whitespace-nowrap">17.000 TL</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">18.02.2025</td>
+<td class="py-3.5 px-4 text-right">
+<button class="detail-btn px-3 py-1.5 rounded-lg bg-primary-container text-on-primary text-label-md font-label-md hover:bg-primary active:scale-[0.98] transition-all" type="button">Detay</button>
+</td>
+</tr>
+<!-- Row 2: Burak Demir -->
+<tr class="customer-row cursor-pointer hover:bg-surface-container-low/60 transition-colors" data-customer-id="2">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center text-label-md font-label-md shrink-0">BD</div>
+<span class="font-title-md text-title-md text-on-surface whitespace-nowrap">Burak Demir</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">0533 742 15 88</td>
+<td class="py-3.5 px-3 text-on-surface whitespace-nowrap">İstanbul</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">03.11.2024</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">3</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">3</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-primary whitespace-nowrap">42.500 TL</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">15.02.2025</td>
+<td class="py-3.5 px-4 text-right">
+<button class="detail-btn px-3 py-1.5 rounded-lg bg-primary-container/10 text-primary text-label-md font-label-md hover:bg-primary-container hover:text-on-primary active:scale-[0.98] transition-all" type="button">Detay</button>
+</td>
+</tr>
+<!-- Row 3: Zeynep Tunç -->
+<tr class="customer-row cursor-pointer hover:bg-surface-container-low/60 transition-colors" data-customer-id="3">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center text-label-md font-label-md shrink-0">ZT</div>
+<span class="font-title-md text-title-md text-on-surface whitespace-nowrap">Zeynep Tunç</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">0542 619 33 04</td>
+<td class="py-3.5 px-3 text-on-surface whitespace-nowrap">Bursa</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">22.12.2024</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">1</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">1</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-primary whitespace-nowrap">12.400 TL</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">10.02.2025</td>
+<td class="py-3.5 px-4 text-right">
+<button class="detail-btn px-3 py-1.5 rounded-lg bg-primary-container/10 text-primary text-label-md font-label-md hover:bg-primary-container hover:text-on-primary active:scale-[0.98] transition-all" type="button">Detay</button>
+</td>
+</tr>
+<!-- Row 4: Mert Sarı -->
+<tr class="customer-row cursor-pointer hover:bg-surface-container-low/60 transition-colors" data-customer-id="4">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center text-label-md font-label-md shrink-0">MS</div>
+<span class="font-title-md text-title-md text-on-surface whitespace-nowrap">Mert Sarı</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">0505 891 44 72</td>
+<td class="py-3.5 px-3 text-on-surface whitespace-nowrap">Antalya</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">08.01.2025</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">2</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">1</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-primary whitespace-nowrap">19.800 TL</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">14.02.2025</td>
+<td class="py-3.5 px-4 text-right">
+<button class="detail-btn px-3 py-1.5 rounded-lg bg-primary-container/10 text-primary text-label-md font-label-md hover:bg-primary-container hover:text-on-primary active:scale-[0.98] transition-all" type="button">Detay</button>
+</td>
+</tr>
+<!-- Row 5: Elif Güneş -->
+<tr class="customer-row cursor-pointer hover:bg-surface-container-low/60 transition-colors" data-customer-id="5">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center text-label-md font-label-md shrink-0">EG</div>
+<span class="font-title-md text-title-md text-on-surface whitespace-nowrap">Elif Güneş</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">0536 304 92 11</td>
+<td class="py-3.5 px-3 text-on-surface whitespace-nowrap">Ankara</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">19.10.2024</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">4</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">4</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-primary whitespace-nowrap">56.200 TL</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">12.02.2025</td>
+<td class="py-3.5 px-4 text-right">
+<button class="detail-btn px-3 py-1.5 rounded-lg bg-primary-container/10 text-primary text-label-md font-label-md hover:bg-primary-container hover:text-on-primary active:scale-[0.98] transition-all" type="button">Detay</button>
+</td>
+</tr>
+<!-- Row 6: Kaan Özkan -->
+<tr class="customer-row cursor-pointer hover:bg-surface-container-low/60 transition-colors" data-customer-id="6">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center text-label-md font-label-md shrink-0">KÖ</div>
+<span class="font-title-md text-title-md text-on-surface whitespace-nowrap">Kaan Özkan</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">0535 512 67 40</td>
+<td class="py-3.5 px-3 text-on-surface whitespace-nowrap">İstanbul</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">27.01.2025</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">1</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">0</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-primary whitespace-nowrap">8.500 TL</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">17.02.2025</td>
+<td class="py-3.5 px-4 text-right">
+<button class="detail-btn px-3 py-1.5 rounded-lg bg-primary-container/10 text-primary text-label-md font-label-md hover:bg-primary-container hover:text-on-primary active:scale-[0.98] transition-all" type="button">Detay</button>
+</td>
+</tr>
+<!-- Row 7: Deniz Aydın -->
+<tr class="customer-row cursor-pointer hover:bg-surface-container-low/60 transition-colors" data-customer-id="7">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center text-label-md font-label-md shrink-0">DA</div>
+<span class="font-title-md text-title-md text-on-surface whitespace-nowrap">Deniz Aydın</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">0544 218 09 53</td>
+<td class="py-3.5 px-3 text-on-surface whitespace-nowrap">İzmir</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">05.12.2024</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">2</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">2</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-primary whitespace-nowrap">24.000 TL</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">09.02.2025</td>
+<td class="py-3.5 px-4 text-right">
+<button class="detail-btn px-3 py-1.5 rounded-lg bg-primary-container/10 text-primary text-label-md font-label-md hover:bg-primary-container hover:text-on-primary active:scale-[0.98] transition-all" type="button">Detay</button>
+</td>
+</tr>
+<!-- Row 8: Selin Yılmaz -->
+<tr class="customer-row cursor-pointer hover:bg-surface-container-low/60 transition-colors" data-customer-id="8">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center text-label-md font-label-md shrink-0">SY</div>
+<span class="font-title-md text-title-md text-on-surface whitespace-nowrap">Selin Yılmaz</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">0538 940 12 65</td>
+<td class="py-3.5 px-3 text-on-surface whitespace-nowrap">Konya</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">11.01.2025</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">1</td>
+<td class="py-3.5 px-3 text-center font-label-lg text-on-surface">1</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-primary whitespace-nowrap">14.200 TL</td>
+<td class="py-3.5 px-3 text-on-surface-variant whitespace-nowrap">04.02.2025</td>
+<td class="py-3.5 px-4 text-right">
+<button class="detail-btn px-3 py-1.5 rounded-lg bg-primary-container/10 text-primary text-label-md font-label-md hover:bg-primary-container hover:text-on-primary active:scale-[0.98] transition-all" type="button">Detay</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Right: Fixed/Open Detail Panel (4 cols on xl) -->
+<aside class="xl:col-span-4 bg-surface-container-lowest rounded-2xl navy-panel-shadow p-space-lg sticky top-24" id="detailPanel">
+<!-- Customer Header -->
+<div class="flex items-center gap-3.5 pb-space-md border-b border-surface-container">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-title-md font-title-md shrink-0" id="detailAvatar">
+              AK
+            </div>
+<div>
+<h2 class="text-title-lg font-title-lg text-primary" id="detailName">Ahmet Kaya – İzmir</h2>
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-on-surface-variant mt-0.5">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+                Aktif Müşteri
+              </span>
+</div>
+</div>
+<!-- Contact Information -->
+<div class="py-space-md border-b border-surface-container space-y-3">
+<h3 class="text-label-md font-label-md text-on-surface-variant">İletişim Bilgileri</h3>
+<div class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary-container">call</span>
+<span id="detailPhone">0532 418 29 10</span>
+</div>
+<div class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary-container">mail</span>
+<span id="detailEmail">ahmet.kaya@ornekmail.com</span>
+</div>
+<div class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-primary-container">location_on</span>
+<span id="detailCity">İzmir</span>
+</div>
+</div>
+<!-- Transaction List -->
+<div class="py-space-md border-b border-surface-container space-y-3">
+<h3 class="text-label-md font-label-md text-on-surface-variant">İşlem Listesi</h3>
+<div class="space-y-2.5" id="detailTransactions">
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-primary-container">directions_car</span>
+<span class="text-label-lg font-label-lg text-primary">#AK-10482</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm">Ekspertiz</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-primary-container">local_shipping</span>
+<span class="text-label-lg font-label-lg text-primary">#AK-10301</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-label-sm font-label-sm">Teslim edildi</span>
+</div>
+</div>
+</div>
+<!-- Total Paid Amount -->
+<div class="py-space-md flex items-center justify-between">
+<span class="text-body-md font-body-md text-on-surface-variant">Toplam ödenen tutar</span>
+<span class="text-headline-sm font-headline-sm text-primary" id="detailTotal">17.000 TL</span>
+</div>
+<!-- Action Buttons -->
+<div class="pt-2 grid grid-cols-2 gap-2.5">
+<button class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-secondary-container text-on-secondary text-label-lg font-label-lg shadow-sm hover:opacity-95 active:scale-[0.98] transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Ara</span>
+</button>
+<button class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-primary-container text-on-primary text-label-lg font-label-lg hover:bg-primary active:scale-[0.98] transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</button>
+<button class="col-span-2 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-error/40 text-error bg-error-container/20 text-label-lg font-label-lg hover:bg-error-container/40 active:scale-[0.98] transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">block</span>
+<span>Hesabı dondur</span>
+</button>
+</div>
+</aside>
+</div>
+</main>
+</div>
+<script>
+    const customers = {
+      "1": {
+        initials: "AK",
+        name: "Ahmet Kaya",
+        city: "İzmir",
+        phone: "0532 418 29 10",
+        email: "ahmet.kaya@ornekmail.com",
+        total: "17.000 TL",
+        transactions: [
+          { id: "#AK-10482", status: "Ekspertiz", badgeClass: "bg-secondary-fixed text-on-secondary-fixed", icon: "directions_car" },
+          { id: "#AK-10301", status: "Teslim edildi", badgeClass: "bg-primary-fixed text-on-primary-fixed", icon: "local_shipping" }
+        ]
+      },
+      "2": {
+        initials: "BD",
+        name: "Burak Demir",
+        city: "İstanbul",
+        phone: "0533 742 15 88",
+        email: "burak.demir@ornekmail.com",
+        total: "42.500 TL",
+        transactions: [
+          { id: "#AK-10410", status: "Teslim edildi", badgeClass: "bg-primary-fixed text-on-primary-fixed", icon: "local_shipping" },
+          { id: "#AK-10244", status: "Teslim edildi", badgeClass: "bg-primary-fixed text-on-primary-fixed", icon: "local_shipping" }
+        ]
+      },
+      "3": {
+        initials: "ZT",
+        name: "Zeynep Tunç",
+        city: "Bursa",
+        phone: "0542 619 33 04",
+        email: "zeynep.tunc@ornekmail.com",
+        total: "12.400 TL",
+        transactions: [
+          { id: "#AK-10388", status: "Teslim edildi", badgeClass: "bg-primary-fixed text-on-primary-fixed", icon: "local_shipping" }
+        ]
+      },
+      "4": {
+        initials: "MS",
+        name: "Mert Sarı",
+        city: "Antalya",
+        phone: "0505 891 44 72",
+        email: "mert.sari@ornekmail.com",
+        total: "19.800 TL",
+        transactions: [
+          { id: "#AK-10455", status: "Ekspertiz", badgeClass: "bg-secondary-fixed text-on-secondary-fixed", icon: "directions_car" }
+        ]
+      },
+      "5": {
+        initials: "EG",
+        name: "Elif Güneş",
+        city: "Ankara",
+        phone: "0536 304 92 11",
+        email: "elif.gunes@ornekmail.com",
+        total: "56.200 TL",
+        transactions: [
+          { id: "#AK-10392", status: "Teslim edildi", badgeClass: "bg-primary-fixed text-on-primary-fixed", icon: "local_shipping" }
+        ]
+      },
+      "6": {
+        initials: "KÖ",
+        name: "Kaan Özkan",
+        city: "İstanbul",
+        phone: "0535 512 67 40",
+        email: "kaan.ozkan@ornekmail.com",
+        total: "8.500 TL",
+        transactions: [
+          { id: "#AK-10490", status: "Ekspertiz", badgeClass: "bg-secondary-fixed text-on-secondary-fixed", icon: "directions_car" }
+        ]
+      },
+      "7": {
+        initials: "DA",
+        name: "Deniz Aydın",
+        city: "İzmir",
+        phone: "0544 218 09 53",
+        email: "deniz.aydin@ornekmail.com",
+        total: "24.000 TL",
+        transactions: [
+          { id: "#AK-10350", status: "Teslim edildi", badgeClass: "bg-primary-fixed text-on-primary-fixed", icon: "local_shipping" }
+        ]
+      },
+      "8": {
+        initials: "SY",
+        name: "Selin Yılmaz",
+        city: "Konya",
+        phone: "0538 940 12 65",
+        email: "selin.yilmaz@ornekmail.com",
+        total: "14.200 TL",
+        transactions: [
+          { id: "#AK-10319", status: "Teslim edildi", badgeClass: "bg-primary-fixed text-on-primary-fixed", icon: "local_shipping" }
+        ]
+      }
+    };
+
+    const rows = document.querySelectorAll(".customer-row");
+    const detailAvatar = document.getElementById("detailAvatar");
+    const detailName = document.getElementById("detailName");
+    const detailPhone = document.getElementById("detailPhone");
+    const detailEmail = document.getElementById("detailEmail");
+    const detailCity = document.getElementById("detailCity");
+    const detailTotal = document.getElementById("detailTotal");
+    const detailTransactions = document.getElementById("detailTransactions");
+
+    function selectCustomer(id) {
+      const data = customers[id];
+      if (!data) return;
+
+      rows.forEach((row) => {
+        const btn = row.querySelector(".detail-btn");
+        if (row.dataset.customerId === id) {
+          row.classList.add("bg-primary-fixed/35", "hover:bg-primary-fixed/45");
+          row.classList.remove("hover:bg-surface-container-low/60");
+          btn.classList.add("bg-primary-container", "text-on-primary");
+          btn.classList.remove("bg-primary-container/10", "text-primary");
+        } else {
+          row.classList.remove("bg-primary-fixed/35", "hover:bg-primary-fixed/45");
+          row.classList.add("hover:bg-surface-container-low/60");
+          btn.classList.remove("bg-primary-container", "text-on-primary");
+          btn.classList.add("bg-primary-container/10", "text-primary");
+        }
+      });
+
+      detailAvatar.textContent = data.initials;
+      detailName.textContent = `${data.name} – ${data.city}`;
+      detailPhone.textContent = data.phone;
+      detailEmail.textContent = data.email;
+      detailCity.textContent = data.city;
+      detailTotal.textContent = data.total;
+
+      detailTransactions.innerHTML = data.transactions.map((t) => `
+        <div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[18px] text-primary-container">${t.icon}</span>
+            <span class="text-label-lg font-label-lg text-primary">${t.id}</span>
+          </div>
+          <span class="px-2.5 py-1 rounded-full ${t.badgeClass} text-label-sm font-label-sm">${t.status}</span>
+        </div>
+      `).join("");
+    }
+
+    rows.forEach((row) => {
+      row.addEventListener("click", () => {
+        selectCustomer(row.dataset.customerId);
+      });
+    });
+
+    const searchInput = document.getElementById("customerSearch");
+    const cityFilter = document.getElementById("cityFilter");
+
+    function filterRows() {
+      const query = searchInput.value.toLowerCase().trim();
+      const city = cityFilter.value;
+
+      rows.forEach((row) => {
+        const text = row.textContent.toLowerCase();
+        const rowCity = row.children[2].textContent.trim();
+        const matchesQuery = !query || text.includes(query);
+        const matchesCity = !city || rowCity === city;
+        row.style.display = matchesQuery && matchesCity ? "" : "none";
+      });
+    }
+
+    searchInput.addEventListener("input", filterRows);
+    cityFilter.addEventListener("change", filterRows);
+  </script>
+</body></html>

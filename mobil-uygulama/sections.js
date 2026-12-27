@@ -154,73 +154,7 @@ function Hero() {
     lines.push('', 'Ön plan ve fiyat bilgisi alabilir miyim?');
     openWhatsApp(lines.join('\n'));
   };
-  const phones = [{
-    el: /*#__PURE__*/React.createElement(TaxiApp, null),
-    bg: '#ffffff',
-    tint: 'dark',
-    t: 'Taksi',
-    s: 'Uber gibi'
-  }, {
-    el: /*#__PURE__*/React.createElement(FoodApp, null),
-    bg: '#ff7c3e',
-    tint: 'light',
-    t: 'Yemek siparişi',
-    s: 'Yemeksepeti gibi'
-  }, {
-    el: /*#__PURE__*/React.createElement(BookingApp, null),
-    bg: '#0bbf9e',
-    tint: 'light',
-    t: 'Randevu',
-    s: 'Kuaför, klinik'
-  }, {
-    el: /*#__PURE__*/React.createElement(EmlakApp, null),
-    bg: '#ffffff',
-    tint: 'dark',
-    t: 'Emlak ve ilan',
-    s: 'Sahibinden gibi'
-  }, {
-    el: /*#__PURE__*/React.createElement(ShopApp, null),
-    bg: '#ffffff',
-    tint: 'dark',
-    t: 'E-ticaret',
-    s: 'Trendyol gibi'
-  }, {
-    el: /*#__PURE__*/React.createElement(MapApp, null),
-    bg: '#13243a',
-    tint: 'light',
-    t: 'Kurye takibi',
-    s: 'Getir gibi'
-  }, {
-    el: /*#__PURE__*/React.createElement(SocialApp, null),
-    bg: '#ffffff',
-    tint: 'dark',
-    t: 'Sosyal medya',
-    s: 'Instagram gibi'
-  }, {
-    el: /*#__PURE__*/React.createElement(EduApp, null),
-    bg: '#16a34a',
-    tint: 'light',
-    t: 'Online kurs',
-    s: 'Udemy gibi'
-  }, {
-    el: /*#__PURE__*/React.createElement(FitApp, null),
-    bg: '#0a0a0f',
-    tint: 'light',
-    t: 'Spor & sağlık',
-    s: 'Spor salonu, diyetisyen'
-  }, {
-    el: /*#__PURE__*/React.createElement(FintechApp, null),
-    bg: '#0e0a18',
-    tint: 'light',
-    t: 'Cüzdan & ödeme',
-    s: 'Papara gibi'
-  }, {
-    el: /*#__PURE__*/React.createElement(MusicApp, null),
-    bg: '#2a0a3a',
-    tint: 'light',
-    t: 'Müzik & podcast',
-    s: 'Spotify gibi'
-  }];
+  const phones = window.GERCEK;
   const phRef = React.useRef(null);
   const slide = dir => {
     const el = phRef.current;
@@ -332,10 +266,16 @@ function Hero() {
     key: i
   }, /*#__PURE__*/React.createElement(PhoneFrame, {
     width: 238,
-    statusBg: p.bg,
-    statusTint: p.tint,
+    statusBg: "#ffffff",
+    statusTint: "dark",
     glow: "rgba(0,120,160,.20)"
-  }, p.el), /*#__PURE__*/React.createElement("b", null, p.t), /*#__PURE__*/React.createElement("small", null, p.s)))), /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement(GercekEkran, {
+    g: p
+  })), /*#__PURE__*/React.createElement("b", null, p.title), React.createElement(RefEtiket, {
+    g: p
+  }), /*#__PURE__*/React.createElement(DemoyuGor, {
+    g: p
+  })))), /*#__PURE__*/React.createElement("div", {
     className: "wrap hp-nav"
   }, /*#__PURE__*/React.createElement("span", {
     className: "hp-hint"
@@ -816,7 +756,9 @@ function WhiteLabel() {
     statusBg: "#ffffff",
     statusTint: "dark",
     glow: "rgba(0,164,209,.35)"
-  }, /*#__PURE__*/React.createElement(ShopApp, null))), /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement(GercekEkran, {
+    g: window.GERCEK[4]
+  }))), /*#__PURE__*/React.createElement("div", {
     className: "wl-badge b1"
   }, /*#__PURE__*/React.createElement("span", null, "Aa"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("b", null, "Sizin logonuz"), /*#__PURE__*/React.createElement("small", null, "Ma\u011Fazada ve uygulamada"))), /*#__PURE__*/React.createElement("div", {
     className: "wl-badge b2"

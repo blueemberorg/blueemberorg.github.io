@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8"><meta name="robots" content="noindex"><link rel="stylesheet" href="../f/f.css"><style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Plus Jakarta Sans,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.absolute{position:absolute}.relative{position:relative}.left-3\.5{left:.875rem}.right-1\.5{right:.375rem}.top-1\.5{top:.375rem}.top-1\/2{top:50%}.mx-0\.5{margin-left:.125rem;margin-right:.125rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:.5rem}.ml-1{margin-left:.25rem}.mt-0\.5{margin-top:.125rem}.mt-1\.5{margin-top:.375rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[1040px\]{width:1040px}.w-\[1280px\]{width:1280px}.w-\[240px\]{width:240px}.w-\[380px\]{width:380px}.w-full{width:100%}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-\[610px_362px\]{grid-template-columns:610px 362px}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-l-4{border-left-width:4px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-\[\#151F2B\]\/40{border-color:rgba(21,31,43,.4)}.border-\[\#2A3B50\]\/40{border-color:rgba(42,59,80,.4)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-orange-200{--tw-border-opacity:1;border-color:rgb(254 215 170/var(--tw-border-opacity,1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175/var(--tw-border-opacity,1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-200\/60{border-color:rgba(226,232,240,.6)}.border-slate-200\/70{border-color:rgba(226,232,240,.7)}.border-slate-200\/80{border-color:rgba(226,232,240,.8)}.border-slate-200\/90{border-color:rgba(226,232,240,.9)}.border-l-\[\#F2541B\]{--tw-border-opacity:1;border-left-color:rgb(242 84 27/var(--tw-border-opacity,1))}.bg-\[\#1E2A3A\]{--tw-bg-opacity:1;background-color:rgb(30 42 58/var(--tw-bg-opacity,1))}.bg-\[\#F2541B\]{--tw-bg-opacity:1;background-color:rgb(242 84 27/var(--tw-bg-opacity,1))}.bg-\[\#F6F7F9\]{--tw-bg-opacity:1;background-color:rgb(246 247 249/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-orange-50{--tw-bg-opacity:1;background-color:rgb(255 247 237/var(--tw-bg-opacity,1))}.bg-orange-50\/60{background-color:rgba(255,247,237,.6)}.bg-rose-50\/50{background-color:rgba(255,241,242,.5)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-400{--tw-bg-opacity:1;background-color:rgb(148 163 184/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-50\/60{background-color:rgba(248,250,252,.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-1{padding:.25rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem}.pb-3,.py-3{padding-bottom:.75rem}.pl-10{padding-left:2.5rem}.pl-2{padding-left:.5rem}.pr-4{padding-right:1rem}.pt-2{padding-top:.5rem}.pt-2\.5{padding-top:.625rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-\[10\.5px\]{font-size:10.5px}.text-\[10px\]{font-size:10px}.text-\[11\.5px\]{font-size:11.5px}.text-\[11px\]{font-size:11px}.text-\[12\.5px\]{font-size:12.5px}.text-\[12px\]{font-size:12px}.text-\[13px\]{font-size:13px}.text-\[14px\]{font-size:14px}.text-\[15px\]{font-size:15px}.text-\[16px\]{font-size:16px}.text-\[17px\]{font-size:17px}.text-\[20px\]{font-size:20px}.text-\[22px\]{font-size:22px}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.lowercase{text-transform:lowercase}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-\[\#1E2A3A\]{--tw-text-opacity:1;color:rgb(30 42 58/var(--tw-text-opacity,1))}.text-\[\#F2541B\]{--tw-text-opacity:1;color:rgb(242 84 27/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-slate-400::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.opacity-80{opacity:.8}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[\#F2541B\]\/20{--tw-shadow-color:rgba(242,84,27,.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-\[\#F2541B\]\/25{--tw-shadow-color:rgba(242,84,27,.25);--tw-shadow:var(--tw-shadow-colored)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:border-\[\#F2541B\]\/30:hover{border-color:rgba(242,84,27,.3)}.hover\:bg-\[\#2A3B50\]\/40:hover{background-color:rgba(42,59,80,.4)}.hover\:bg-\[\#2A3B50\]\/50:hover{background-color:rgba(42,59,80,.5)}.hover\:bg-\[\#DD450F\]:hover{--tw-bg-opacity:1;background-color:rgb(221 69 15/var(--tw-bg-opacity,1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.hover\:bg-rose-100\/60:hover{background-color:rgba(255,228,230,.6)}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-slate-50\/80:hover{background-color:rgba(248,250,252,.8)}.hover\:text-\[\#DD450F\]:hover{--tw-text-opacity:1;color:rgb(221 69 15/var(--tw-text-opacity,1))}.hover\:text-\[\#F2541B\]:hover{--tw-text-opacity:1;color:rgb(242 84 27/var(--tw-text-opacity,1))}.hover\:text-red-400:hover{--tw-text-opacity:1;color:rgb(248 113 113/var(--tw-text-opacity,1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.focus\:border-\[\#F2541B\]:focus{--tw-border-opacity:1;border-color:rgb(242 84 27/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-\[\#F2541B\]:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(242 84 27/var(--tw-ring-opacity,1))}.disabled\:opacity-50:disabled{opacity:.5}</style><script src="cfg.js"></script><script src="../f/y.js"></script><script src="../f/n.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yönetim Paneli - Kuryeler</title>
+  <!-- Google Fonts & Material Symbols -->
+  
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+    .material-symbols-outlined.fill-1 {
+      font-variation-settings: 'FILL' 1;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #F6F7F9;
+      color: #1E2A3A;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F4F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="bg-[#F6F7F9] text-[#1E2A3A] antialiased">
+  <div class="flex min-h-screen w-[1280px] mx-auto bg-[#F6F7F9] shadow-2xl relative overflow-hidden">
+    
+    <!-- SOL YAN MENÜ (240px sabit) -->
+    <aside class="w-[240px] bg-[#1E2A3A] text-slate-300 flex flex-col justify-between shrink-0 select-none border-r border-[#151F2B]/40">
+      <div>
+        <!-- Logo Alanı -->
+        <div class="p-5 flex items-center gap-3 border-b border-[#2A3B50]/40">
+          <div class="w-10 h-10 rounded-xl bg-[#F2541B] flex items-center justify-center text-white shadow-md shadow-[#F2541B]/20">
+            <span class="material-symbols-outlined fill-1 text-[22px]">local_shipping</span>
+          </div>
+          <div>
+            <h1 class="text-white font-bold text-[15px] tracking-tight leading-tight">Özel VIP Kurye</h1>
+            <p class="text-[11px] text-slate-400 font-medium">Yönetim Paneli</p>
+          </div>
+        </div>
+
+        <!-- Menü Navigasyon Listesi -->
+        <nav class="p-3 space-y-1 text-[13px] font-medium">
+          <!-- 1. Dashboard -->
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-[#2A3B50]/50 transition-colors">
+            <span class="material-symbols-outlined text-[20px]">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+
+          <!-- 2. Gönderiler -->
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-[#2A3B50]/50 transition-colors">
+            <span class="material-symbols-outlined text-[20px]">inventory_2</span>
+            <span>Gönderiler</span>
+          </a>
+
+          <!-- 3. Kuryeler (AKTİF - Turuncu Zemin) -->
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl bg-[#F2541B] text-white font-semibold shadow-md shadow-[#F2541B]/25">
+            <span class="material-symbols-outlined text-[20px] fill-1">two_wheeler</span>
+            <span>Kuryeler</span>
+          </a>
+
+          <!-- 4. Başvurular (Turuncu rozet 3) -->
+          <a href="#" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-[#2A3B50]/50 transition-colors">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]">assignment_ind</span>
+              <span>Başvurular</span>
+            </div>
+            <span class="bg-[#F2541B] text-white text-[11px] font-bold px-2 py-0.5 rounded-full">3</span>
+          </a>
+
+          <!-- 5. Kurumsal Müşteriler -->
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-[#2A3B50]/50 transition-colors">
+            <span class="material-symbols-outlined text-[20px]">apartment</span>
+            <span>Kurumsal Müşteriler</span>
+          </a>
+
+          <!-- 6. Bayiler -->
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-[#2A3B50]/50 transition-colors">
+            <span class="material-symbols-outlined text-[20px]">store</span>
+            <span>Bayiler</span>
+          </a>
+
+          <!-- 7. Fiyatlandırma -->
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-[#2A3B50]/50 transition-colors">
+            <span class="material-symbols-outlined text-[20px]">payments</span>
+            <span>Fiyatlandırma</span>
+          </a>
+
+          <!-- 8. Raporlar -->
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-[#2A3B50]/50 transition-colors">
+            <span class="material-symbols-outlined text-[20px]">bar_chart</span>
+            <span>Raporlar</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Menü Alt: Çıkış yap -->
+      <div class="p-3 border-t border-[#2A3B50]/40">
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-slate-400 hover:text-red-400 hover:bg-[#2A3B50]/40 transition-colors text-[13px] font-medium">
+          <span class="material-symbols-outlined text-[20px]">logout</span>
+          <span>Çıkış yap</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- SAĞ İÇERİK ALANI (1040px) -->
+    <div class="w-[1040px] flex flex-col min-h-screen bg-[#F6F7F9]">
+      
+      <!-- Üst Bar (Header - Beyaz, 64px) -->
+      <header class="h-16 bg-white border-b border-slate-200/80 px-6 flex items-center justify-between shrink-0">
+        <!-- Arama Çubuğu -->
+        <div class="relative w-[380px]">
+          <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-[20px]">search</span>
+          <input 
+            type="text" 
+            placeholder="Takip no, müşteri veya kurye ara..." 
+            class="w-full bg-[#F6F7F9] border border-slate-200 rounded-xl pl-10 pr-4 py-2 text-[13px] text-slate-700 placeholder-slate-400 focus:outline-none focus:border-[#F2541B] focus:ring-1 focus:ring-[#F2541B] transition-all"
+          />
+        </div>
+
+        <!-- Sağ Taraf: Tarih, Bildirim, Kullanıcı -->
+        <div class="flex items-center gap-4">
+          <!-- Tarih Rozeti -->
+          <div class="flex items-center gap-2 bg-[#F6F7F9] border border-slate-200 px-3 py-1.5 rounded-xl text-[12px] font-semibold text-slate-600">
+            <span class="material-symbols-outlined text-[16px] text-slate-500">calendar_today</span>
+            <span>26 Kasım 2026</span>
+          </div>
+
+          <!-- Bildirim Zili -->
+          <button class="relative w-9 h-9 rounded-xl border border-slate-200 bg-[#F6F7F9] flex items-center justify-center text-slate-600 hover:text-[#F2541B] hover:border-[#F2541B]/30 transition-colors">
+            <span class="material-symbols-outlined text-[20px]">notifications</span>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 bg-[#F2541B] rounded-full"></span>
+          </button>
+
+          <!-- Profil Kullanıcı Bilgisi -->
+          <div class="flex items-center gap-3 pl-2 border-l border-slate-200">
+            <div class="text-right">
+              <div class="text-[13px] font-bold text-[#1E2A3A] leading-tight">Selin Kaya</div>
+              <div class="text-[11px] text-slate-400 font-medium">Merkez Yöneticisi</div>
+            </div>
+            <div class="w-9 h-9 rounded-xl bg-[#F2541B] text-white flex items-center justify-center font-bold text-[13px] shadow-sm shadow-[#F2541B]/20">
+              SK
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Ana İçerik Gövdesi -->
+      <main class="p-6 flex-1 flex flex-col gap-5 overflow-hidden">
+        
+        <!-- Üst Başlık & Sekmeler Barı -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-4">
+            <h2 class="text-[22px] font-extrabold text-[#1E2A3A] tracking-tight">Kuryeler</h2>
+            
+            <!-- Sekmeler (Tabs) -->
+            <div class="flex items-center bg-white border border-slate-200 p-1 rounded-xl gap-1 text-[12px] font-semibold">
+              <button class="px-3 py-1.5 rounded-lg bg-[#1E2A3A] text-white">
+                Tümü <span class="ml-1 opacity-80">31</span>
+              </button>
+              <button class="px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors">
+                Çevrimiçi <span class="ml-1 text-emerald-600 font-bold">23</span>
+              </button>
+              <button class="px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors">
+                Görevde <span class="ml-1 text-[#F2541B] font-bold">14</span>
+              </button>
+              <button class="px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors">
+                Çevrimdışı <span class="ml-1 text-slate-400 font-medium">8</span>
+              </button>
+              <button class="px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors">
+                Pasif <span class="ml-1 text-rose-500 font-medium">2</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Aksiyon Butonları -->
+          <div class="flex items-center gap-2">
+            <button class="flex items-center gap-1.5 px-3 py-2 bg-white border border-slate-200 rounded-xl text-[12px] font-semibold text-slate-700 hover:bg-slate-50 transition-colors shadow-sm">
+              <span class="material-symbols-outlined text-[17px] text-slate-500">file_download</span>
+              <span>Dışa Aktar (Excel)</span>
+            </button>
+            <button class="flex items-center gap-1.5 px-3.5 py-2 bg-[#F2541B] hover:bg-[#DD450F] text-white rounded-xl text-[12px] font-bold transition-colors shadow-sm shadow-[#F2541B]/20">
+              <span class="material-symbols-outlined text-[17px]">add</span>
+              <span>Yeni Kurye Ekle</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2 Kolonlu Düzen: Sol Tablo (~620px), Sağ Detay Paneli (~400px) -->
+        <div class="grid grid-cols-[610px_362px] gap-5 items-start">
+          
+          <!-- SOL KART: Kurye Tablosu (610px) -->
+          <div class="bg-white rounded-xl border border-slate-200/90 shadow-sm overflow-hidden flex flex-col">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-[12px]">
+                <thead>
+                  <tr class="bg-slate-50 border-b border-slate-200 text-slate-500 uppercase font-bold text-[10px] tracking-wider">
+                    <th class="py-3 px-3.5">Kurye</th>
+                    <th class="py-3 px-3">Araç ve Plaka</th>
+                    <th class="py-3 px-2 text-center">Durum</th>
+                    <th class="py-3 px-2.5 text-center">Bugün / Bu Ay</th>
+                    <th class="py-3 px-3 text-right">Bu Ay Hakediş</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 text-slate-700">
+                  
+                  <!-- Satır 1: Murat Kaya (SEÇİLİ - Sol Turuncu Çizgi & Açık Zemin) -->
+                  <tr class="bg-orange-50/60 font-medium transition-colors border-l-4 border-l-[#F2541B] cursor-pointer">
+                    <td class="py-2.5 px-3.5">
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-[#1E2A3A] text-white flex items-center justify-center font-bold text-[11px] shrink-0">
+                          MK
+                        </div>
+                        <div>
+                          <div class="font-bold text-[#1E2A3A] text-[12.5px] flex items-center gap-1.5">
+                            Murat Kaya
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#F2541B]"></span>
+                          </div>
+                          <div class="text-[11px] text-slate-400 font-normal">0534 892 14 55</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-2.5 px-3">
+                      <div class="flex items-center gap-1.5 text-slate-700">
+                        <span class="material-symbols-outlined text-[16px] text-slate-400">two_wheeler</span>
+                        <span class="font-semibold text-slate-800">34 ABC 123</span>
+                      </div>
+                      <div class="text-[10px] text-slate-400">Motosiklet · Honda Forza</div>
+                    </td>
+                    <td class="py-2.5 px-2 text-center">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold border border-emerald-200">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                        Çevrimiçi
+                      </span>
+                    </td>
+                    <td class="py-2.5 px-2.5 text-center">
+                      <span class="font-bold text-[#1E2A3A]">7</span>
+                      <span class="text-slate-400 mx-0.5">/</span>
+                      <span class="text-slate-600 font-semibold">86</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                      <span class="font-bold text-[#1E2A3A] text-[12.5px]">₺4.300</span>
+                    </td>
+                  </tr>
+
+                  <!-- Satır 2: Ahmet Kaya (Görevde) -->
+                  <tr class="hover:bg-slate-50/80 transition-colors cursor-pointer">
+                    <td class="py-2.5 px-3.5">
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-[11px] shrink-0">
+                          AK
+                        </div>
+                        <div>
+                          <div class="font-bold text-[#1E2A3A] text-[12.5px]">Ahmet Kaya</div>
+                          <div class="text-[11px] text-slate-400 font-normal">0532 114 98 70</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-2.5 px-3">
+                      <div class="flex items-center gap-1.5 text-slate-700">
+                        <span class="material-symbols-outlined text-[16px] text-slate-400">two_wheeler</span>
+                        <span class="font-semibold text-slate-800">34 KRY 12</span>
+                      </div>
+                      <div class="text-[10px] text-slate-400">Motosiklet · Yamaha</div>
+                    </td>
+                    <td class="py-2.5 px-2 text-center">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-orange-50 text-[#F2541B] text-[11px] font-bold border border-orange-200">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#F2541B]"></span>
+                        Görevde
+                      </span>
+                    </td>
+                    <td class="py-2.5 px-2.5 text-center">
+                      <span class="font-bold text-[#1E2A3A]">9</span>
+                      <span class="text-slate-400 mx-0.5">/</span>
+                      <span class="text-slate-600 font-semibold">94</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                      <span class="font-bold text-[#1E2A3A] text-[12.5px]">₺4.700</span>
+                    </td>
+                  </tr>
+
+                  <!-- Satır 3: Burak Demir (Çevrimiçi) -->
+                  <tr class="hover:bg-slate-50/80 transition-colors cursor-pointer">
+                    <td class="py-2.5 px-3.5">
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-[11px] shrink-0">
+                          BD
+                        </div>
+                        <div>
+                          <div class="font-bold text-[#1E2A3A] text-[12.5px]">Burak Demir</div>
+                          <div class="text-[11px] text-slate-400 font-normal">0544 321 09 88</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-2.5 px-3">
+                      <div class="flex items-center gap-1.5 text-slate-700">
+                        <span class="material-symbols-outlined text-[16px] text-slate-400">two_wheeler</span>
+                        <span class="font-semibold text-slate-800">34 ED 409</span>
+                      </div>
+                      <div class="text-[10px] text-slate-400">Motosiklet · PCX 125</div>
+                    </td>
+                    <td class="py-2.5 px-2 text-center">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold border border-emerald-200">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                        Çevrimiçi
+                      </span>
+                    </td>
+                    <td class="py-2.5 px-2.5 text-center">
+                      <span class="font-bold text-[#1E2A3A]">5</span>
+                      <span class="text-slate-400 mx-0.5">/</span>
+                      <span class="text-slate-600 font-semibold">78</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                      <span class="font-bold text-[#1E2A3A] text-[12.5px]">₺3.900</span>
+                    </td>
+                  </tr>
+
+                  <!-- Satır 4: Caner Şen (Görevde - Ticari Araç) -->
+                  <tr class="hover:bg-slate-50/80 transition-colors cursor-pointer">
+                    <td class="py-2.5 px-3.5">
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-[11px] shrink-0">
+                          CŞ
+                        </div>
+                        <div>
+                          <div class="font-bold text-[#1E2A3A] text-[12.5px]">Caner Şen</div>
+                          <div class="text-[11px] text-slate-400 font-normal">0552 411 77 33</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-2.5 px-3">
+                      <div class="flex items-center gap-1.5 text-slate-700">
+                        <span class="material-symbols-outlined text-[16px] text-slate-400">local_shipping</span>
+                        <span class="font-semibold text-slate-800">34 VG 881</span>
+                      </div>
+                      <div class="text-[10px] text-slate-400">Hafif Ticari · Doblo</div>
+                    </td>
+                    <td class="py-2.5 px-2 text-center">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-orange-50 text-[#F2541B] text-[11px] font-bold border border-orange-200">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#F2541B]"></span>
+                        Görevde
+                      </span>
+                    </td>
+                    <td class="py-2.5 px-2.5 text-center">
+                      <span class="font-bold text-[#1E2A3A]">6</span>
+                      <span class="text-slate-400 mx-0.5">/</span>
+                      <span class="text-slate-600 font-semibold">62</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                      <span class="font-bold text-[#1E2A3A] text-[12.5px]">₺3.720</span>
+                    </td>
+                  </tr>
+
+                  <!-- Satır 5: Emre Koç (Çevrimiçi) -->
+                  <tr class="hover:bg-slate-50/80 transition-colors cursor-pointer">
+                    <td class="py-2.5 px-3.5">
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-[11px] shrink-0">
+                          EK
+                        </div>
+                        <div>
+                          <div class="font-bold text-[#1E2A3A] text-[12.5px]">Emre Koç</div>
+                          <div class="text-[11px] text-slate-400 font-normal">0535 600 21 14</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-2.5 px-3">
+                      <div class="flex items-center gap-1.5 text-slate-700">
+                        <span class="material-symbols-outlined text-[16px] text-slate-400">two_wheeler</span>
+                        <span class="font-semibold text-slate-800">34 TA 910</span>
+                      </div>
+                      <div class="text-[10px] text-slate-400">Motosiklet · NMAX 155</div>
+                    </td>
+                    <td class="py-2.5 px-2 text-center">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold border border-emerald-200">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                        Çevrimiçi
+                      </span>
+                    </td>
+                    <td class="py-2.5 px-2.5 text-center">
+                      <span class="font-bold text-[#1E2A3A]">8</span>
+                      <span class="text-slate-400 mx-0.5">/</span>
+                      <span class="text-slate-600 font-semibold">91</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                      <span class="font-bold text-[#1E2A3A] text-[12.5px]">₺4.550</span>
+                    </td>
+                  </tr>
+
+                  <!-- Satır 6: Selim Aydın (Çevrimdışı) -->
+                  <tr class="hover:bg-slate-50/80 transition-colors cursor-pointer">
+                    <td class="py-2.5 px-3.5">
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold text-[11px] shrink-0">
+                          SA
+                        </div>
+                        <div>
+                          <div class="font-bold text-slate-600 text-[12.5px]">Selim Aydın</div>
+                          <div class="text-[11px] text-slate-400 font-normal">0533 789 44 20</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-2.5 px-3">
+                      <div class="flex items-center gap-1.5 text-slate-500">
+                        <span class="material-symbols-outlined text-[16px] text-slate-400">two_wheeler</span>
+                        <span class="font-medium">34 VR 550</span>
+                      </div>
+                      <div class="text-[10px] text-slate-400">Motosiklet · Activa S</div>
+                    </td>
+                    <td class="py-2.5 px-2 text-center">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-medium border border-slate-200">
+                        <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                        Çevrimdışı
+                      </span>
+                    </td>
+                    <td class="py-2.5 px-2.5 text-center">
+                      <span class="font-bold text-slate-500">0</span>
+                      <span class="text-slate-400 mx-0.5">/</span>
+                      <span class="text-slate-500 font-medium">52</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                      <span class="font-bold text-slate-700 text-[12.5px]">₺2.600</span>
+                    </td>
+                  </tr>
+
+                  <!-- Satır 7: Ali Şen (Görevde) -->
+                  <tr class="hover:bg-slate-50/80 transition-colors cursor-pointer">
+                    <td class="py-2.5 px-3.5">
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-slate-200 text-slate-700 flex items-center justify-center font-bold text-[11px] shrink-0">
+                          AŞ
+                        </div>
+                        <div>
+                          <div class="font-bold text-[#1E2A3A] text-[12.5px]">Ali Şen</div>
+                          <div class="text-[11px] text-slate-400 font-normal">0536 991 32 10</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-2.5 px-3">
+                      <div class="flex items-center gap-1.5 text-slate-700">
+                        <span class="material-symbols-outlined text-[16px] text-slate-400">two_wheeler</span>
+                        <span class="font-semibold text-slate-800">34 GHY 78</span>
+                      </div>
+                      <div class="text-[10px] text-slate-400">Motosiklet · Pulsar NS</div>
+                    </td>
+                    <td class="py-2.5 px-2 text-center">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-orange-50 text-[#F2541B] text-[11px] font-bold border border-orange-200">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#F2541B]"></span>
+                        Görevde
+                      </span>
+                    </td>
+                    <td class="py-2.5 px-2.5 text-center">
+                      <span class="font-bold text-[#1E2A3A]">4</span>
+                      <span class="text-slate-400 mx-0.5">/</span>
+                      <span class="text-slate-600 font-semibold">68</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                      <span class="font-bold text-[#1E2A3A] text-[12.5px]">₺3.400</span>
+                    </td>
+                  </tr>
+
+                  <!-- Satır 8: Mehmet Demir (Çevrimdışı) -->
+                  <tr class="hover:bg-slate-50/80 transition-colors cursor-pointer">
+                    <td class="py-2.5 px-3.5">
+                      <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold text-[11px] shrink-0">
+                          MD
+                        </div>
+                        <div>
+                          <div class="font-bold text-slate-600 text-[12.5px]">Mehmet Demir</div>
+                          <div class="text-[11px] text-slate-400 font-normal">0542 120 54 99</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-2.5 px-3">
+                      <div class="flex items-center gap-1.5 text-slate-500">
+                        <span class="material-symbols-outlined text-[16px] text-slate-400">two_wheeler</span>
+                        <span class="font-medium">34 TL 418</span>
+                      </div>
+                      <div class="text-[10px] text-slate-400">Motosiklet · Honda Spacy</div>
+                    </td>
+                    <td class="py-2.5 px-2 text-center">
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-medium border border-slate-200">
+                        <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                        Çevrimdışı
+                      </span>
+                    </td>
+                    <td class="py-2.5 px-2.5 text-center">
+                      <span class="font-bold text-slate-500">0</span>
+                      <span class="text-slate-400 mx-0.5">/</span>
+                      <span class="text-slate-500 font-medium">45</span>
+                    </td>
+                    <td class="py-2.5 px-3 text-right">
+                      <span class="font-bold text-slate-700 text-[12.5px]">₺2.250</span>
+                    </td>
+                  </tr>
+
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Sayfalama (Pagination) -->
+            <div class="px-4 py-3 bg-slate-50/60 border-t border-slate-200 flex items-center justify-between text-[11px] text-slate-500">
+              <div>Toplam 31 kuryeden 1-8 arası gösteriliyor</div>
+              <div class="flex items-center gap-1">
+                <button class="w-7 h-7 flex items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-400 hover:text-slate-700 disabled:opacity-50" disabled>
+                  <span class="material-symbols-outlined text-[16px]">chevron_left</span>
+                </button>
+                <button class="w-7 h-7 flex items-center justify-center rounded-lg bg-[#F2541B] text-white font-bold">1</button>
+                <button class="w-7 h-7 flex items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">2</button>
+                <button class="w-7 h-7 flex items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">3</button>
+                <button class="w-7 h-7 flex items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">4</button>
+                <button class="w-7 h-7 flex items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">
+                  <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SAĞ KART: Kurye Detay Paneli (362px) -->
+          <div class="bg-white rounded-xl border border-slate-200/90 shadow-sm p-4 flex flex-col gap-4">
+            
+            <!-- Üst Kurye Profil Başlığı -->
+            <div class="flex items-start justify-between border-b border-slate-100 pb-3">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-[#1E2A3A] text-white flex items-center justify-center font-bold text-[16px] shadow-sm">
+                  MK
+                </div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <h3 class="font-extrabold text-[15px] text-[#1E2A3A]">Murat Kaya</h3>
+                    <span class="inline-flex items-center px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[10px] font-bold border border-emerald-200">Çevrimiçi</span>
+                  </div>
+                  <div class="text-[12px] text-slate-500 font-medium flex items-center gap-1.5 mt-0.5">
+                    <span>0534 892 14 55</span>
+                    <span class="text-slate-300">·</span>
+                    <span class="text-[11px] text-slate-400">Kayıt: 18.11.2026</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Ara Butonu -->
+              <a href="tel:05348921455" class="px-2.5 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 text-[11px] font-bold flex items-center gap-1 transition-colors">
+                <span class="material-symbols-outlined text-[15px]">call</span>
+                <span>Ara</span>
+              </a>
+            </div>
+
+            <!-- Bu Ay Özeti (3'lü Metrik Kartı) -->
+            <div>
+              <div class="text-[11px] uppercase tracking-wider font-bold text-slate-400 mb-2">Bu Ayın Performans Özeti</div>
+              <div class="grid grid-cols-3 gap-2 bg-[#F6F7F9] p-2.5 rounded-xl border border-slate-200/70">
+                <div class="text-center border-r border-slate-200">
+                  <div class="text-[15px] font-extrabold text-[#1E2A3A]">86</div>
+                  <div class="text-[10px] text-slate-500 font-medium">Teslimat</div>
+                </div>
+                <div class="text-center border-r border-slate-200">
+                  <div class="text-[15px] font-extrabold text-[#F2541B]">₺4.300</div>
+                  <div class="text-[10px] text-slate-500 font-medium">Hakediş</div>
+                </div>
+                <div class="text-center">
+                  <div class="text-[15px] font-extrabold text-slate-700">₺6.120</div>
+                  <div class="text-[10px] text-slate-500 font-medium">Kapıda Nakit</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Resmi Belgeler Listesi -->
+            <div>
+              <div class="flex items-center justify-between text-[11px] uppercase tracking-wider font-bold text-slate-400 mb-2">
+                <span>Resmi Belgeler (3/3 Tam)</span>
+                <span class="text-emerald-600 font-semibold lowercase flex items-center gap-1 text-[10.5px]">
+                  <span class="material-symbols-outlined text-[14px]">check_circle</span> onaylı
+                </span>
+              </div>
+              <div class="space-y-1.5">
+                
+                <!-- Belge 1: İkametgah -->
+                <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200/70 text-[11px]">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-slate-500 text-[16px]">home</span>
+                    <span class="font-medium text-slate-700">İkametgah belgesi</span>
+                  </div>
+                  <button class="text-[#F2541B] hover:text-[#DD450F] font-bold text-[11px] flex items-center gap-0.5">
+                    <span class="material-symbols-outlined text-[14px]">visibility</span>
+                    <span>Görüntüle</span>
+                  </button>
+                </div>
+
+                <!-- Belge 2: Adli Sicil Kaydı -->
+                <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200/70 text-[11px]">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-slate-500 text-[16px]">verified_user</span>
+                    <span class="font-medium text-slate-700">Adli sicil kaydı</span>
+                  </div>
+                  <button class="text-[#F2541B] hover:text-[#DD450F] font-bold text-[11px] flex items-center gap-0.5">
+                    <span class="material-symbols-outlined text-[14px]">visibility</span>
+                    <span>Görüntüle</span>
+                  </button>
+                </div>
+
+                <!-- Belge 3: Ehliyet -->
+                <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200/70 text-[11px]">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-slate-500 text-[16px]">badge</span>
+                    <span class="font-medium text-slate-700">Ehliyet (A2 & B)</span>
+                  </div>
+                  <button class="text-[#F2541B] hover:text-[#DD450F] font-bold text-[11px] flex items-center gap-0.5">
+                    <span class="material-symbols-outlined text-[14px]">visibility</span>
+                    <span>Görüntüle</span>
+                  </button>
+                </div>
+
+              </div>
+              
+              <!-- Gizlilik Notu -->
+              <p class="text-[10px] text-slate-400 mt-1.5 flex items-start gap-1">
+                <span class="material-symbols-outlined text-[13px] text-slate-400 shrink-0">lock</span>
+                <span>Adli sicil kaydı sadece yöneticiler tarafından görüntülenebilir.</span>
+              </p>
+            </div>
+
+            <!-- Son 5 İş Listesi -->
+            <div class="border-t border-slate-100 pt-2.5">
+              <div class="flex items-center justify-between text-[11px] uppercase tracking-wider font-bold text-slate-400 mb-2">
+                <span>Son 5 İş</span>
+                <span class="text-[10px] text-slate-400 font-normal">Bugün / Dün</span>
+              </div>
+              <div class="space-y-1.5 text-[11.5px]">
+                
+                <!-- İş 1 -->
+                <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200/60">
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-[#F2541B] text-[11px]">#KRY-2495</span>
+                    <span class="text-slate-600 font-medium">Çakmak → Şerifali</span>
+                  </div>
+                  <span class="font-bold text-slate-800">₺50</span>
+                </div>
+
+                <!-- İş 2 -->
+                <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200/60">
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-[#F2541B] text-[11px]">#KRY-2491</span>
+                    <span class="text-slate-600 font-medium">Yamanevler → Atatürk Mh.</span>
+                  </div>
+                  <span class="font-bold text-slate-800">₺50</span>
+                </div>
+
+                <!-- İş 3 -->
+                <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200/60">
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-[#F2541B] text-[11px]">#KRY-2488</span>
+                    <span class="text-slate-600 font-medium">İnkılap Mh. → Ihlamurkuyu</span>
+                  </div>
+                  <span class="font-bold text-slate-800">₺50</span>
+                </div>
+
+                <!-- İş 4 -->
+                <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200/60">
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-[#F2541B] text-[11px]">#KRY-2484</span>
+                    <span class="text-slate-600 font-medium">Tepeüstü → Dudullu OSB</span>
+                  </div>
+                  <span class="font-bold text-slate-800">₺50</span>
+                </div>
+
+                <!-- İş 5 -->
+                <div class="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200/60">
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-[#F2541B] text-[11px]">#KRY-2481</span>
+                    <span class="text-slate-600 font-medium">Kadıköy → Ataşehir</span>
+                  </div>
+                  <span class="font-bold text-slate-800">₺50</span>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Alt Pasif Yap Butonu -->
+            <div class="pt-2 border-t border-slate-100">
+              <button class="w-full py-2.5 rounded-xl border border-rose-300 bg-rose-50/50 hover:bg-rose-100/60 text-rose-600 font-bold text-[12px] flex items-center justify-center gap-1.5 transition-colors">
+                <span class="material-symbols-outlined text-[17px]">block</span>
+                <span>Hesabı pasif yap</span>
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </main>
+    </div>
+
+  </div>
+</body>
+</html>

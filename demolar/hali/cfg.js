@@ -1,0 +1,28 @@
+/* Halı Yıkama Sepeti: müşteri uygulaması + firma paneli, tek sipariş kaydı */
+window.DEMO={avatar:"hesap",bil:["Kesin fiyat onayınızı bekliyor", "Halılarınız yıkamada", "Deniz Halı Yıkama talebinizi onayladı"],tab:{"Ana Sayfa":"home","Sipariş":"siparisler","Favoriler":"favoriler","Hesabım":"hesap","Talepler":"f_talepler","Alım / Teslim":"f_olcum","Fiyatlar":"f_fiyat","Kazanç":"f_kazanc"},
+back:{firma:"home",servis:"firma",alindi:"home",takip:"siparisler",degerlendir:"siparisler",f_olcum:"f_talepler"},img:{home:"firma",favoriler:"firma"},
+act:{home:[["chevron_right","","firma"],["Puana göre","",""]],favoriler:[["chevron_right","","firma"]],firma:[["Servis Çağır","","servis"]],alindi:[["Siparişi Takip","","takip"],["Ana Sayfaya","","home"]],
+siparisler:[["Takip Et","","takip"],["Değerlendir","","degerlendir"],["Tekrar Sipariş","","servis"]],degerlendir:[["Değerlendirmeyi Gönder","Teşekkürler, yorumunuz yayınlandı","siparisler"]],takip:[["Mesaj","Mesaj penceresi açılıyor",""]],
+hesap:[["Siparişlerim","","siparisler"],["Firma paneline","Firma paneline geçiliyor","f_talepler"]],
+f_talepler:[["Ölçüm gir","","f_olcum"],["Rotayı Gör","Rota haritada açılıyor",""],["Adresi Aç","Yol tarifi açılıyor",""]],f_olcum:[["Fiyatı Müşteriye","2.480 TL müşteriye gönderildi, onay bekleniyor","f_talepler"],["Fotoğraf ekle","Fotoğraf eklendi",""]],f_fiyat:[["Fiyatları kaydet","Yeni fiyatlar müşteri uygulamasında",""]]}};
+(function(){var R=document.documentElement.style,sy=(location.pathname.split('/').pop()||'').replace('.html','');R.setProperty('--yo','#0B6E78');
+document.addEventListener('DOMContentLoaded',function(){var K=KAP('hali',{h:2,k:0,y:1,g:'Yarın',t:'12 Kasım',s:'12:00 – 15:00',onay:0,talep:1}),s=K.s;
+ var tl=function(n){return String(n).replace(/\B(?=(\d{3})+$)/g,'.')+' TL'},ozet=function(){return [s.h&&s.h+' halı',s.k&&s.k+' koltuk takımı',s.y&&s.y+' yorgan'].filter(Boolean).join(', ')||'Ürün seçilmedi'},tah=function(){return '~'+tl(s.h*840+s.k*2400+s.y*450)};
+ var B=function(re,r){return [].filter.call((r||document).querySelectorAll('button'),function(e){return re.test(e.textContent)})},metin=function(e,t){e.textContent=t};
+ var ya=function(re,r){var w=document.createTreeWalker(r||document.body,4),n,o=[];while(n=w.nextNode())if(re.test(n.data.trim()))o.push(n.parentElement);return o};
+ if(sy==='servis'){var A=ya(/^3 parça · /)[0],P=ya(/^3 Parça Seçili/)[0],T=ya(/^~2\.130 TL/)[0],sa=[['h','Halı'],['k','Koltuk'],['y','Yorgan']],S=[];
+  sa.forEach(function(x){var az=document.querySelector('button[aria-label^="'+(x[1]==='Halı'?'Halı':x[1])+'"][aria-label*="azalt"]'),ar=document.querySelector('button[aria-label^="'+x[1]+'"][aria-label*="artır"]');if(!az||!ar)return;var o=az.nextElementSibling;S.push([x[0],o,az]);
+   az.addEventListener('click',function(e){e.stopImmediatePropagation();s[x[0]]=Math.max(0,s[x[0]]-1);ciz()});ar.addEventListener('click',function(e){e.stopImmediatePropagation();s[x[0]]++;ciz()})});
+  var ciz=function(){S.forEach(function(q){metin(q[1],s[q[0]]);q[2].style.opacity=s[q[0]]?1:.4});var n=s.h+s.k+s.y;metin(A,n+' parça · '+s.g+', '+s.s.replace(/ /g,''));metin(P,n+' Parça Seçili');metin(T,tah());K.yaz()};
+  /* gün ve saat seçimi */
+  [/^(Bugün|Yarın|Cumartesi)/,/^\d\d:00/].forEach(function(re,i){var G=B(re).filter(function(b){return re.test(b.textContent.replace(/check_circle/g,'').trim())});if(G.length<2)return;var on=G.find(function(b){return /bg-primary/.test(b.className)})||G[1],off=G.find(function(b){return b!==on}),con=on.className,cof=off.className;
+   G.forEach(function(b){b.addEventListener('click',function(e){e.stopImmediatePropagation();G.forEach(function(q){q.className=q===b?con:cof;[].forEach.call(q.querySelectorAll('.material-symbols-outlined'),function(x){x.style.display=q===b?'':'none'});[].forEach.call(q.querySelectorAll('span,div'),function(x){if(!x.children.length)x.style.color=q===b?'#fff':''})});var t=b.textContent.replace(/check_circle/g,'').replace(/\s+/g,' ').trim();
+    if(i)s.s=t.match(/\d\d:00 – \d\d:00/)[0];else{s.g=t.split(' ')[0];s.t=t.slice(s.g.length+1)}ciz()})})});ciz();
+  B(/Talebi Gönder/)[0].addEventListener('click',function(){if(!(s.h+s.k+s.y))return SAY('En az bir ürün seçin');s.talep=1;s.onay=0;K.yaz();SAY('Talebiniz firmaya iletildi');setTimeout(function(){location.href='alindi.html'},900)})}
+ var M={'2 halı, 1 yorgan':ozet(),'~2.130 TL':tah(),'Yarın, 12:00 – 15:00':s.g+', '+s.s,'Yarın 12:00 – 15:00':s.g+' '+s.s};if(sy==='alindi'||sy==='f_talepler')DEGIS(M);
+ if(sy==='siparisler')DEGIS({'2 halı, 1 yorgan':ozet()});
+ if(sy==='takip'){var o=B(/Fiyatı Onayla/)[0],bit=function(){o.innerHTML='<span class="material-symbols-outlined text-[20px]">check_circle</span><span>Fiyat onaylandı</span>';o.style.opacity=.75;DEGIS({'Onayın bekleniyor':'Onaylandı'})};if(s.onay)bit();o.addEventListener('click',function(){if(s.onay)return;s.onay=1;K.yaz();bit();SAY('Fiyatı onayladınız, yıkama başladı')})}
+ if(sy==='f_talepler'){var kart=document.querySelector('[aria-labelledby="new-request-title"]'),kap=function(m){s.talep=0;K.yaz();kart.style.display='none';if(m)SAY(m)};if(!s.talep)kart.style.display='none';
+  B(/Kabul Et/).forEach(function(b){b.addEventListener('click',function(){kap('Kabul edildi, müşteriye bildirildi')})});B(/Reddet/).forEach(function(b){b.addEventListener('click',function(){kap('Talep reddedildi')})})}
+ if(sy==='home'||sy==='favoriler')[].forEach.call(document.querySelectorAll('article'),function(a){a.style.cursor='pointer';a.addEventListener('click',function(e){if(!e.target.closest('button'))location.href='firma.html'})});
+ addEventListener('storage',function(e){if(e.key==='demo_hali')location.reload()})})})();

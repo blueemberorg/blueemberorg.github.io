@@ -1,12 +1,9 @@
 (function () {
-  var VERSION = '20261010b';
+  var VERSION = '20261227a';
   var files = [
     'phone.js',
     'techlogos.js',
-    'screens1.js',
-    'screens2.js',
-    'screens3.js',
-    'screens4.js',
+    'gercek.js',
     'showcase.js',
     'sections.js',
     'form.js',

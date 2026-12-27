@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
 <link rel="stylesheet" href="/site-unify.css" />
 <link rel="stylesheet" href="/landing-shell.css?v=6" />
-<link rel="stylesheet" href="/firma-uygulamasi/styles.css?v=20261224a" />
+<link rel="stylesheet" href="/firma-uygulamasi/styles.css?v=20261227a" />
 <link rel="stylesheet" href="/mobile-menu.css?v=3" />
 <script type="application/ld+json">
 {
@@ -129,6 +129,7 @@
  ]
 }
 </script>
+<link rel="stylesheet" href="/demolar/demo.css?v=7" />
 </head>
 <body class="landing-body firma-page has-subnav">
 <header class="site-header site-header--with-subnav">
@@ -153,8 +154,8 @@
       </button>
     </div>
     <nav class="page-subnav" id="pageSubnav" aria-label="Sayfa bölümleri">
-      <div class="page-subnav-inner">
-        <a href="#galeri">Ekranlar</a><a href="#adimlar">Nasıl çalışır</a><a href="#ozellikler">Özellikler</a><a href="#sektorler">Sektörler</a><a href="#entegrasyonlar">Entegrasyonlar</a><a href="#surec">Süreç</a><a href="#paketler">Paketler</a><a href="#sss">SSS</a>
+      <div class="page-subnav-inner bd9">
+        <a href="#demolar">Demolar</a><a href="#referanslar">Referanslar</a><a href="#adimlar">Nasıl çalışır</a><a href="#ozellikler">Özellikler</a><a href="#sektorler">Sektörler</a><a href="#entegrasyonlar">Entegrasyonlar</a><a href="#surec">Süreç</a><a href="#paketler">Paketler</a><a href="#sss">SSS</a>
       </div>
     </nav>
   </header>
@@ -171,11 +172,12 @@
  </div>
  <div class="chips" id="heroChips"></div>
 </div>
+ <div class="tabs htabs" id="htabs" role="group" aria-label="Rol veya sektör seçin"></div>
  <div class="rail" id="rail"></div>
- <div class="railbar"><small id="railCount"></small><div style="display:flex;gap:12px"><span class="arr" onclick="rs(-1)"><span class="ms">chevron_left</span></span><span class="arr" onclick="rs(1)"><span class="ms">chevron_right</span></span></div></div>
+ <div class="railbar"><button type="button" class="btn btn-dark" id="heroDemo"></button><div style="display:flex;gap:12px"><span class="arr" onclick="rs(-1)" role="button" tabindex="0" aria-label="Önceki rol"><span class="ms">chevron_left</span></span><span class="arr" onclick="rs(1)" role="button" tabindex="0" aria-label="Sonraki rol"><span class="ms">chevron_right</span></span></div></div>
  <div class="wrap">
   <div class="more" id="moreMods"></div>
-  <div class="callout"><p>Firmanızın uygulaması<br>büyük ihtimalle hazır.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#galeri" class="btn btn-w">Ekranları dene</a><a href="#" class="btn btn-wa" onclick="openWA(DEF);return false"><span class="ms">chat</span>WhatsApp'tan yazın</a></div></div>
+  <div class="callout"><p>Firmanızın uygulaması<br>büyük ihtimalle hazır.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#demolar" class="btn btn-w">Demoları dene</a><a href="#" class="btn btn-wa" onclick="openWA(DEF);return false"><span class="ms">chat</span>WhatsApp'tan yazın</a></div></div>
  </div>
 </div>
 <div class="clients"><p>Bu markalar Blue Ember ile çalıştı</p><div class="brands"><div class="tr" id="brands"></div></div></div>
@@ -189,10 +191,22 @@
  <div class="tc"><div class="ic"><span class="ms">event_busy</span></div><b>Aylık zorunlu ücret yok</b><p>Kullanıcı başı aylık ücret yok. Bakım isterseniz ayrıca, istemezseniz hiç.</p></div>
 </div></section>
 
-<!-- GALLERY -->
-<section id="galeri" class="bgA"><div class="wrap">
- <div class="sec-head"><div><div class="eyebrow">Tüm uygulama tipleri</div><h2 class="h">Ekranlar hazır,<br><span class="g">dokun ve dene.</span></h2></div><p>Gerçek projelerimizden ekranlar. Telefonun üstüne gelin, ekran kayar. Kendi logonuz, renkleriniz ve iş akışınızla aynı uygulamayı birkaç haftada mağazaya çıkarıyoruz.</p></div>
- <div class="tabs" id="gtabs"></div>
+<!-- DEMOLAR -->
+<section class="bd" id="demolar"><div class="bd-w">
+ <div class="bd-h"><h2>Uygulamayı<br><span>şimdi deneyin.</span></h2><p>Telefonda dokunur gibi gezin: sipariş verin, form doldurun, onaylayın. Kayıt gerekmez, veriler örnektir.</p></div>
+ <div class="bd-big">
+  <div><h3>Genel firma uygulaması</h3><p>Üreten, satan ve dağıtan her firmaya uyan temel. Bir rol seçin, o kişinin ekranını görün.</p>
+   <div class="bd-rol"><button type="button" data-demo="genel" data-mod="tel" data-no="1">Patron</button><button type="button" data-demo="genel" data-mod="tel" data-no="5">Bayi</button><button type="button" data-demo="genel" data-mod="tel" data-no="8">Fabrika personeli</button><button type="button" data-demo="genel" data-mod="tel" data-no="11">Saha satış</button></div>
+   <div class="bd-act"><button type="button" class="bd-b" data-demo="genel" data-mod="tel">Mobil uygulamayı aç</button><button type="button" class="bd-b o" data-demo="genel" data-mod="web">Yönetim panelini aç</button></div></div>
+  <button type="button" class="bd-shot" data-demo="genel" aria-label="Genel demoyu aç"><span class="p"><img src="/demolar/kapak/genel-panel.jpg" width="1280" height="800" loading="lazy" alt="Yönetim paneli"></span><span class="t bd-ph"><img src="/demolar/kapak/genel.jpg" width="390" height="800" loading="lazy" alt="Patron ekranı"></span></button>
+ </div>
+</div></section>
+
+<!-- REFERANSLAR -->
+<section id="referanslar" class="bgA"><div class="wrap">
+ <div class="sec-head"><div><div class="eyebrow">Referanslarımız</div><h2 class="h">Bu uygulamaları<br><span class="g">biz yaptık.</span></h2></div><p>Bir firma seçin, uygulamasının ekranlarını görün. Telefona dokununca demosu açılır. Ekranlardaki kayıtlar örnektir.</p></div>
+ <div class="tabs" id="gtabs" role="group" aria-label="Referans firma seçin"></div>
+ <div class="gbilgi" id="gbilgi" hidden></div>
  <div class="ggrid" id="ggrid"></div>
 </div></section>
 
@@ -469,6 +483,7 @@
 </div></footer>
 <a href="https://wa.me/905370580038?text=Merhaba%2C%20firmam%20i%C3%A7in%20uygulama%20demosu%20g%C3%B6rmek%20istiyorum." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="WhatsApp">WA</a>
 <script src="/mobile-menu.js?v=2"></script>
-<script src="/firma-uygulamasi/app.js?v=20261224a"></script>
+<script src="/firma-uygulamasi/app.js?v=20261227a"></script>
+<script src="/demolar/demo.js?v=8" defer></script>
 </body>
 </html>

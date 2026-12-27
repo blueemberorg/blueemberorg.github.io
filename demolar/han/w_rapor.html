@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head><meta charset="utf-8"/><meta name="robots" content="noindex"><link rel="stylesheet" href="../f/f.css"><style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.left-0{left:0}.left-2\.5{left:.625rem}.left-72{left:18rem}.right-0{right:0}.right-2{right:.5rem}.right-2\.5{right:.625rem}.top-0{top:0}.top-2{top:.5rem}.top-2\.5{top:.625rem}.z-40{z-index:40}.z-50{z-index:50}.-mx-space-lg{margin-left:-1.5rem;margin-right:-1.5rem}.my-2{margin-top:.5rem;margin-bottom:.5rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}.-mb-space-lg{margin-bottom:-1.5rem}.mb-space-lg{margin-bottom:1.5rem}.ml-2{margin-left:.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-4,.mt-space-md{margin-top:1rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-12{height:3rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-20{height:5rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-44{height:11rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-10{width:2.5rem}.w-12{width:3rem}.w-16{width:4rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-44{width:11rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-72{width:18rem}.w-auto{width:auto}.w-full{width:100%}.w-px{width:1px}.min-w-0{min-width:0}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.-rotate-90{--tw-rotate:-90deg}.-rotate-90,.rotate-180{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-180{--tw-rotate:180deg}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes ping{75%,to{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0,0,.2,1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.appearance-none{-webkit-appearance:none;-moz-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-space-lg{gap:1.5rem}.gap-space-md{gap:1rem}.gap-space-sm{gap:.5rem}.gap-space-xs{gap:.25rem}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:.125rem}.rounded-full{border-radius:.75rem}.rounded-lg{border-radius:.25rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.5rem}.bg-on-surface{--tw-bg-opacity:1;background-color:rgb(18 28 42/var(--tw-bg-opacity,1))}.bg-outline{--tw-bg-opacity:1;background-color:rgb(144 112 105/var(--tw-bg-opacity,1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(181 29 4/var(--tw-bg-opacity,1))}.bg-primary-container{--tw-bg-opacity:1;background-color:rgb(217 56 30/var(--tw-bg-opacity,1))}.bg-primary-fixed{--tw-bg-opacity:1;background-color:rgb(255 218 211/var(--tw-bg-opacity,1))}.bg-primary\/10{background-color:rgba(181,29,4,.1)}.bg-secondary{--tw-bg-opacity:1;background-color:rgb(0 110 45/var(--tw-bg-opacity,1))}.bg-secondary-container{--tw-bg-opacity:1;background-color:rgb(124 249 148/var(--tw-bg-opacity,1))}.bg-secondary-container\/20{background-color:rgba(124,249,148,.2)}.bg-secondary-fixed{--tw-bg-opacity:1;background-color:rgb(127 252 151/var(--tw-bg-opacity,1))}.bg-secondary\/10{background-color:rgba(0,110,45,.1)}.bg-surface{--tw-bg-opacity:1;background-color:rgb(248 249 255/var(--tw-bg-opacity,1))}.bg-surface-container{--tw-bg-opacity:1;background-color:rgb(230 238 255/var(--tw-bg-opacity,1))}.bg-surface-container-high{--tw-bg-opacity:1;background-color:rgb(222 233 252/var(--tw-bg-opacity,1))}.bg-surface-container-high\/50{background-color:rgba(222,233,252,.5)}.bg-surface-container-highest{--tw-bg-opacity:1;background-color:rgb(217 227 246/var(--tw-bg-opacity,1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(239 244 255/var(--tw-bg-opacity,1))}.bg-surface-container-low\/20{background-color:rgba(239,244,255,.2)}.bg-surface-container-low\/40{background-color:rgba(239,244,255,.4)}.bg-surface-container-low\/60{background-color:rgba(239,244,255,.6)}.bg-surface-container-low\/70{background-color:rgba(239,244,255,.7)}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-surface-container-lowest\/95{background-color:hsla(0,0%,100%,.95)}.bg-tertiary-container{--tw-bg-opacity:1;background-color:rgb(204 73 0/var(--tw-bg-opacity,1))}.bg-tertiary-fixed{--tw-bg-opacity:1;background-color:rgb(255 219 206/var(--tw-bg-opacity,1))}.object-contain{-o-object-fit:contain;object-fit:contain}.object-cover{-o-object-fit:cover;object-fit:cover}.p-1{padding:.25rem}.p-2\.5{padding:.625rem}.p-space-lg{padding:1.5rem}.p-space-md{padding:1rem}.p-space-sm{padding:.5rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-space-lg{padding-left:1.5rem;padding-right:1.5rem}.px-space-md{padding-left:1rem;padding-right:1rem}.px-space-sm{padding-left:.5rem;padding-right:.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-space-lg{padding-top:1.5rem;padding-bottom:1.5rem}.py-space-sm{padding-top:.5rem;padding-bottom:.5rem}.py-space-xs{padding-top:.25rem;padding-bottom:.25rem}.pb-12{padding-bottom:3rem}.pb-space-md{padding-bottom:1rem}.pb-space-sm{padding-bottom:.5rem}.pb-space-xs{padding-bottom:.25rem}.pl-72{padding-left:18rem}.pl-9{padding-left:2.25rem}.pl-space-xs{padding-left:.25rem}.pr-8{padding-right:2rem}.pt-1{padding-top:.25rem}.pt-20{padding-top:5rem}.pt-3{padding-top:.75rem}.pt-space-lg{padding-top:1.5rem}.pt-space-sm{padding-top:.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-body-md,.font-body-sm,.font-data-mono,.font-headline-lg,.font-headline-md,.font-headline-sm,.font-headline-xl,.font-label-lg,.font-label-md,.font-label-sm{font-family:Plus Jakarta Sans}.text-\[14px\]{font-size:14px}.text-\[16px\]{font-size:16px}.text-\[18px\]{font-size:18px}.text-\[20px\]{font-size:20px}.text-\[22px\]{font-size:22px}.text-\[24px\]{font-size:24px}.text-\[26px\]{font-size:26px}.text-\[28px\]{font-size:28px}.text-body-md{font-size:14px;line-height:20px;font-weight:400}.text-body-sm{font-size:13px;line-height:18px;font-weight:400}.text-data-mono{font-size:14px;line-height:20px;font-weight:600}.text-headline-lg{font-size:24px;line-height:32px;font-weight:700}.text-headline-md{font-size:20px;line-height:28px;font-weight:700}.text-headline-sm{font-size:18px;line-height:24px;font-weight:600}.text-headline-xl{font-size:32px;line-height:40px;font-weight:800}.text-label-lg{font-size:14px;line-height:20px;font-weight:600}.text-label-md{font-size:12px;line-height:16px;font-weight:600}.text-label-sm{font-size:11px;line-height:14px;font-weight:700}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.uppercase{text-transform:uppercase}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-on-primary-container{--tw-text-opacity:1;color:rgb(255 252 255/var(--tw-text-opacity,1))}.text-on-primary-fixed{--tw-text-opacity:1;color:rgb(63 3 0/var(--tw-text-opacity,1))}.text-on-secondary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-on-secondary-container{--tw-text-opacity:1;color:rgb(0 114 48/var(--tw-text-opacity,1))}.text-on-secondary-fixed{--tw-text-opacity:1;color:rgb(0 33 9/var(--tw-text-opacity,1))}.text-on-secondary-fixed-variant{--tw-text-opacity:1;color:rgb(0 83 32/var(--tw-text-opacity,1))}.text-on-surface{--tw-text-opacity:1;color:rgb(18 28 42/var(--tw-text-opacity,1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(91 64 59/var(--tw-text-opacity,1))}.text-on-tertiary-fixed{--tw-text-opacity:1;color:rgb(55 14 0/var(--tw-text-opacity,1))}.text-on-tertiary-fixed-variant{--tw-text-opacity:1;color:rgb(127 43 0/var(--tw-text-opacity,1))}.text-primary{--tw-text-opacity:1;color:rgb(181 29 4/var(--tw-text-opacity,1))}.text-primary-container{--tw-text-opacity:1;color:rgb(217 56 30/var(--tw-text-opacity,1))}.text-secondary{--tw-text-opacity:1;color:rgb(0 110 45/var(--tw-text-opacity,1))}.text-surface{--tw-text-opacity:1;color:rgb(248 249 255/var(--tw-text-opacity,1))}.text-surface-container-highest{--tw-text-opacity:1;color:rgb(217 227 246/var(--tw-text-opacity,1))}.text-tertiary{--tw-text-opacity:1;color:rgb(163 57 0/var(--tw-text-opacity,1))}.text-tertiary-container{--tw-text-opacity:1;color:rgb(204 73 0/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-75{opacity:.75}.shadow-\[0_1px_8px_rgba\(0\2c 0\2c 0\2c 0\.04\)\]{--tw-shadow:0 1px 8px rgba(0,0,0,.04);--tw-shadow-colored:0 1px 8px var(--tw-shadow-color)}.shadow-\[0_1px_8px_rgba\(0\2c 0\2c 0\2c 0\.04\)\],.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-500{transition-duration:.5s}.duration-700{transition-duration:.7s}.hover\:bg-on-surface-variant:hover{--tw-bg-opacity:1;background-color:rgb(91 64 59/var(--tw-bg-opacity,1))}.hover\:bg-primary:hover{--tw-bg-opacity:1;background-color:rgb(181 29 4/var(--tw-bg-opacity,1))}.hover\:bg-secondary\/90:hover{background-color:rgba(0,110,45,.9)}.hover\:bg-surface-container-high:hover{--tw-bg-opacity:1;background-color:rgb(222 233 252/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-highest:hover{--tw-bg-opacity:1;background-color:rgb(217 227 246/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-low:hover{--tw-bg-opacity:1;background-color:rgb(239 244 255/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-low\/60:hover{background-color:rgba(239,244,255,.6)}.hover\:text-on-surface:hover{--tw-text-opacity:1;color:rgb(18 28 42/var(--tw-text-opacity,1))}.focus\:bg-surface-container-high:focus{--tw-bg-opacity:1;background-color:rgb(222 233 252/var(--tw-bg-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width:640px){.sm\:flex{display:flex}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}}@media (min-width:768px){.md\:w-auto{width:auto}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width:1024px){.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}}@media (min-width:1280px){.xl\:flex{display:flex}.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.xl\:flex-row{flex-direction:row}.xl\:items-center{align-items:center}}</style><script src="cfg.js"></script><script src="../f/y.js"></script><script src="../f/n.js"></script><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>.absolute.-right-4.-bottom-4.rounded-full.pointer-events-none{display:none}</style></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-20 px-space-lg flex items-center gap-space-md bg-surface-container-lowest"><img alt="Han Tavukçuluk Logo" class="h-10 w-auto object-contain" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNkOTM4MWUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4ZjExMDAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI5IiBmaWxsPSJ1cmwoI2cpIi8+PHRleHQgeD0iMjAiIHk9IjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjgwMCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiI+SDwvdGV4dD48L3N2Zz4="/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">Han Tavukçuluk</span><span class="font-label-md text-label-md text-on-surface-variant truncate">Toptan Gıda &amp; Şarküteri</span></div></div><div class="px-space-md py-space-sm"><div class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Yönetim Menüsü</div></div><nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="ozet" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span>Özet</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="depo-stok" href="#"><span class="material-symbols-outlined text-[22px]">warehouse</span><span>Depo Stok</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="arac-yukleme" href="#"><span class="material-symbols-outlined text-[22px]">local_shipping</span><span>Araç Yükleme</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="cariler" href="#"><span class="material-symbols-outlined text-[22px]">group</span><span>Cariler</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="vade-takibi" href="#"><span class="material-symbols-outlined text-[22px]">pending_actions</span><span>Vade Takibi</span></a><a class="flex items-center gap-space-md px-space-md py-3 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" data-path="rotalar" href="#"><span class="material-symbols-outlined text-[22px]">alt_route</span><span>Rotalar</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-3 transition-all bg-primary-container text-on-primary-container font-bold rounded-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-path="raporlar" href="#"><span class="material-symbols-outlined text-[22px]">analytics</span><span>Raporlar</span></a></nav></div><div class="p-space-md"><div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-md text-label-md text-on-surface-variant">Sistem Durumu</span><span class="h-2.5 w-2.5 rounded-full bg-secondary"></span></div><span class="font-body-sm text-body-sm text-on-surface">Depo Ağı &amp; Tartım Aktif</span><span class="font-label-sm text-label-sm text-on-surface-variant">v2.4 - Çevrimiçi</span></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-20 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-xl"><span class="material-symbols-outlined text-primary text-[20px]">calendar_today</span><span class="font-label-lg text-label-lg text-on-surface">14 Mayıs Çarşamba</span><span class="text-on-surface-variant font-body-sm text-body-sm">• Depo &amp; Dağıtım</span></div><div class="hidden xl:flex items-center gap-space-xs"><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low"><span class="h-2 w-2 rounded-full bg-secondary"></span><span class="font-label-md text-label-md text-on-surface">Araç 1</span><span class="font-data-mono text-data-mono text-on-surface-variant">34 HN 101</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-secondary-container text-on-secondary-container">Dağıtımda</span></div><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low"><span class="h-2 w-2 rounded-full bg-tertiary-container"></span><span class="font-label-md text-label-md text-on-surface">Araç 2</span><span class="font-data-mono text-data-mono text-on-surface-variant">34 HN 202</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed">Yükleniyor</span></div><div class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container-low"><span class="h-2 w-2 rounded-full bg-outline"></span><span class="font-label-md text-label-md text-on-surface">Araç 3</span><span class="font-data-mono text-data-mono text-on-surface-variant">34 HN 303</span><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant">Hazır</span></div></div></div><div class="flex items-center gap-space-md"><button aria-label="Vadesi Geçmiş Ödeme Bildirimleri" class="relative p-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2 right-2 flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span></span></button><div class="h-8 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="flex flex-col text-right hidden sm:flex"><span class="font-label-lg text-label-lg text-on-surface">Mehmet Han</span><span class="font-label-md text-label-md text-on-surface-variant">İşletme Sahibi</span></div><img alt="Mehmet Han Profil Fotoğrafı" class="w-10 h-10 rounded-full object-cover shadow-[0_1px_8px_rgba(0,0,0,0.04)]" src="data:image/jpeg;base64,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"/></div></div></header><main class="relative w-full pt-20 px-space-lg py-space-lg flex-1 bg-surface"><div class="flex flex-col w-full gap-space-lg pb-12">
+<!-- Dynamic Executive Banner & Date Bar -->
+<div class="flex flex-col gap-space-md bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Yönetici Konsolu</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary">Veriler Güncel (10 dk önce)</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Haftalık Satış, Sevkiyat &amp; Tahsilat Karnesi</h1>
+</div>
+</div>
+<!-- Export Action Triggers -->
+<div class="flex items-center flex-wrap gap-space-sm">
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg flex items-center gap-space-xs transition-all shadow-sm" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[20px]">print</span>
+<span>Yazıcıya Gönder (PDF)</span>
+</button>
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg flex items-center gap-space-xs transition-all shadow-sm" id="btn-export-excel" type="button">
+<span class="material-symbols-outlined text-secondary text-[20px]">table_view</span>
+<span>Excel İndir</span>
+</button>
+<button class="px-space-md py-2.5 rounded-xl bg-primary-container text-on-primary-container font-label-lg text-label-lg flex items-center gap-space-xs shadow-md hover:bg-primary transition-all" id="btn-refresh" type="button">
+<span class="material-symbols-outlined text-[20px] transition-transform duration-500" id="refresh-icon">sync</span>
+<span>Raporu Güncelle</span>
+</button>
+</div>
+</div>
+<!-- Quick Preset Filters & Selectors -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-space-md">
+<!-- Date Presets -->
+<div class="flex items-center flex-wrap gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase px-2">Dönem:</span>
+<button class="date-chip px-3 py-1.5 rounded-lg text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-colors" type="button">Bugün</button>
+<button class="date-chip px-3 py-1.5 rounded-lg text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-colors" type="button">Dün</button>
+<button class="date-chip active-chip px-3 py-1.5 rounded-lg bg-on-surface text-surface font-label-md text-label-md shadow-sm" type="button">Bu Hafta</button>
+<button class="date-chip px-3 py-1.5 rounded-lg text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-colors" type="button">Bu Ay</button>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-data-mono text-data-mono shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">calendar_month</span>
+<span>08.05.2024 - 14.05.2024</span>
+</div>
+</div>
+<!-- Select Dropdowns -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<!-- Araç Filtresi -->
+<div class="relative">
+<select class="w-full h-10 pl-9 pr-8 bg-surface-container-lowest rounded-lg font-label-md text-label-md text-on-surface focus:outline-none focus:bg-surface-container-high transition-all appearance-none cursor-pointer shadow-sm">
+<option value="all">Tüm Araçlar (3 Araç)</option>
+<option value="v1">Araç 1 (34 HN 101 - Ahmet)</option>
+<option value="v2">Araç 2 (34 HN 202 - Murat)</option>
+<option value="v3">Araç 3 (34 HN 303 - Emre)</option>
+</select>
+<span class="material-symbols-outlined absolute left-2.5 top-2.5 text-on-surface-variant text-[18px] pointer-events-none">local_shipping</span>
+<span class="material-symbols-outlined absolute right-2.5 top-2.5 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Temsilci Filtresi -->
+<div class="relative">
+<select class="w-full h-10 pl-9 pr-8 bg-surface-container-lowest rounded-lg font-label-md text-label-md text-on-surface focus:outline-none focus:bg-surface-container-high transition-all appearance-none cursor-pointer shadow-sm">
+<option value="all">Tüm Temsilciler</option>
+<option value="rep1">Ahmet Çelik (Anadolu 1)</option>
+<option value="rep2">Murat Doğan (Avrupa Batı)</option>
+<option value="rep3">Emre Aydın (Merkez Hat)</option>
+</select>
+<span class="material-symbols-outlined absolute left-2.5 top-2.5 text-on-surface-variant text-[18px] pointer-events-none">badge</span>
+<span class="material-symbols-outlined absolute right-2.5 top-2.5 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Ürün Grubu -->
+<div class="relative">
+<select class="w-full h-10 pl-9 pr-8 bg-surface-container-lowest rounded-lg font-label-md text-label-md text-on-surface focus:outline-none focus:bg-surface-container-high transition-all appearance-none cursor-pointer shadow-sm">
+<option value="all">Tüm Kategoriler</option>
+<option value="chicken">Tavuk &amp; Piliç Parçaları</option>
+<option value="dairy">Peynir &amp; Şarküteri</option>
+<option value="egg">Yumurta Çeşitleri</option>
+</select>
+<span class="material-symbols-outlined absolute left-2.5 top-2.5 text-on-surface-variant text-[18px] pointer-events-none">category</span>
+<span class="material-symbols-outlined absolute right-2.5 top-2.5 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- High-Level KPI Summary Grid (Bu Hafta) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+<!-- Card 1: Toplam Brüt Satış -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-primary-container"></div>
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Toplam Brüt Satış</span>
+<div class="font-headline-xl text-headline-xl text-on-surface tracking-tight mt-1">₺894.200</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">payments</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-low/60 -mx-space-lg -mb-space-lg px-space-lg py-2.5">
+<span class="flex items-center gap-1 font-label-md text-label-md text-secondary font-bold">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+          +%8,4 artış
+        </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Geçen haftaya göre</span>
+</div>
+</div>
+<!-- Card 2: Toplam Tahsil Edilen -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-secondary"></div>
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Tahsil Edilen Tutar</span>
+<div class="font-headline-xl text-headline-xl text-secondary tracking-tight mt-1">₺742.600</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">price_check</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-secondary-container/20 -mx-space-lg -mb-space-lg px-space-lg py-2.5">
+<span class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+          %83 Tahsilat Oranı
+        </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kalan: ₺151.600 vadeli</span>
+</div>
+</div>
+<!-- Card 3: Toplam Dağıtılan Tonaj -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-tertiary-container"></div>
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Dağıtılan Tonaj</span>
+<div class="font-headline-xl text-headline-xl text-on-surface tracking-tight mt-1">11.450 <span class="text-headline-md font-body-md text-on-surface-variant">KG</span></div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-[24px]">scale</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-low/60 -mx-space-lg -mb-space-lg px-space-lg py-2.5">
+<span class="font-label-md text-label-md text-on-surface">3 Araç • 42 Sefer</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ort. 272 kg/cari</span>
+</div>
+</div>
+<!-- Card 4: En Çok Satan Kategori -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-on-surface"></div>
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Lider Ürün Grubu</span>
+<div class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-1 truncate">Tavuk &amp; Piliç</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[24px]">egg_alt</span>
+</div>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between bg-surface-container-low/60 -mx-space-lg -mb-space-lg px-space-lg py-2.5">
+<span class="font-label-md text-label-md text-primary font-bold">Toplam Ciroda %54 Pay</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant">₺482.000</span>
+</div>
+</div>
+</div>
+<!-- Visual Charts Section (2 Columns) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Chart 1: Araç Satış & Tahsilat Karşılaştırması -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Araçlara Göre Satış &amp; Tahsilat Durumu</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Hangi araç ne kadarlık mal bıraktı, ne kadar nakit/çek topladı?</p>
+</div>
+<div class="hidden sm:flex items-center gap-space-md font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span> Brüt Satış
+            </span>
+<span class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-secondary"></span> Alınan Tahsilat
+            </span>
+</div>
+</div>
+<!-- Vehicle Comparison Bars -->
+<div class="flex flex-col gap-space-md mt-space-md">
+<!-- Araç 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-low/70 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-lg bg-surface-container-highest flex items-center justify-center font-label-md text-label-md text-on-surface font-bold">1</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Araç 1 - Ahmet Çelik</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant ml-2">34 HN 101</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-data-mono text-data-mono text-on-surface font-bold">₺342.000</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">%85 Başarı</span>
+</div>
+</div>
+<!-- Double Progress Bar -->
+<div class="space-y-1.5 pt-1">
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full rounded-full transition-all duration-700" style="width: 100%;"></div>
+</div>
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden flex">
+<div class="bg-secondary h-full rounded-full transition-all duration-700" style="width: 85%;"></div>
+</div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant pt-1">
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span> Satış: ₺342.000
+              </span>
+<span class="flex items-center gap-1 font-bold text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Tahsilat: ₺290.000
+              </span>
+</div>
+</div>
+<!-- Araç 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low/70 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-lg bg-surface-container-highest flex items-center justify-center font-label-md text-label-md text-on-surface font-bold">2</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Araç 2 - Murat Doğan</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant ml-2">34 HN 202</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-data-mono text-data-mono text-on-surface font-bold">₺298.000</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">%82 Başarı</span>
+</div>
+</div>
+<div class="space-y-1.5 pt-1">
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full rounded-full transition-all duration-700" style="width: 87%;"></div>
+</div>
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden flex">
+<div class="bg-secondary h-full rounded-full transition-all duration-700" style="width: 71%;"></div>
+</div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant pt-1">
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span> Satış: ₺298.000
+              </span>
+<span class="flex items-center gap-1 font-bold text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Tahsilat: ₺244.000
+              </span>
+</div>
+</div>
+<!-- Araç 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-low/70 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-lg bg-surface-container-highest flex items-center justify-center font-label-md text-label-md text-on-surface font-bold">3</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Araç 3 - Emre Aydın</span>
+<span class="font-data-mono text-body-sm text-on-surface-variant ml-2">34 HN 303</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-data-mono text-data-mono text-on-surface font-bold">₺254.200</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-bold">%82 Başarı</span>
+</div>
+</div>
+<div class="space-y-1.5 pt-1">
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full rounded-full transition-all duration-700" style="width: 74%;"></div>
+</div>
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden flex">
+<div class="bg-secondary h-full rounded-full transition-all duration-700" style="width: 61%;"></div>
+</div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant pt-1">
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span> Satış: ₺254.200
+              </span>
+<span class="flex items-center gap-1 font-bold text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Tahsilat: ₺208.600
+              </span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+          Tahsilat hedefi (%80) tüm araçlarda aşıldı.
+        </span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant">Toplam 3 Rota</span>
+</div>
+</div>
+<!-- Chart 2: Kategorilere Göre Ciro Payı & Donut Visual -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-xs">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Kategorilere Göre Ciro Payı</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Gelirin ana ürün gruplarına dağılımı</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[22px]">donut_small</span>
+</div>
+<!-- Inline SVG Pie/Donut Breakdown -->
+<div class="flex items-center justify-center my-6">
+<div class="relative w-44 h-44 flex items-center justify-center">
+<svg class="w-44 h-44 -rotate-90 transform" viewbox="0 0 36 36">
+<!-- Background Ring -->
+<circle class="text-surface-container-highest" cx="18" cy="18" fill="transparent" r="14.3" stroke="currentColor" stroke-width="4.8"></circle>
+<!-- Piliç %54 (circumference ~ 89.8 -> 54% = 48.5) -->
+<circle class="text-primary-container" cx="18" cy="18" fill="transparent" r="14.3" stroke="currentColor" stroke-dasharray="48.5 89.8" stroke-dashoffset="0" stroke-width="4.8"></circle>
+<!-- Peynir %26 -> 23.3 -->
+<circle class="text-tertiary-container" cx="18" cy="18" fill="transparent" r="14.3" stroke="currentColor" stroke-dasharray="23.3 89.8" stroke-dashoffset="-48.5" stroke-width="4.8"></circle>
+<!-- Yumurta %20 -> 18.0 -->
+<circle class="text-secondary" cx="18" cy="18" fill="transparent" r="14.3" stroke="currentColor" stroke-dasharray="18.0 89.8" stroke-dashoffset="-71.8" stroke-width="4.8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Haftalık Ciro</span>
+<span class="font-headline-md text-headline-md text-on-surface font-extrabold">₺894K</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">100% Satış</span>
+</div>
+</div>
+</div>
+<!-- Breakdown List -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="w-3.5 h-3.5 rounded-md bg-primary-container"></span>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-bold">Piliç Eti &amp; Parçaları</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Göğüs, but, bütün tavuk</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-data-mono text-data-mono text-on-surface font-bold">₺482.000</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">%54 Pay</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="w-3.5 h-3.5 rounded-md bg-tertiary-container"></span>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-bold">Peynir &amp; Şarküteri</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Ezine, kaşar, teneke grup</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-data-mono text-data-mono text-on-surface font-bold">₺234.000</div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">%26 Pay</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="w-3.5 h-3.5 rounded-md bg-secondary"></span>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-bold">Yumurta (Çiftlik &amp; Gezen)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">30'lu viyol, organik seri</span>
+</div>
+</div>
+<div class="text-right">
+<div class="font-data-mono text-data-mono text-on-surface font-bold">₺178.200</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">%20 Pay</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Operational Insight Cards (Warehouse & Waste Summary) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">inventory_2</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Haftalık Depoya Giren Mal</span>
+<div class="font-headline-sm text-headline-sm text-on-surface mt-0.5">12.100 KG</div>
+<span class="font-body-sm text-body-sm text-secondary">Tedarikçi kabul tamamlandı</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]">outbox</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Müşteriye Dağıtılan Mal</span>
+<div class="font-headline-sm text-headline-sm text-on-surface mt-0.5">11.450 KG</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kalan depoda soğuk zincirde</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[26px]">delete_sweep</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Depo Fire / Hasar Oranı</span>
+<div class="font-headline-sm text-headline-sm text-on-surface mt-0.5">24 KG <span class="text-secondary font-label-md text-label-md">(%0,2)</span></div>
+<span class="font-body-sm text-body-sm text-secondary">Mükemmel seviye (Hedef: &lt;%0,5)</span>
+</div>
+</div>
+</div>
+<!-- Detailed Data Tables & Operational Tabs -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- Tab Controls Header -->
+<div class="flex items-center justify-between px-space-lg pt-space-lg pb-space-sm">
+<div class="flex items-center gap-space-xs bg-surface-container-low p-1 rounded-xl">
+<button class="tab-btn active-tab px-4 py-2 rounded-lg font-label-lg text-label-lg transition-all bg-surface-container-lowest text-on-surface shadow-sm font-bold flex items-center gap-1.5" id="tab-top-products" type="button">
+<span class="material-symbols-outlined text-[20px] text-primary">military_tech</span>
+<span>En Çok Satan 10 Ürün</span>
+</button>
+<button class="tab-btn px-4 py-2 rounded-lg font-label-lg text-label-lg transition-all text-on-surface-variant hover:text-on-surface flex items-center gap-1.5" id="tab-waste-movement" type="button">
+<span class="material-symbols-outlined text-[20px]">warehouse</span>
+<span>Depo Giriş - Çıkış ve Fire Hareketi</span>
+</button>
+</div>
+<div class="hidden sm:flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant">Görünüm: Standart (Haftalık)</span>
+</div>
+</div>
+<!-- Panel 1: En Çok Satan 10 Ürün Tablosu -->
+<div class="tab-panel w-full overflow-x-auto" id="panel-top-products">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-md text-label-md uppercase tracking-wider">
+<th class="py-3 px-space-lg w-16">Sıra</th>
+<th class="py-3 px-space-md">Ürün Adı</th>
+<th class="py-3 px-space-md">Kategori</th>
+<th class="py-3 px-space-md text-right">Satılan Miktar</th>
+<th class="py-3 px-space-md">Birim</th>
+<th class="py-3 px-space-md text-right">Toplam Ciro (₺)</th>
+<th class="py-3 px-space-lg text-right">Kâr Marjı (%)</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-space-lg font-bold text-primary font-data-mono text-data-mono">
+<span class="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center">1</span>
+</td>
+<td class="py-3.5 px-space-md font-bold text-on-surface">
+<div class="flex items-center gap-2">
+<span>Piliç Bonfile</span>
+<span class="px-2 py-0.5 rounded text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed">En Çok Satan</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm">Tavuk</span>
+</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-bold">4.850</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">KG</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-extrabold text-on-surface">717.800,00 ₺</td>
+<td class="py-3.5 px-space-lg text-right">
+<span class="inline-flex items-center gap-1 font-data-mono text-data-mono font-bold text-secondary">
+                %18,4
+                <span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+</span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="bg-surface-container-low/20 hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-space-lg font-bold text-on-surface-variant font-data-mono text-data-mono">
+<span class="w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center">2</span>
+</td>
+<td class="py-3.5 px-space-md font-bold text-on-surface">Bütün Piliç Tabaklı</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm">Tavuk</span>
+</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-bold">3.600</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">KG</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-extrabold text-on-surface">297.000,00 ₺</td>
+<td class="py-3.5 px-space-lg text-right">
+<span class="inline-flex items-center gap-1 font-data-mono text-data-mono font-bold text-secondary">
+                %15,2
+                <span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+</span>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-space-lg font-bold text-on-surface-variant font-data-mono text-data-mono">
+<span class="w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center">3</span>
+</td>
+<td class="py-3.5 px-space-md font-bold text-on-surface">L Yumurta (30'lu Viyol)</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2.5 py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Yumurta</span>
+</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-bold">1.420</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">Viyol</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-extrabold text-on-surface">136.320,00 ₺</td>
+<td class="py-3.5 px-space-lg text-right">
+<span class="inline-flex items-center gap-1 font-data-mono text-data-mono font-bold text-secondary">
+                %21,0
+                <span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+</span>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="bg-surface-container-low/20 hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-space-lg font-bold text-on-surface-variant font-data-mono text-data-mono">
+<span class="w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center">4</span>
+</td>
+<td class="py-3.5 px-space-md font-bold text-on-surface">Ezine Beyaz Peynir 17 KG</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2.5 py-1 rounded-md bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">Peynir</span>
+</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-bold">68</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">Teneke</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-extrabold text-on-surface">289.000,00 ₺</td>
+<td class="py-3.5 px-space-lg text-right">
+<span class="inline-flex items-center gap-1 font-data-mono text-data-mono font-bold text-secondary">
+                %19,5
+                <span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+</span>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-space-lg font-bold text-on-surface-variant font-data-mono text-data-mono">
+<span class="w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center">5</span>
+</td>
+<td class="py-3.5 px-space-md font-bold text-on-surface">Piliç Kalçalı But</td>
+<td class="py-3.5 px-space-md">
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm">Tavuk</span>
+</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-bold">1.850</td>
+<td class="py-3.5 px-space-md text-on-surface-variant">KG</td>
+<td class="py-3.5 px-space-md text-right font-data-mono text-data-mono font-extrabold text-on-surface">164.650,00 ₺</td>
+<td class="py-3.5 px-space-lg text-right">
+<span class="inline-flex items-center gap-1 font-data-mono text-data-mono font-bold text-secondary">
+                %16,0
+                <span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+</span>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="p-space-md bg-surface-container-low/40 flex items-center justify-between text-on-surface-variant font-label-md text-label-md">
+<span>İlk 5 ürün gösteriliyor (Toplam 10 ürün içinde)</span>
+<span class="font-data-mono text-data-mono text-on-surface">Bu 5 Ürünün Cirosu: ₺1.604.770</span>
+</div>
+</div>
+<!-- Panel 2: Depo Hareket & Fire Detayı (Toggled by Tab) -->
+<div class="tab-panel hidden p-space-lg" id="panel-waste-movement">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md mb-space-lg">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Haftalık Giriş İrsaliyeleri</span>
+<span class="material-symbols-outlined text-secondary text-[22px]">login</span>
+</div>
+<div class="my-2">
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold">12.100 KG</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">14 Tedarikçi İrsaliyesi • Tartım Doğrulandı</p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Firesiz Eksiksiz Kabul</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Sevkiyat &amp; Çıkış</span>
+<span class="material-symbols-outlined text-primary text-[22px]">logout</span>
+</div>
+<div class="my-2">
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold">11.450 KG</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">3 Araca Yükleme • 186 Noktaya Dağıtım</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">%94,6 Depo Çıkış Oranı</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Fire &amp; Ambalaj Hasarı</span>
+<span class="material-symbols-outlined text-tertiary text-[22px]">warning</span>
+</div>
+<div class="my-2">
+<div class="font-headline-lg text-headline-lg text-on-surface font-bold">24 KG</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">2 Adet Koli Yırtılması + 1 Viyol Yumurta</p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Tolerans Sınırında (%0,2)</span>
+</div>
+</div>
+<!-- Action Box for Warehouse Supervisor -->
+<div class="p-space-md rounded-xl bg-surface-container-high/50 flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">thermostat</span>
+<div class="font-body-sm text-body-sm text-on-surface">
+<strong>Soğuk Hava Depoları:</strong> Ana Depo: +2.1°C | Donuk Depo: -18.4°C | Zincir Kırılması Yok.
+          </div>
+</div>
+<button class="px-space-md py-2 bg-on-surface text-surface font-label-md text-label-md rounded-lg hover:bg-on-surface-variant transition-colors" type="button">
+          Depo Sayım Tutanağı Aç
+        </button>
+</div>
+</div>
+</div>
+<!-- Patron Notu & Hızlı Aksiyon Bildirimi -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Yönetici Notu: Sağlıklı Nakit Akışı</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+          Bu hafta tahsilat performansı %83 ile hedefin üzerindedir. Araç 1 (Ahmet Çelik) ₺290.000 tahsilat ile haftanın en yüksek nakit girişini sağlamıştır. 
+          Vadesi gelen açık bakiyeler için 'Vade Takibi' ekranından otomatik hatırlatma SMS'leri gönderilebilir.
+        </p>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-space-sm w-full md:w-auto">
+<button class="w-full md:w-auto px-space-lg py-2.5 bg-secondary text-on-secondary rounded-xl font-label-lg text-label-lg hover:bg-secondary/90 transition-all shadow-sm" type="button">
+        Vadesi Gelenleri Listele
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Tab Switching Micro-interaction
+  const tabTopProducts = document.getElementById('tab-top-products');
+  const tabWasteMovement = document.getElementById('tab-waste-movement');
+  const panelTopProducts = document.getElementById('panel-top-products');
+  const panelWasteMovement = document.getElementById('panel-waste-movement');
+
+  if (tabTopProducts && tabWasteMovement) {
+    tabTopProducts.addEventListener('click', () => {
+      tabTopProducts.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm', 'font-bold');
+      tabTopProducts.classList.remove('text-on-surface-variant');
+      tabWasteMovement.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm', 'font-bold');
+      tabWasteMovement.classList.add('text-on-surface-variant');
+
+      panelTopProducts.classList.remove('hidden');
+      panelWasteMovement.classList.add('hidden');
+    });
+
+    tabWasteMovement.addEventListener('click', () => {
+      tabWasteMovement.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm', 'font-bold');
+      tabWasteMovement.classList.remove('text-on-surface-variant');
+      tabTopProducts.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm', 'font-bold');
+      tabTopProducts.classList.add('text-on-surface-variant');
+
+      panelWasteMovement.classList.remove('hidden');
+      panelTopProducts.classList.add('hidden');
+    });
+  }
+
+  // Date Chip Filter Selection Micro-interaction
+  const chips = document.querySelectorAll('.date-chip');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chips.forEach(c => {
+        c.classList.remove('bg-on-surface', 'text-surface', 'shadow-sm');
+        c.classList.add('text-on-surface');
+      });
+      chip.classList.add('bg-on-surface', 'text-surface', 'shadow-sm');
+      chip.classList.remove('text-on-surface');
+    });
+  });
+
+  // Refresh Button Animation Micro-interaction
+  const refreshBtn = document.getElementById('btn-refresh');
+  const refreshIcon = document.getElementById('refresh-icon');
+  if (refreshBtn && refreshIcon) {
+    refreshBtn.addEventListener('click', () => {
+      refreshIcon.classList.add('rotate-180');
+      setTimeout(() => {
+        refreshIcon.classList.remove('rotate-180');
+      }, 500);
+    });
+  }
+</script></main></div></body></html>

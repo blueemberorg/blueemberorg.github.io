@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head><meta charset="utf-8"/><meta name="robots" content="noindex"><link rel="stylesheet" href="../f/f.css"><style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-0{bottom:0}.left-0{left:0}.left-2\.5{left:.625rem}.left-3{left:.75rem}.left-\[260px\]{left:260px}.right-0{right:0}.right-1\.5{right:.375rem}.right-2{right:.5rem}.right-2\.5{right:.625rem}.right-3{right:.75rem}.top-0{top:0}.top-1\.5{top:.375rem}.top-2{top:.5rem}.top-2\.5{top:.625rem}.top-24{top:6rem}.z-40{z-index:40}.z-50{z-index:50}.col-span-1{grid-column:span 1/span 1}.col-span-2{grid-column:span 2/span 2}.col-span-4{grid-column:span 4/span 4}.m-space-sm{margin:.5rem}.mx-space-xl{margin-left:2.5rem;margin-right:2.5rem}.mb-1{margin-bottom:.25rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-auto{margin-top:auto}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.h-10{height:2.5rem}.h-12{height:3rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-20{height:5rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-44{height:11rem}.h-5{height:1.25rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[calc\(100vh-7rem\)\]{max-height:calc(100vh - 7rem)}.min-h-0{min-height:0}.min-h-\[calc\(100vh-5rem\)\]{min-height:calc(100vh - 5rem)}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-64{width:16rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[20\%\]{width:20%}.w-\[25\%\]{width:25%}.w-\[260px\]{width:260px}.w-\[35\%\]{width:35%}.w-\[390px\]{width:390px}.w-full{width:100%}.w-max{width:-moz-max-content;width:max-content}.w-px{width:1px}.min-w-0{min-width:0}.min-w-\[20px\]{min-width:20px}.min-w-\[240px\]{min-width:240px}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.translate-x-3\.5{--tw-translate-x:0.875rem}.translate-x-3\.5,.translate-x-4{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-4{--tw-translate-x:1rem}@keyframes ping{75%,to{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0,0,.2,1) infinite}.cursor-grab{cursor:grab}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize-none{resize:none}.appearance-none{-webkit-appearance:none;-moz-appearance:none;appearance:none}.grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-space-lg{gap:1.5rem}.gap-space-md{gap:1rem}.gap-space-sm{gap:.5rem}.gap-space-xs{gap:.25rem}.gap-y-2{row-gap:.5rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded,.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:2rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:3rem}.border{border-width:1px}.border-b-0{border-bottom-width:0}.border-outline-variant\/30{border-color:hsla(6,42%,81%,.3)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-on-surface\/40{background-color:rgba(29,27,25,.4)}.bg-on-surface\/70{background-color:rgba(29,27,25,.7)}.bg-primary{--tw-bg-opacity:1;background-color:rgb(146 0 18/var(--tw-bg-opacity,1))}.bg-primary-container{--tw-bg-opacity:1;background-color:rgb(184 29 36/var(--tw-bg-opacity,1))}.bg-primary-fixed\/20{background-color:hsla(5,100%,92%,.2)}.bg-primary-fixed\/50{background-color:hsla(5,100%,92%,.5)}.bg-primary\/10{background-color:rgba(146,0,18,.1)}.bg-secondary{--tw-bg-opacity:1;background-color:rgb(65 103 75/var(--tw-bg-opacity,1))}.bg-secondary-container\/40{background-color:rgba(194,237,202,.4)}.bg-secondary-container\/50{background-color:rgba(194,237,202,.5)}.bg-secondary\/10{background-color:rgba(65,103,75,.1)}.bg-surface{--tw-bg-opacity:1;background-color:rgb(255 248 244/var(--tw-bg-opacity,1))}.bg-surface-container-high{--tw-bg-opacity:1;background-color:rgb(237 231 227/var(--tw-bg-opacity,1))}.bg-surface-container-high\/40{background-color:hsla(24,22%,91%,.4)}.bg-surface-container-high\/60{background-color:hsla(24,22%,91%,.6)}.bg-surface-container-highest{--tw-bg-opacity:1;background-color:rgb(231 225 222/var(--tw-bg-opacity,1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(249 242 239/var(--tw-bg-opacity,1))}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-surface-dim{--tw-bg-opacity:1;background-color:rgb(223 217 213/var(--tw-bg-opacity,1))}.bg-surface\/85{background-color:rgba(255,248,244,.85)}.bg-tertiary{--tw-bg-opacity:1;background-color:rgb(128 37 53/var(--tw-bg-opacity,1))}.object-cover{-o-object-fit:cover;object-fit:cover}.p-0\.5{padding:.125rem}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-space-md{padding:1rem}.p-space-sm{padding:.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-space-lg{padding-left:1.5rem;padding-right:1.5rem}.px-space-md{padding-left:1rem;padding-right:1rem}.px-space-sm{padding-left:.5rem;padding-right:.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-space-md{padding-top:1rem;padding-bottom:1rem}.py-space-sm{padding-top:.5rem;padding-bottom:.5rem}.pb-1{padding-bottom:.25rem}.pb-2{padding-bottom:.5rem}.pb-space-xs{padding-bottom:.25rem}.pl-1{padding-left:.25rem}.pl-3{padding-left:.75rem}.pl-8{padding-left:2rem}.pl-9{padding-left:2.25rem}.pl-\[260px\]{padding-left:260px}.pr-10{padding-right:2.5rem}.pr-12{padding-right:3rem}.pr-3{padding-right:.75rem}.pr-8{padding-right:2rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-20{padding-top:5rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-body-md,.font-headline-md,.font-label-lg,.font-label-md,.font-label-sm,.font-title-lg,.font-title-md{font-family:Plus Jakarta Sans}.text-\[12px\]{font-size:12px}.text-\[13px\]{font-size:13px}.text-\[14px\]{font-size:14px}.text-\[15px\]{font-size:15px}.text-\[16px\]{font-size:16px}.text-\[18px\]{font-size:18px}.text-\[20px\]{font-size:20px}.text-\[22px\]{font-size:22px}.text-\[24px\]{font-size:24px}.text-body-md{font-size:14px;line-height:20px;font-weight:400}.text-headline-md{font-size:22px;line-height:28px;font-weight:700}.text-label-lg{font-size:14px;line-height:18px;font-weight:600}.text-label-md{font-size:12px;line-height:16px;font-weight:600}.text-label-sm{font-size:11px;line-height:14px;font-weight:500}.text-title-lg{font-size:18px;line-height:24px;font-weight:600}.text-title-md{font-size:16px;line-height:22px;font-weight:600}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11/var(--tw-text-opacity,1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-error{--tw-text-opacity:1;color:rgb(186 26 26/var(--tw-text-opacity,1))}.text-on-primary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-on-primary-fixed{--tw-text-opacity:1;color:rgb(65 0 4/var(--tw-text-opacity,1))}.text-on-secondary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-on-secondary-container{--tw-text-opacity:1;color:rgb(71 109 81/var(--tw-text-opacity,1))}.text-on-surface{--tw-text-opacity:1;color:rgb(29 27 25/var(--tw-text-opacity,1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(91 64 62/var(--tw-text-opacity,1))}.text-on-surface-variant\/40{color:rgba(91,64,62,.4)}.text-on-surface-variant\/50{color:rgba(91,64,62,.5)}.text-primary{--tw-text-opacity:1;color:rgb(146 0 18/var(--tw-text-opacity,1))}.text-primary\/70{color:rgba(146,0,18,.7)}.text-secondary{--tw-text-opacity:1;color:rgb(65 103 75/var(--tw-text-opacity,1))}.text-tertiary{--tw-text-opacity:1;color:rgb(128 37 53/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-75{opacity:.75}.opacity-80{opacity:.8}.shadow-\[0_1px_8px_rgba\(0\2c 0\2c 0\2c 0\.04\)\]{--tw-shadow:0 1px 8px rgba(0,0,0,.04);--tw-shadow-colored:0 1px 8px var(--tw-shadow-color)}.shadow-\[0_1px_8px_rgba\(0\2c 0\2c 0\2c 0\.04\)\],.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.grayscale-\[30\%\]{--tw-grayscale:grayscale(30%);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1)}.duration-150,.transition-transform{transition-duration:.15s}.placeholder\:text-on-surface-variant\/60::-moz-placeholder{color:rgba(91,64,62,.6)}.placeholder\:text-on-surface-variant\/60::placeholder{color:rgba(91,64,62,.6)}.placeholder\:text-on-surface-variant\/70::-moz-placeholder{color:rgba(91,64,62,.7)}.placeholder\:text-on-surface-variant\/70::placeholder{color:rgba(91,64,62,.7)}.hover\:bg-error-container:hover{--tw-bg-opacity:1;background-color:rgb(255 218 214/var(--tw-bg-opacity,1))}.hover\:bg-primary-container:hover{--tw-bg-opacity:1;background-color:rgb(184 29 36/var(--tw-bg-opacity,1))}.hover\:bg-primary-fixed\/20:hover{background-color:hsla(5,100%,92%,.2)}.hover\:bg-secondary\/90:hover{background-color:rgba(65,103,75,.9)}.hover\:bg-surface-container:hover{--tw-bg-opacity:1;background-color:rgb(243 237 233/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-high:hover{--tw-bg-opacity:1;background-color:rgb(237 231 227/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-highest:hover{--tw-bg-opacity:1;background-color:rgb(231 225 222/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-low:hover{--tw-bg-opacity:1;background-color:rgb(249 242 239/var(--tw-bg-opacity,1))}.hover\:text-on-surface:hover{--tw-text-opacity:1;color:rgb(29 27 25/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.focus\:ring-1:focus,.focus\:ring-2:focus{box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.focus\:ring-primary:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(146 0 18/var(--tw-ring-opacity,1))}.focus\:ring-primary\/20:focus{--tw-ring-color:rgba(146,0,18,.2)}.active\:cursor-grabbing:active{cursor:grabbing}.group:hover .group-hover\:text-on-surface-variant{--tw-text-opacity:1;color:rgb(91 64 62/var(--tw-text-opacity,1))}.group:hover .group-hover\:opacity-100{opacity:1}</style><script src="cfg.js"></script><script src="../f/y.js"></script><script src="../f/n.js"></script><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-[260px] bg-surface-container-low shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between select-none"><div class="flex flex-col flex-1 min-h-0"><div class="h-20 px-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[24px]">restaurant</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface leading-tight tracking-tight">Usta Çiğköfte</span><div class="flex items-center gap-space-xs"><span class="px-1.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm uppercase tracking-wider font-bold">YÖNETİM</span></div></div></div></div><nav class="flex-1 px-space-sm py-space-sm space-y-1 overflow-y-auto" data-active-classes="bg-primary text-on-primary font-semibold shadow-sm"><a class="group flex items-center justify-between px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="panel" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-label-lg text-label-lg">Panel</span></div></a><a class="group flex items-center justify-between px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="siparisler" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span class="font-label-lg text-label-lg">Siparişler</span></div><span class="flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold">4</span></a><a class="group flex items-center justify-between px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="menu-urunler" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">menu_book</span><span class="font-label-lg text-label-lg">Menü &amp; Ürünler</span></div></a><a class="group flex items-center justify-between px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="kampanyalar" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">local_offer</span><span class="font-label-lg text-label-lg">Kampanyalar</span></div></a><a class="group flex items-center justify-between px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="sadakat-programi" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">stars</span><span class="font-label-lg text-label-lg">Sadakat Programı</span></div></a><a class="group flex items-center justify-between px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="musteriler" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">group</span><span class="font-label-lg text-label-lg">Müşteriler</span></div></a><a class="group flex items-center justify-between px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="raporlar" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">analytics</span><span class="font-label-lg text-label-lg">Raporlar</span></div></a><a class="group flex items-center justify-between px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="ayarlar" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-lg text-label-lg">Ayarlar</span></div></a></nav></div><div class="p-space-sm space-y-2 bg-surface-container-high/60 m-space-sm rounded-xl"><div class="flex items-center justify-between px-space-sm py-1.5 rounded-lg bg-surface hover:bg-surface-container transition-colors cursor-pointer"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">store</span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface-variant">Aktif Şube</span><span class="font-label-md text-label-md text-on-surface font-semibold">Kadıköy Merkez</span></div></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">expand_more</span></div><div class="flex items-center justify-between px-space-sm py-2 rounded-lg bg-surface"><div class="flex items-center gap-2"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span></span><span class="font-label-sm text-label-sm text-on-surface font-medium">Sipariş Alımı Açık</span></div><div class="w-9 h-5 bg-secondary rounded-full relative cursor-pointer flex items-center p-0.5"><div class="w-4 h-4 rounded-full bg-surface-container-lowest shadow-sm translate-x-4 transition-transform"></div></div></div></div></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-20 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg select-none"><div class="flex flex-col"><h1 class="font-title-lg text-title-lg text-on-surface font-bold tracking-tight">Genel Bakış &amp; Operasyon Paneli</h1><div class="flex items-center gap-2 text-on-surface-variant"><span class="material-symbols-outlined text-[14px]">calendar_today</span><span class="font-label-sm text-label-sm font-medium">25 Aralık 2026, Cuma</span></div></div><div class="flex-1 max-w-md mx-space-xl"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[18px]">search</span><input class="w-full h-10 pl-9 pr-12 rounded-xl bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20" placeholder="Sipariş no, müşteri veya ürün ara... [Ctrl+K]" type="text"/><kbd class="absolute right-3 px-1.5 py-0.5 rounded bg-surface text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/30">⌘K</kbd></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-2 px-space-md py-1.5 rounded-full bg-secondary-container/50 text-on-secondary-container"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm font-semibold">Restoran Açık • Yoğunluk: Normal</span></div><button class="relative p-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary"></span></button><div class="h-8 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm pl-1"><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[18px]">person</span></div><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-bold">Yönetici Ahmet U.</span><span class="font-label-sm text-label-sm text-on-surface-variant">Sistem Yöneticisi</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Highlight Script to adjust Shell Sidebar active item without style tag -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const navLinks = document.querySelectorAll("aside nav a");
+      navLinks.forEach((link) => {
+        if (link.getAttribute("data-path") === "menu-urunler") {
+          link.className = "group flex items-center justify-between px-space-md py-2.5 rounded-xl bg-primary text-on-primary font-semibold shadow-sm transition-all duration-150";
+        }
+      });
+    });
+  </script>
+<!-- Workspace Container: 3-column structured administrative workspace -->
+<div class="w-full px-space-lg py-space-md flex gap-space-lg items-start min-h-[calc(100vh-5rem)]">
+<!-- ========================================== -->
+<!-- 1. INNER SUB-SIDEBAR: Kategoriler (~250px) -->
+<!-- ========================================== -->
+<section class="w-64 shrink-0 flex flex-col gap-space-sm bg-surface-container-low rounded-2xl p-space-md shadow-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">category</span>
+<span class="font-title-md text-title-md text-on-surface">Kategoriler</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-bold">7 Kategori</span>
+</div>
+<!-- Compact Search inside Category list -->
+<div class="relative flex items-center mb-1">
+<span class="material-symbols-outlined absolute left-2.5 text-on-surface-variant text-[16px]">search</span>
+<input class="w-full h-8 pl-8 pr-3 text-body-md font-body-md bg-surface-container-lowest text-on-surface rounded-lg placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Kategori ara..." type="text"/>
+</div>
+<!-- Draggable Category List Items -->
+<div class="flex flex-col gap-1.5" id="categoryList">
+<!-- Item 1: Active Dürümler -->
+<div class="group flex items-center justify-between px-2.5 py-2 rounded-xl bg-primary-fixed/50 text-on-primary-fixed transition-all cursor-pointer shadow-xs">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-primary/70 cursor-grab active:cursor-grabbing">drag_indicator</span>
+<span class="font-label-lg text-label-lg font-bold truncate">Dürümler</span>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold">6</span>
+<button class="text-on-surface-variant hover:text-on-surface p-0.5 rounded">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item 2: Porsiyonlar -->
+<div class="group flex items-center justify-between px-2.5 py-2 rounded-xl hover:bg-surface-container-high text-on-surface transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant/50 group-hover:text-on-surface-variant cursor-grab">drag_indicator</span>
+<span class="font-label-lg text-label-lg truncate">Porsiyonlar</span>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">3</span>
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-on-surface p-0.5 rounded transition-opacity">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item 3: Menüler -->
+<div class="group flex items-center justify-between px-2.5 py-2 rounded-xl hover:bg-surface-container-high text-on-surface transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant/50 group-hover:text-on-surface-variant cursor-grab">drag_indicator</span>
+<span class="font-label-lg text-label-lg truncate">Menüler</span>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">4</span>
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-on-surface p-0.5 rounded transition-opacity">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item 4: Dürüm Tabağı -->
+<div class="group flex items-center justify-between px-2.5 py-2 rounded-xl hover:bg-surface-container-high text-on-surface transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant/50 group-hover:text-on-surface-variant cursor-grab">drag_indicator</span>
+<span class="font-label-lg text-label-lg truncate">Dürüm Tabağı</span>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">2</span>
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-on-surface p-0.5 rounded transition-opacity">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item 5: İçecekler -->
+<div class="group flex items-center justify-between px-2.5 py-2 rounded-xl hover:bg-surface-container-high text-on-surface transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant/50 group-hover:text-on-surface-variant cursor-grab">drag_indicator</span>
+<span class="font-label-lg text-label-lg truncate">İçecekler</span>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">7</span>
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-on-surface p-0.5 rounded transition-opacity">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item 6: Tatlılar -->
+<div class="group flex items-center justify-between px-2.5 py-2 rounded-xl hover:bg-surface-container-high text-on-surface transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant/50 group-hover:text-on-surface-variant cursor-grab">drag_indicator</span>
+<span class="font-label-lg text-label-lg truncate">Tatlılar</span>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">3</span>
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-on-surface p-0.5 rounded transition-opacity">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Item 7: Yan Lezzetler -->
+<div class="group flex items-center justify-between px-2.5 py-2 rounded-xl hover:bg-surface-container-high text-on-surface transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant/50 group-hover:text-on-surface-variant cursor-grab">drag_indicator</span>
+<span class="font-label-lg text-label-lg truncate">Yan Lezzetler</span>
+</div>
+<div class="flex items-center gap-1.5 shrink-0">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">4</span>
+<button class="opacity-0 group-hover:opacity-100 text-on-surface-variant hover:text-on-surface p-0.5 rounded transition-opacity">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Add Category Button -->
+<button class="mt-2 flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-surface-container-lowest text-primary hover:bg-primary-fixed/20 transition-all font-label-md text-label-md font-bold shadow-xs">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Yeni Kategori Ekle</span>
+</button>
+<!-- Category Quick Metric Card -->
+<div class="mt-auto p-space-sm rounded-xl bg-surface-container-high/60 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Menü Dağılımı</span>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-on-surface">Toplam Aktif Ürün</span>
+<span class="font-title-md text-title-md text-primary font-bold">29</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-2 rounded-full overflow-hidden flex mt-1">
+<div class="bg-primary h-full w-[35%]"></div>
+<div class="bg-secondary h-full w-[25%]"></div>
+<div class="bg-tertiary h-full w-[20%]"></div>
+<div class="bg-surface-dim h-full w-[20%]"></div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 2. MAIN MIDDLE: Ürün Listesi & Yönetimi -->
+<!-- ========================================== -->
+<div class="flex-1 min-w-0 flex flex-col gap-space-md">
+<!-- Breadcrumb & Header Summary -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span>Menü &amp; Ürünler</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-bold">Dürümler</span>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-y-2">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Dürümler <span class="text-on-surface-variant text-title-lg font-normal">(6 Ürün)</span></h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Dürüm kategorisindeki ürünleri yönetin, fiyatları güncelleyin ve stok durumlarını kontrol edin.</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Dışa Aktar</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-xs transition-colors">
+<span class="material-symbols-outlined text-[18px]">percent</span>
+<span>Toplu Fiyat Güncelle</span>
+</button>
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-bold shadow-md transition-all">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Yeni Ürün</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Action & Filter Bar -->
+<div class="p-3 bg-surface-container-low rounded-2xl flex flex-wrap items-center justify-between gap-3 shadow-sm">
+<div class="flex items-center gap-2 flex-1 min-w-[240px]">
+<div class="relative w-full max-w-sm">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full h-9 pl-9 pr-3 rounded-xl bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-xs" placeholder="Ürün adı veya kod (#DRM) ile ara..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-2.5">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-surface-container-lowest text-on-surface text-label-md font-label-md shadow-xs cursor-pointer">
+<span class="text-on-surface-variant">Stok Durumu:</span>
+<span class="font-bold">Tümü</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-surface-container-lowest text-on-surface text-label-md font-label-md shadow-xs cursor-pointer">
+<span class="text-on-surface-variant">Sıralama:</span>
+<span class="font-bold">Popülerlik</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</div>
+<button class="p-1.5 rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface-variant shadow-xs">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+</button>
+</div>
+</div>
+<!-- Rich Data Table / Product List Container -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden flex flex-col">
+<!-- Table Header -->
+<div class="grid grid-cols-12 gap-2 px-space-md py-3 bg-surface-container-high/40 text-on-surface-variant font-label-sm text-label-sm font-bold uppercase tracking-wider items-center select-none">
+<div class="col-span-1 text-center">Sıra</div>
+<div class="col-span-4">Görsel &amp; Ürün Adı</div>
+<div class="col-span-2">Fiyat</div>
+<div class="col-span-2">Seçenekler</div>
+<div class="col-span-1">Puan &amp; Damga</div>
+<div class="col-span-1 text-center">Stok</div>
+<div class="col-span-1 text-right">İşlem</div>
+</div>
+<!-- Row 1: Selected / Editing (Acılı Usta Dürüm) -->
+<div class="grid grid-cols-12 gap-2 px-space-md py-3.5 items-center bg-primary-fixed/20 transition-colors">
+<div class="col-span-1 flex items-center justify-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] cursor-grab text-primary">drag_indicator</span>
+<span class="font-label-md text-label-md font-bold">1</span>
+</div>
+<div class="col-span-4 flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl overflow-hidden shrink-0 bg-surface-container-high shadow-xs relative">
+<img class="w-full h-full object-cover" data-alt="Close up shot of mouthwatering Turkish artisanal raw meatball wrap (cigkofte durum) loaded with fresh crisp iceberg lettuce, parsley, fresh mint, lemon squeeze and thick dark pomegranate molasses inside warm toasted lavash flatbread" src="img/w_menu-0.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface font-bold truncate">Acılı Usta Dürüm</span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-bold shrink-0">En Çok Satan</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kod: #DRM-01 • 170gr Çiğköfte</span>
+</div>
+</div>
+<div class="col-span-2 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-extrabold">95,00 TL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">%1 KDV Dahil</span>
+</div>
+<div class="col-span-2 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">3 Boyut</span>
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">4 Acı</span>
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">5 Ekstra</span>
+</div>
+<div class="col-span-1 flex flex-col gap-1">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-label-sm text-label-sm font-bold w-max">
+<span class="material-symbols-outlined text-[12px] text-amber-600" style="font-variation-settings: 'FILL' 1;">star</span> +10
+            </span>
+<span class="inline-flex items-center gap-0.5 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">check_circle</span> Damga
+            </span>
+</div>
+<div class="col-span-1 flex flex-col items-center justify-center">
+<div class="w-8 h-4.5 bg-secondary rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm translate-x-3.5 transition-transform"></div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold mt-0.5">Satışta</span>
+</div>
+<div class="col-span-1 flex items-center justify-end gap-1">
+<button class="w-7 h-7 rounded-lg bg-primary text-on-primary flex items-center justify-center shadow-xs" title="Düzenle">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center" title="Çoğalt">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-error-container text-error flex items-center justify-center" title="Sil">
+<span class="material-symbols-outlined text-[15px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Row 2: Mega Ultra Dürüm -->
+<div class="grid grid-cols-12 gap-2 px-space-md py-3.5 items-center hover:bg-surface-container-low transition-colors">
+<div class="col-span-1 flex items-center justify-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] cursor-grab text-on-surface-variant/40">drag_indicator</span>
+<span class="font-label-md text-label-md">2</span>
+</div>
+<div class="col-span-4 flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl overflow-hidden shrink-0 bg-surface-container-high shadow-xs">
+<img class="w-full h-full object-cover" data-alt="Double size large Turkish cigkofte roll wrapped tightly in toasted lavash flatbread showing sliced red tomato, pickled peppers, and spicy kneaded bulgur paste" src="img/w_menu-1.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface font-semibold truncate">Mega Ultra Dürüm</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kod: #DRM-02 • 250gr Çiğköfte</span>
+</div>
+</div>
+<div class="col-span-2 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-extrabold">120,00 TL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">%1 KDV Dahil</span>
+</div>
+<div class="col-span-2 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">2 Boyut</span>
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">4 Acı</span>
+</div>
+<div class="col-span-1 flex flex-col gap-1">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-label-sm text-label-sm font-bold w-max">
+<span class="material-symbols-outlined text-[12px] text-amber-600" style="font-variation-settings: 'FILL' 1;">star</span> +15
+            </span>
+<span class="inline-flex items-center gap-0.5 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">check_circle</span> Damga
+            </span>
+</div>
+<div class="col-span-1 flex flex-col items-center justify-center">
+<div class="w-8 h-4.5 bg-secondary rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm translate-x-3.5 transition-transform"></div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold mt-0.5">Satışta</span>
+</div>
+<div class="col-span-1 flex items-center justify-end gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Row 3: Klasik Usta Dürüm -->
+<div class="grid grid-cols-12 gap-2 px-space-md py-3.5 items-center hover:bg-surface-container-low transition-colors">
+<div class="col-span-1 flex items-center justify-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] cursor-grab text-on-surface-variant/40">drag_indicator</span>
+<span class="font-label-md text-label-md">3</span>
+</div>
+<div class="col-span-4 flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl overflow-hidden shrink-0 bg-surface-container-high shadow-xs">
+<img class="w-full h-full object-cover" data-alt="Traditional classic cigkofte durum roll sliced diagonally showing fresh green herbs, chopped onions and red spicy bulgur" src="img/w_menu-2.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface font-semibold truncate">Klasik Usta Dürüm</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kod: #DRM-03 • 150gr Çiğköfte</span>
+</div>
+</div>
+<div class="col-span-2 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-extrabold">85,00 TL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">%1 KDV Dahil</span>
+</div>
+<div class="col-span-2 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">3 Boyut</span>
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">4 Acı</span>
+</div>
+<div class="col-span-1 flex flex-col gap-1">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-label-sm text-label-sm font-bold w-max">
+<span class="material-symbols-outlined text-[12px] text-amber-600" style="font-variation-settings: 'FILL' 1;">star</span> +10
+            </span>
+<span class="inline-flex items-center gap-0.5 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">check_circle</span> Damga
+            </span>
+</div>
+<div class="col-span-1 flex flex-col items-center justify-center">
+<div class="w-8 h-4.5 bg-secondary rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm translate-x-3.5 transition-transform"></div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold mt-0.5">Satışta</span>
+</div>
+<div class="col-span-1 flex items-center justify-end gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Row 4: Çift Lavaşlı Mega Dürüm (Stok Yok / Tükendi) -->
+<div class="grid grid-cols-12 gap-2 px-space-md py-3.5 items-center hover:bg-surface-container-low transition-colors opacity-80">
+<div class="col-span-1 flex items-center justify-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] cursor-grab text-on-surface-variant/40">drag_indicator</span>
+<span class="font-label-md text-label-md">4</span>
+</div>
+<div class="col-span-4 flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl overflow-hidden shrink-0 bg-surface-container-high shadow-xs relative">
+<img class="w-full h-full object-cover grayscale-[30%]" data-alt="Double wrapped lavash Turkish raw bulgur kofte with extra herbs and rich spicy colors, shot in natural daylight" src="img/w_menu-3.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface font-semibold truncate">Çift Lavaşlı Mega Dürüm</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kod: #DRM-04 • 300gr Çiğköfte</span>
+</div>
+</div>
+<div class="col-span-2 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-extrabold">135,00 TL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">%1 KDV Dahil</span>
+</div>
+<div class="col-span-2 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Standart</span>
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Acı Seviyesi</span>
+</div>
+<div class="col-span-1 flex flex-col gap-1">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-label-sm text-label-sm font-bold w-max">
+<span class="material-symbols-outlined text-[12px] text-amber-600" style="font-variation-settings: 'FILL' 1;">star</span> +15
+            </span>
+</div>
+<div class="col-span-1 flex flex-col items-center justify-center">
+<div class="w-8 h-4.5 bg-surface-dim rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm transition-transform"></div>
+</div>
+<span class="font-label-sm text-label-sm text-error font-bold mt-0.5">Tükendi</span>
+</div>
+<div class="col-span-1 flex items-center justify-end gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Row 5: Kaşarlı Sıcak Çiğköfte Dürüm -->
+<div class="grid grid-cols-12 gap-2 px-space-md py-3.5 items-center hover:bg-surface-container-low transition-colors">
+<div class="col-span-1 flex items-center justify-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] cursor-grab text-on-surface-variant/40">drag_indicator</span>
+<span class="font-label-md text-label-md">5</span>
+</div>
+<div class="col-span-4 flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl overflow-hidden shrink-0 bg-surface-container-high shadow-xs">
+<img class="w-full h-full object-cover" data-alt="Toasted warm cigkofte wrap with melted kashar cheese stretching softly with crisp green mint and isot sprinkles" src="img/w_menu-4.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface font-semibold truncate">Kaşarlı Sıcak Dürüm</span>
+<span class="px-1.5 py-0.5 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm font-bold shrink-0">Yeni</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kod: #DRM-05 • 180gr Çiğköfte</span>
+</div>
+</div>
+<div class="col-span-2 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-extrabold">105,00 TL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">%1 KDV Dahil</span>
+</div>
+<div class="col-span-2 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">2 Boyut</span>
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">4 Acı</span>
+</div>
+<div class="col-span-1 flex flex-col gap-1">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-label-sm text-label-sm font-bold w-max">
+<span class="material-symbols-outlined text-[12px] text-amber-600" style="font-variation-settings: 'FILL' 1;">star</span> +10
+            </span>
+</div>
+<div class="col-span-1 flex flex-col items-center justify-center">
+<div class="w-8 h-4.5 bg-secondary rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm translate-x-3.5 transition-transform"></div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold mt-0.5">Satışta</span>
+</div>
+<div class="col-span-1 flex items-center justify-end gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Row 6: Mini Çocuk Dürümü -->
+<div class="grid grid-cols-12 gap-2 px-space-md py-3.5 items-center hover:bg-surface-container-low transition-colors">
+<div class="col-span-1 flex items-center justify-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] cursor-grab text-on-surface-variant/40">drag_indicator</span>
+<span class="font-label-md text-label-md">6</span>
+</div>
+<div class="col-span-4 flex items-center gap-3 min-w-0">
+<div class="w-12 h-12 rounded-xl overflow-hidden shrink-0 bg-surface-container-high shadow-xs">
+<img class="w-full h-full object-cover" data-alt="Mild non-spicy kid-friendly small portion cigkofte roll with sweet pomegranate sauce and mild crunchy salad" src="img/w_menu-5.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface font-semibold truncate">Tatlı Mini Dürüm</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kod: #DRM-06 • 100gr Acısız Çiğköfte</span>
+</div>
+</div>
+<div class="col-span-2 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-extrabold">65,00 TL</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">%1 KDV Dahil</span>
+</div>
+<div class="col-span-2 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Tek Boyut</span>
+<span class="px-1.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Acısız</span>
+</div>
+<div class="col-span-1 flex flex-col gap-1">
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-label-sm text-label-sm font-bold w-max">
+<span class="material-symbols-outlined text-[12px] text-amber-600" style="font-variation-settings: 'FILL' 1;">star</span> +5
+            </span>
+</div>
+<div class="col-span-1 flex flex-col items-center justify-center">
+<div class="w-8 h-4.5 bg-secondary rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm translate-x-3.5 transition-transform"></div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold mt-0.5">Satışta</span>
+</div>
+<div class="col-span-1 flex items-center justify-end gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[15px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Inventory Alert Banner -->
+<div class="p-space-md rounded-2xl bg-secondary-container/40 flex items-center justify-between shadow-xs">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-xl bg-secondary flex items-center justify-center text-on-secondary shadow-xs">
+<span class="material-symbols-outlined text-[20px]">inventory_2</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-bold">Günlük Çiğköfte Hamur Stoğu: 42.5 kg</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Kadıköy Merkez Şubesi için tahmini 230 dürüm kapasitesi kaldı.</span>
+</div>
+</div>
+<button class="px-3.5 py-1.5 rounded-full bg-secondary hover:bg-secondary/90 text-on-secondary font-label-md text-label-md font-bold transition-all shadow-xs">
+          Yoğurma Kaydı Gir
+        </button>
+</div>
+</div>
+<!-- ======================================================== -->
+<!-- 3. RIGHT DRAWER / PANEL: Ürün Düzenle (~380px)            -->
+<!-- ======================================================== -->
+<aside class="w-[390px] shrink-0 sticky top-24 bg-surface-container-lowest rounded-2xl p-space-md shadow-md flex flex-col gap-space-md max-h-[calc(100vh-7rem)] overflow-y-auto">
+<!-- Drawer Header -->
+<div class="flex items-center justify-between pb-2 border-b-0">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="font-title-lg text-title-lg text-on-surface font-bold">Ürün Düzenle</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Son güncelleme: Bugün 11:30</span>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface-variant flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Image Area -->
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Ürün Görseli</label>
+<div class="relative w-full h-44 rounded-xl overflow-hidden shadow-xs group bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Detailed close up of handcrafted appetizing spicy Turkish çiğköfte dürüm wraps stacked together on wooden board garnished with mint and lemon" src="img/w_menu-6.webp"/>
+<div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+<button class="px-3 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+<span>Görseli Değiştir</span>
+</button>
+</div>
+<div class="absolute top-2 right-2 px-2 py-0.5 rounded-md bg-on-surface/70 text-on-primary font-label-sm text-label-sm backdrop-blur-xs">
+            1080x1080px (Kare)
+          </div>
+</div>
+</div>
+<!-- Form Inputs: Name, Category, Price -->
+<div class="flex flex-col gap-3">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Ürün Adı</label>
+<input class="w-full h-10 px-3 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20" type="text" value="Acılı Usta Dürüm"/>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Kategori</label>
+<div class="relative">
+<select class="w-full h-10 px-3 appearance-none rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20 pr-8">
+<option selected="">Dürümler</option>
+<option>Porsiyonlar</option>
+<option>Menüler</option>
+<option>Yan Lezzetler</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-2.5 text-on-surface-variant text-[18px] pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Satış Fiyatı</label>
+<div class="relative flex items-center">
+<input class="w-full h-10 pl-3 pr-10 rounded-xl bg-surface-container-low text-on-surface font-title-md text-title-md font-bold focus:outline-none focus:ring-2 focus:ring-primary/20" type="text" value="95,00"/>
+<span class="absolute right-3 font-title-md text-title-md font-bold text-on-surface-variant">TL</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Açıklama (İçerik Detayı)</label>
+<textarea class="w-full p-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20 resize-none" rows="2">Özel isot ve nar ekşili çiğköfte, göbek marul, nane, taze limon ve lavaş.</textarea>
+</div>
+</div>
+<!-- Options & Variations Editor -->
+<div class="flex flex-col gap-2.5 pt-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Seçenek Grupları</span>
+<button class="font-label-sm text-label-sm text-primary font-bold hover:underline">+ Grup Ekle</button>
+</div>
+<!-- Variation 1: Boyut Seçenekleri -->
+<div class="p-2.5 rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Boyut Seçenekleri</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Zorunlu Tek Seçim</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between px-2 py-1 rounded-lg bg-surface-container-lowest text-label-sm font-label-sm">
+<span class="text-on-surface font-medium">Normal (170gr)</span>
+<span class="text-on-surface-variant font-bold">+0 TL (Varsayılan)</span>
+</div>
+<div class="flex items-center justify-between px-2 py-1 rounded-lg bg-surface-container-lowest text-label-sm font-label-sm">
+<span class="text-on-surface font-medium">Büyük (220gr)</span>
+<span class="text-primary font-bold">+20,00 TL</span>
+</div>
+<div class="flex items-center justify-between px-2 py-1 rounded-lg bg-surface-container-lowest text-label-sm font-label-sm">
+<span class="text-on-surface font-medium">Mega (280gr)</span>
+<span class="text-primary font-bold">+40,00 TL</span>
+</div>
+</div>
+</div>
+<!-- Variation 2: Acı Derecesi -->
+<div class="p-2.5 rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Acı Derecesi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 Kademeli</span>
+</div>
+<div class="grid grid-cols-4 gap-1 text-center font-label-sm text-label-sm">
+<div class="py-1 px-1 rounded-lg bg-surface-container-lowest text-on-surface">Acısız</div>
+<div class="py-1 px-1 rounded-lg bg-surface-container-lowest text-on-surface">Orta</div>
+<div class="py-1 px-1 rounded-lg bg-primary text-on-primary font-bold">Acılı</div>
+<div class="py-1 px-1 rounded-lg bg-surface-container-lowest text-primary font-bold">Usta</div>
+</div>
+</div>
+<!-- Variation 3: Ekstralar -->
+<div class="p-2.5 rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Ekstra Malzemeler</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Çoklu Seçim</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between px-2 py-1 rounded-lg bg-surface-container-lowest text-label-sm font-label-sm">
+<span class="text-on-surface">Çift Lavaş</span>
+<span class="text-on-surface font-semibold">+15,00 TL</span>
+</div>
+<div class="flex items-center justify-between px-2 py-1 rounded-lg bg-surface-container-lowest text-label-sm font-label-sm">
+<span class="text-on-surface">Jalapeno Turşu</span>
+<span class="text-on-surface font-semibold">+10,00 TL</span>
+</div>
+<div class="flex items-center justify-between px-2 py-1 rounded-lg bg-surface-container-lowest text-label-sm font-label-sm">
+<span class="text-on-surface">Ekstra Nar Ekşisi (Sos)</span>
+<span class="text-on-surface font-semibold">+5,00 TL</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Loyalty & Special Campaign Settings -->
+<div class="flex flex-col gap-2 pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">Sadakat &amp; Görünürlük</span>
+<!-- Setting 1: Usta Puan -->
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-500 text-[20px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Usta Puan Kazandırır</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sipariş başına +10 Puan</span>
+</div>
+</div>
+<div class="w-8 h-4.5 bg-primary rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm translate-x-3.5 transition-transform"></div>
+</div>
+</div>
+<!-- Setting 2: Damga Kartı -->
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Dürüm Damga Kartına Sayılır</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">10 damgaya 1 hediye kampanyası</span>
+</div>
+</div>
+<div class="w-8 h-4.5 bg-secondary rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm translate-x-3.5 transition-transform"></div>
+</div>
+</div>
+<!-- Setting 3: Ana Sayfada Öne Çıkar -->
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">local_fire_department</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Ana Sayfada Öne Çıkar</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Fırsat ve popüler bölümünde</span>
+</div>
+</div>
+<div class="w-8 h-4.5 bg-secondary rounded-full flex items-center p-0.5 cursor-pointer">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow-sm translate-x-3.5 transition-transform"></div>
+</div>
+</div>
+</div>
+<!-- Action Footer Sticky -->
+<div class="sticky bottom-0 pt-3 pb-1 bg-surface-container-lowest flex items-center gap-2 mt-auto">
+<button class="flex-1 py-3 px-4 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-md transition-all flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Değişiklikleri Kaydet</span>
+</button>
+<button class="py-3 px-4 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg font-semibold transition-colors">
+          Vazgeç
+        </button>
+</div>
+</aside>
+</div>
+</div></main></div></body></html>

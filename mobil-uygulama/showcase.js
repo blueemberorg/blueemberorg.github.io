@@ -1,115 +1,5 @@
 // showcase.jsx — kaydırmalı uygulama vitrini
-const CATEGORIES = [{
-  key: 'taksi',
-  tag: 'Taksi & Transfer',
-  accent: '#ff7a00',
-  screen: () => /*#__PURE__*/React.createElement(TaxiApp, null),
-  statusBg: '#ffffff',
-  tint: 'dark',
-  glow: 'rgba(255,122,0,.28)',
-  title: 'Taksi Uygulaması',
-  desc: 'Uber gibi: araç seçimi, canlı sürücü takibi, transfer ve ödeme.'
-}, {
-  key: 'emlak',
-  tag: 'Emlak & İlan',
-  accent: '#16a34a',
-  screen: () => /*#__PURE__*/React.createElement(EmlakApp, null),
-  statusBg: '#ffffff',
-  tint: 'dark',
-  glow: 'rgba(22,163,74,.26)',
-  title: 'Emlak & İlan',
-  desc: 'Sahibinden gibi: ilan, filtre, harita, favori ve mesajlaşma.'
-}, {
-  key: 'yemek',
-  tag: 'Yemek & Teslimat',
-  accent: '#ff3c5e',
-  screen: () => /*#__PURE__*/React.createElement(FoodApp, null),
-  statusBg: '#ff7c3e',
-  tint: 'light',
-  glow: 'rgba(255,90,60,.32)',
-  title: 'Yemek Sipariş',
-  desc: 'Canlı menü, akıllı sepet ve adım adım teslimat takibi.'
-}, {
-  key: 'fintech',
-  tag: 'Bankacılık & Fintech',
-  accent: '#6d3bf5',
-  screen: () => /*#__PURE__*/React.createElement(FintechApp, null),
-  statusBg: '#0e0a18',
-  tint: 'light',
-  glow: 'rgba(109,59,245,.34)',
-  title: 'Dijital Bankacılık',
-  desc: 'Kart yönetimi, harcama analizi ve anlık para transferi.'
-}, {
-  key: 'rezervasyon',
-  tag: 'Rezervasyon & Randevu',
-  accent: '#07b6ac',
-  screen: () => /*#__PURE__*/React.createElement(BookingApp, null),
-  statusBg: '#0bbf9e',
-  tint: 'light',
-  glow: 'rgba(11,191,158,.32)',
-  title: 'Randevu Sistemi',
-  desc: 'Takvim, uygun saat seçimi ve tek dokunuşla onay.'
-}, {
-  key: 'harita',
-  tag: 'Kurye & Araç Takip',
-  accent: '#2b7cff',
-  screen: () => /*#__PURE__*/React.createElement(MapApp, null),
-  statusBg: '#13243a',
-  tint: 'light',
-  glow: 'rgba(43,124,255,.34)',
-  title: 'Canlı Konum Takibi',
-  desc: 'Harita üzerinde gerçek zamanlı kurye ve rota takibi.'
-}, {
-  key: 'eticaret',
-  tag: 'E-ticaret & Mağaza',
-  accent: '#ec3a8e',
-  screen: () => /*#__PURE__*/React.createElement(ShopApp, null),
-  statusBg: '#ffffff',
-  tint: 'dark',
-  glow: 'rgba(236,58,142,.30)',
-  title: 'E-ticaret Mağaza',
-  desc: 'Ürün vitrini, favoriler, sepet ve hızlı ödeme.'
-}, {
-  key: 'sosyal',
-  tag: 'Sosyal Medya',
-  accent: '#a02bf0',
-  screen: () => /*#__PURE__*/React.createElement(SocialApp, null),
-  statusBg: '#ffffff',
-  tint: 'dark',
-  glow: 'rgba(160,43,240,.30)',
-  title: 'Sosyal Akış',
-  desc: 'Hikâyeler, gönderi akışı, beğeni ve etkileşim.'
-}, {
-  key: 'egitim',
-  tag: 'Eğitim & Online Kurs',
-  accent: '#16a34a',
-  screen: () => /*#__PURE__*/React.createElement(EduApp, null),
-  statusBg: '#16a34a',
-  tint: 'light',
-  glow: 'rgba(22,163,74,.30)',
-  title: 'Eğitim Platformu',
-  desc: 'Ders ilerlemesi, günlük hedef ve quiz oyunlaştırması.'
-}, {
-  key: 'fitness',
-  tag: 'Fitness & Sağlık',
-  accent: '#ff2d72',
-  screen: () => /*#__PURE__*/React.createElement(FitApp, null),
-  statusBg: '#0a0a0f',
-  tint: 'light',
-  glow: 'rgba(255,45,114,.30)',
-  title: 'Sağlık Takibi',
-  desc: 'Aktivite halkaları, antrenman ve sağlık metrikleri.'
-}, {
-  key: 'muzik',
-  tag: 'Müzik & Streaming',
-  accent: '#ec3a8e',
-  screen: () => /*#__PURE__*/React.createElement(MusicApp, null),
-  statusBg: '#2a0a3a',
-  tint: 'light',
-  glow: 'rgba(162,28,175,.34)',
-  title: 'Müzik Çalar',
-  desc: 'Çalan parça, dinamik ilerleme çubuğu ve sıradaki liste.'
-}];
+const CATEGORIES = window.GERCEK;
 function Showcase() {
   const scRef = React.useRef(null);
   const [active, setActive] = React.useState(0);
@@ -171,13 +61,15 @@ function Showcase() {
       startScroll: sc.scrollLeft,
       moved: 0
     };
-    sc.classList.add('dragging');
   };
   const onMove = e => {
     const d = drag.current;
     if (!d.down) return;
     const dx = e.pageX - d.startX;
     d.moved = Math.abs(dx);
+    // yalnızca gerçekten sürüklenince kilitle; yoksa dokunuş karta ulaşmıyor
+    if (d.moved < 6) return;
+    scRef.current.classList.add('dragging');
     scRef.current.scrollLeft = d.startScroll - dx;
   };
   const onUp = () => {
@@ -234,10 +126,12 @@ function Showcase() {
     key: c.key
   }, /*#__PURE__*/React.createElement(PhoneFrame, {
     width: 290,
-    statusBg: c.statusBg,
-    statusTint: c.tint,
+    statusBg: "#ffffff",
+    statusTint: "dark",
     glow: c.glow
-  }, c.screen()), /*#__PURE__*/React.createElement("div", {
+  }, React.createElement(GercekEkran, {
+    g: c
+  })), /*#__PURE__*/React.createElement("div", {
     className: "meta"
   }, /*#__PURE__*/React.createElement("span", {
     className: "tag",
@@ -252,7 +146,11 @@ function Showcase() {
       borderRadius: 99,
       background: c.accent
     }
-  }), c.tag), /*#__PURE__*/React.createElement("h3", null, c.title), /*#__PURE__*/React.createElement("p", null, c.desc))))))), /*#__PURE__*/React.createElement("div", {
+  }), c.tag), /*#__PURE__*/React.createElement("h3", null, c.title), React.createElement(RefEtiket, {
+    g: c
+  }), /*#__PURE__*/React.createElement("p", null, c.desc), /*#__PURE__*/React.createElement(DemoyuGor, {
+    g: c
+  }))))))), /*#__PURE__*/React.createElement("div", {
     className: "wrap"
   }, /*#__PURE__*/React.createElement("div", {
     className: "show-foot"

@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="tr"><head><meta charset="utf-8"/><meta name="robots" content="noindex"><link rel="stylesheet" href="../f/f.css"><style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Plus Jakarta Sans,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.bottom-20{bottom:5rem}.left-0{left:0}.right-0{right:0}.right-2{right:.5rem}.right-2\.5{right:.625rem}.right-4{right:1rem}.top-0{top:0}.top-1\.5{top:.375rem}.top-2{top:.5rem}.top-2\.5{top:.625rem}.z-40{z-index:40}.z-50{z-index:50}.mb-1{margin-bottom:.25rem}.ml-0\.5{margin-left:.125rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-3{margin-top:.75rem}.mt-3\.5{margin-top:.875rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.h-1{height:.25rem}.h-1\.5{height:.375rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:.5rem}.h-4{height:1rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-2{width:.5rem}.w-4{width:1rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.min-w-\[64px\]{min-width:64px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.scale-\[1\.02\]{--tw-scale-x:1.02;--tw-scale-y:1.02;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}@keyframes spin{to{transform:rotate(1turn)}}.animate-spin{animation:spin 1s linear infinite}.cursor-pointer{cursor:pointer}.touch-manipulation{touch-action:manipulation}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.select-all{-webkit-user-select:all;-moz-user-select:all;user-select:all}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.overflow-hidden,.truncate{overflow:hidden}.truncate{text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-200{--tw-bg-opacity:1;background-color:rgb(253 230 138/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-black\/20{background-color:rgba(0,0,0,.2)}.bg-black\/60{background-color:rgba(0,0,0,.6)}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.bg-blue-700{--tw-bg-opacity:1;background-color:rgb(29 78 216/var(--tw-bg-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(22 101 52/var(--tw-bg-opacity,1))}.bg-primary-container{--tw-bg-opacity:1;background-color:rgb(220 252 231/var(--tw-bg-opacity,1))}.bg-primary-container\/60{background-color:rgba(220,252,231,.6)}.bg-primary\/10{background-color:rgba(22,101,52,.1)}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.bg-rose-200{--tw-bg-opacity:1;background-color:rgb(254 205 211/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-rose-50\/50{background-color:rgba(255,241,242,.5)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-secondary{--tw-bg-opacity:1;background-color:rgb(234 88 12/var(--tw-bg-opacity,1))}.bg-surface{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-surface-container-low\/80{background-color:rgba(248,250,252,.8)}.bg-surface\/90{background-color:hsla(0,0%,100%,.9)}.bg-surface\/95{background-color:hsla(0,0%,100%,.95)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/80{background-color:hsla(0,0%,100%,.8)}.bg-white\/90{background-color:hsla(0,0%,100%,.9)}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-amber-400{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgba(251,191,36,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.object-cover{-o-object-fit:cover;object-fit:cover}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.pb-10{padding-bottom:2.5rem}.pb-2{padding-bottom:.5rem}.pb-24{padding-bottom:6rem}.pl-1{padding-left:.25rem}.pl-2{padding-left:.5rem}.pl-4{padding-left:1rem}.pr-5{padding-right:1.25rem}.pt-1{padding-top:.25rem}.pt-16{padding-top:4rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.font-sans{font-family:Plus Jakarta Sans,sans-serif}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[13px\]{font-size:13px}.text-\[14px\]{font-size:14px}.text-\[15px\]{font-size:15px}.text-\[16px\]{font-size:16px}.text-\[17px\]{font-size:17px}.text-\[18px\]{font-size:18px}.text-\[20px\]{font-size:20px}.text-\[22px\]{font-size:22px}.text-\[8px\]{font-size:8px}.text-\[9px\]{font-size:9px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-on-primary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-on-primary-container{--tw-text-opacity:1;color:rgb(20 83 45/var(--tw-text-opacity,1))}.text-on-surface{--tw-text-opacity:1;color:rgb(17 24 39/var(--tw-text-opacity,1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-primary{--tw-text-opacity:1;color:rgb(22 101 52/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57/var(--tw-text-opacity,1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-\[0_-2px_12px_rgba\(0\2c 0\2c 0\2c 0\.05\)\]{--tw-shadow:0 -2px 12px rgba(0,0,0,.05);--tw-shadow-colored:0 -2px 12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_1px_8px_rgba\(0\2c 0\2c 0\2c 0\.04\)\]{--tw-shadow:0 1px 8px rgba(0,0,0,.04);--tw-shadow-colored:0 1px 8px var(--tw-shadow-color)}.shadow-\[0_1px_8px_rgba\(0\2c 0\2c 0\2c 0\.04\)\],.shadow-inner{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgba(0,0,0,.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-black\/5{--tw-shadow-color:rgba(0,0,0,.05);--tw-shadow:var(--tw-shadow-colored)}.shadow-primary\/30{--tw-shadow-color:rgba(22,101,52,.3);--tw-shadow:var(--tw-shadow-colored)}.outline{outline-style:solid}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-primary\/10{--tw-ring-color:rgba(22,101,52,.1)}.ring-white{--tw-ring-opacity:1;--tw-ring-color:rgb(255 255 255/var(--tw-ring-opacity,1))}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:bg-primary-container:hover{--tw-bg-opacity:1;background-color:rgb(220 252 231/var(--tw-bg-opacity,1))}.hover\:bg-primary-hover:hover{--tw-bg-opacity:1;background-color:rgb(20 83 45/var(--tw-bg-opacity,1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.hover\:bg-slate-200\/60:hover{background-color:rgba(226,232,240,.6)}.hover\:bg-surface:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.hover\:bg-surface-container-low:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:text-on-surface:hover{--tw-text-opacity:1;color:rgb(17 24 39/var(--tw-text-opacity,1))}.active\:scale-90:active{--tw-scale-x:.9;--tw-scale-y:.9}.active\:scale-90:active,.active\:scale-95:active{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95}.active\:bg-rose-50:active{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.active\:bg-surface-container-low\/50:active{background-color:rgba(248,250,252,.5)}</style><script src="cfg.js"></script><script src="../f/y.js"></script><script src="../f/n.js"></script><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>Anka Gıda</title><style>@layer base { html, body { margin: 0; padding: 0; min-height: 100%; font-family: 'Plus Jakarta Sans', sans-serif; background-color: #ffffff; overscroll-behavior-y: none; } .pb-safe { padding-bottom: max(env(safe-area-inset-bottom, 0px), 8px); } .pt-safe { padding-top: max(env(safe-area-inset-top, 0px), 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-4 flex items-center justify-between"><div class="flex items-center gap-2.5"><div class="flex items-center gap-1.5"><div class="w-8 h-8 rounded-xl bg-primary/10 flex items-center justify-center text-primary"><span class="material-symbols-rounded text-[20px]">eco</span></div><div class="flex flex-col"><span class="text-[15px] font-bold tracking-tight text-on-surface leading-none">Anka Gıda</span><span class="text-[9px] font-semibold tracking-wider text-primary uppercase mt-0.5">Operasyon</span></div></div><div class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 text-[11px] font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span>Kantar</span></div></div><div class="flex items-center gap-2"><button aria-label="Bildirimler" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low relative transition-colors" type="button"><span class="material-symbols-rounded text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-white"></span></button><div class="flex items-center gap-2 pl-1"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold text-xs shadow-sm ring-2 ring-primary/10" title="Murat Çelik (Kantar Operatörü)"><span class="material-symbols-rounded text-[18px] text-on-primary">person</span></div></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-10">
+<!-- Top Bar / Action Sub-header -->
+<div class="px-4 pt-3 pb-2 flex flex-col gap-3 bg-surface">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<h1 class="text-xl font-bold tracking-tight text-on-surface">Bugün Gelen Araçlar</h1>
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded-full text-xs font-semibold bg-primary-container text-on-primary-container">
+          Canlı Akış
+        </span>
+</div>
+<div class="flex items-center gap-1.5">
+<button aria-label="Ara" class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-on-surface shadow-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</button>
+<button aria-label="Filtrele" class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-on-surface shadow-sm transition-transform active:scale-95 relative">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+<span class="absolute top-2 right-2 w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</button>
+</div>
+</div>
+<!-- Date Selector Pill -->
+<div class="flex items-center justify-between bg-surface-container-low rounded-xl px-2.5 py-1.5 shadow-sm">
+<button aria-label="Önceki Gün" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface transition-all active:scale-90">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<div class="flex items-center gap-2 font-semibold text-xs tracking-wide text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span>26 Kasım Perşembe</span>
+<span class="text-[10px] text-on-surface-variant font-medium">(Bugün)</span>
+</div>
+<button aria-label="Sonraki Gün" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface transition-all active:scale-90">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+<!-- Daily KPI Metric Chips (4 Compact Bento Grid) -->
+<div class="grid grid-cols-4 gap-2 pt-1">
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-start shadow-sm relative overflow-hidden">
+<div class="w-full flex items-center justify-between mb-1">
+<span class="text-[10px] font-semibold tracking-tight text-on-surface-variant">Toplam</span>
+<span class="material-symbols-outlined text-primary text-[14px]">local_shipping</span>
+</div>
+<span class="text-sm font-extrabold text-on-surface tracking-tight leading-none">7 Araç</span>
+<div class="mt-1.5 w-full bg-primary/10 rounded-full h-1 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 100%;"></div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-2.5 flex flex-col items-start shadow-sm relative overflow-hidden">
+<div class="w-full flex items-center justify-between mb-1">
+<span class="text-[10px] font-semibold tracking-tight text-on-surface-variant">Net Tonaj</span>
+<span class="material-symbols-outlined text-primary text-[14px]">scale</span>
+</div>
+<span class="text-sm font-extrabold text-on-surface tracking-tight leading-none">31.28 <span class="text-[10px] font-bold text-on-surface-variant">t</span></span>
+<div class="mt-1.5 w-full bg-primary/10 rounded-full h-1 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 82%;"></div>
+</div>
+</div>
+<div class="bg-amber-50 rounded-xl p-2.5 flex flex-col items-start shadow-sm relative overflow-hidden">
+<div class="w-full flex items-center justify-between mb-1">
+<span class="text-[10px] font-bold tracking-tight text-amber-800">Kalitede</span>
+<span class="material-symbols-outlined text-amber-600 text-[14px] animate-pulse">hourglass_top</span>
+</div>
+<span class="text-sm font-extrabold text-amber-900 tracking-tight leading-none">2 Araç</span>
+<div class="mt-1.5 w-full bg-amber-200 rounded-full h-1 overflow-hidden">
+<div class="bg-amber-500 h-full rounded-full" style="width: 60%;"></div>
+</div>
+</div>
+<div class="bg-rose-50 rounded-xl p-2.5 flex flex-col items-start shadow-sm relative overflow-hidden">
+<div class="w-full flex items-center justify-between mb-1">
+<span class="text-[10px] font-bold tracking-tight text-rose-800">Karantina</span>
+<span class="material-symbols-outlined text-rose-600 text-[14px]">warning</span>
+</div>
+<span class="text-sm font-extrabold text-rose-900 tracking-tight leading-none">1 Araç</span>
+<div class="mt-1.5 w-full bg-rose-200 rounded-full h-1 overflow-hidden">
+<div class="bg-rose-600 h-full rounded-full" style="width: 25%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Vehicle Entry Stream -->
+<div class="px-4 py-3 flex flex-col gap-3">
+<!-- CARD 1: EXPANDED CARD (27 ABC 418) -->
+<div class="bg-surface rounded-2xl shadow-md p-4 relative overflow-hidden">
+<!-- Top Status Stripe -->
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-amber-400 to-amber-500"></div>
+<!-- Header: Plate & Status Badge -->
+<div class="flex items-start justify-between gap-2 pt-1">
+<div class="flex items-center gap-2.5">
+<!-- Turkish License Plate Mockup -->
+<div class="inline-flex items-stretch bg-surface-container-low rounded-lg overflow-hidden shadow-sm shadow-black/5 font-sans">
+<div class="bg-blue-700 text-white flex flex-col items-center justify-between px-1 py-1 text-[8px] font-bold select-none">
+<span>TR</span>
+</div>
+<div class="px-2.5 py-1 text-sm font-extrabold tracking-wider text-on-surface select-all">
+              27 ABC 418
+            </div>
+</div>
+<span class="text-[11px] font-medium text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-on-surface-variant">schedule</span>
+            11:15
+          </span>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-900 shadow-sm">
+<span class="material-symbols-outlined text-[13px] text-amber-700 animate-spin" style="animation-duration: 4s;">hourglass_empty</span>
+          Kalitede
+        </span>
+</div>
+<!-- Commodity & Supplier Details -->
+<div class="mt-3 flex items-start gap-3">
+<div class="w-11 h-11 rounded-xl bg-primary-container/60 flex items-center justify-center shrink-0 overflow-hidden shadow-inner">
+<img class="w-full h-full object-cover" data-alt="High quality close up of green raw antep pistachios in shell with cracked roasted textures natural lighting food photography macro shot" src="img/gelen-0.webp"/>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-baseline justify-between gap-1">
+<h3 class="text-sm font-bold text-on-surface truncate">Antep Fıstığı</h3>
+<span class="text-[10px] font-semibold text-primary uppercase tracking-wider shrink-0">Boz Kavlak</span>
+</div>
+<p class="text-xs text-on-surface-variant font-medium truncate mt-0.5">Karakaya Tarım (Gaziantep)</p>
+<div class="flex items-center gap-2 mt-1 text-[11px] text-on-surface-variant">
+<span class="bg-surface-container-low px-1.5 py-0.5 rounded font-mono text-[10px]">Parti: #P-2611-018</span>
+</div>
+</div>
+</div>
+<!-- Weight Breakdown Panel -->
+<div class="mt-3.5 bg-surface-container-low/80 rounded-xl p-3 flex flex-col gap-2">
+<div class="grid grid-cols-3 gap-2 text-center">
+<div class="flex flex-col">
+<span class="text-[10px] text-on-surface-variant font-semibold">Brüt Ağırlık</span>
+<span class="text-xs font-bold text-on-surface font-mono mt-0.5">18.420 kg</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-on-surface-variant font-semibold">Araç Darası</span>
+<span class="text-xs font-bold text-on-surface font-mono mt-0.5">13.560 kg</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-on-surface-variant font-semibold">Ambalaj Payı</span>
+<span class="text-xs font-bold text-rose-600 font-mono mt-0.5">-220 kg</span>
+</div>
+</div>
+<div class="mt-1 pt-2 bg-surface rounded-lg p-2.5 flex items-center justify-between shadow-sm">
+<div class="flex flex-col">
+<span class="text-[10px] font-semibold uppercase tracking-wider text-primary">Onaylanan Net Miktar</span>
+<span class="text-xs text-on-surface-variant font-medium">Kantar Sensör Doğrulandı</span>
+</div>
+<div class="text-right">
+<span class="text-lg font-extrabold text-primary font-mono tracking-tight">4.640</span>
+<span class="text-xs font-bold text-primary ml-0.5">kg</span>
+</div>
+</div>
+</div>
+<!-- Invoice & Camera Thumbnails + Assigned Inspector -->
+<div class="mt-3 flex items-center justify-between gap-3">
+<div class="flex items-center gap-2">
+<!-- Waybill Image preview -->
+<div class="group relative w-12 h-12 rounded-lg bg-surface-container-low overflow-hidden shadow-sm flex items-center justify-center cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Official physical cargo shipment invoice paper document scanned on warehouse wooden counter clean Turkish text stamp seal" src="img/gelen-1.webp"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[16px]">receipt_long</span>
+</div>
+</div>
+<!-- Truck Scale Camera preview -->
+<div class="group relative w-12 h-12 rounded-lg bg-surface-container-low overflow-hidden shadow-sm flex items-center justify-center cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Security CCTV camera top angle shot of red heavy cargo transport truck loaded with sacks parked on modern weighbridge scale" src="img/gelen-2.webp"/>
+<div class="absolute bottom-0 inset-x-0 bg-black/60 text-[8px] text-white text-center py-0.5 font-mono">
+              KAM-01
+            </div>
+</div>
+</div>
+<!-- Assigned Lab Personnel -->
+<div class="flex items-center gap-2 bg-surface-container-low px-2.5 py-1.5 rounded-xl min-w-0">
+<div class="w-7 h-7 rounded-full bg-emerald-700 text-white font-bold text-[10px] flex items-center justify-center shadow-xs">
+            EA
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="text-[11px] font-bold text-on-surface truncate leading-tight">Elif Aydın</span>
+<span class="text-[9px] text-on-surface-variant truncate">Kalite Lab #1</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons Group -->
+<div class="mt-3.5 pt-3 flex items-center gap-2">
+<button class="flex-1 py-2 px-3 rounded-xl bg-primary text-on-primary text-xs font-bold shadow-sm hover:bg-primary-hover flex items-center justify-center gap-1.5 active:scale-98 transition-transform">
+<span class="material-symbols-outlined text-[16px]">lab_profile</span>
+<span>Kalite Raporu Gör</span>
+</button>
+<button class="py-2 px-3 rounded-xl bg-surface-container-low text-on-surface font-semibold text-xs hover:bg-slate-200/60 flex items-center justify-center gap-1 shadow-sm active:scale-95 transition-transform" title="Etiket Yazdır">
+<span class="material-symbols-outlined text-[17px] text-primary">print</span>
+<span>Etiket</span>
+</button>
+<button class="w-9 h-9 rounded-xl bg-surface-container-low text-on-surface-variant hover:text-on-surface flex items-center justify-center shadow-sm active:scale-95 transition-transform" title="Detay">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- CARD 2: ACCEPTED (80 TR 551) -->
+<div class="bg-surface rounded-2xl shadow-sm p-3.5 flex flex-col gap-2 relative overflow-hidden transition-all active:bg-surface-container-low/50">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="inline-flex items-stretch bg-surface-container-low rounded-md overflow-hidden text-xs font-bold font-sans">
+<span class="bg-blue-700 text-white px-1 text-[8px] flex items-center">TR</span>
+<span class="px-2 py-0.5 text-on-surface">80 TR 551</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">10:40</span>
+<span class="text-[10px] text-on-surface-variant font-mono bg-surface-container-low px-1.5 py-0.2 rounded">#P-2611-017</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
+<span class="material-symbols-outlined text-[13px] text-emerald-700">check_circle</span>
+          Kabul Edildi
+        </span>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-2.5 min-w-0 flex-1">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Shelled raw peanuts freshly harvested in woven burlap sack golden warm tones agricultural logistics" src="img/gelen-3.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="text-xs font-bold text-on-surface truncate">Osmaniye Yer Fıstığı</h4>
+<span class="text-[11px] text-on-surface-variant truncate">Çukurova Hasat Ltd.</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0 pl-2">
+<div class="text-right">
+<span class="text-xs font-extrabold text-on-surface font-mono">6.850</span>
+<span class="text-[10px] font-bold text-on-surface-variant">kg</span>
+</div>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-container shadow-xs active:scale-90 transition-all" title="Barkod Yazdır">
+<span class="material-symbols-outlined text-[17px]">print</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CARD 3: QUARANTINE WARNING (33 ATS 214) -->
+<div class="bg-rose-50/50 rounded-2xl shadow-sm p-3.5 flex flex-col gap-2 relative overflow-hidden transition-all active:bg-rose-50">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="inline-flex items-stretch bg-surface rounded-md overflow-hidden text-xs font-bold font-sans shadow-xs">
+<span class="bg-blue-700 text-white px-1 text-[8px] flex items-center">TR</span>
+<span class="px-2 py-0.5 text-on-surface">33 ATS 214</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">09:55</span>
+<span class="text-[10px] text-on-surface-variant font-mono bg-white/80 px-1.5 py-0.2 rounded">#P-2611-016</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800">
+<span class="material-symbols-outlined text-[13px] text-rose-700">error</span>
+          Karantina
+        </span>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-2.5 min-w-0 flex-1">
+<div class="w-9 h-9 rounded-lg bg-white overflow-hidden shrink-0 shadow-xs">
+<img class="w-full h-full object-cover" data-alt="White pumpkin seeds in shell dried natural studio lighting food raw ingredient macro" src="img/gelen-4.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="text-xs font-bold text-on-surface truncate">Nevşehir Kabak Çekirdeği</h4>
+<span class="text-[11px] text-on-surface-variant truncate">Akdeniz Yağlı Tohumlar</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0 pl-2">
+<div class="text-right">
+<span class="text-xs font-extrabold text-rose-700 font-mono">5.200</span>
+<span class="text-[10px] font-bold text-rose-600">kg</span>
+</div>
+<button class="w-8 h-8 rounded-lg bg-white text-rose-700 flex items-center justify-center hover:bg-rose-100 shadow-xs active:scale-90 transition-all" title="Karantina Etiketi">
+<span class="material-symbols-outlined text-[17px]">print</span>
+</button>
+</div>
+</div>
+<!-- Warning Callout Strip -->
+<div class="mt-1 bg-white/90 rounded-lg px-2.5 py-1.5 flex items-center justify-between text-[11px]">
+<div class="flex items-center gap-1.5 text-rose-800 font-semibold">
+<span class="material-symbols-outlined text-[15px] text-rose-600">humidity_high</span>
+<span>Kritik Parametre: Nem %7.4 (Limit: %5.0)</span>
+</div>
+<span class="text-[10px] font-bold text-rose-700 underline cursor-pointer">Detay İncele</span>
+</div>
+</div>
+<!-- CARD 4: SCREENING / PROCESSING (28 KF 902) -->
+<div class="bg-surface rounded-2xl shadow-sm p-3.5 flex flex-col gap-2 relative overflow-hidden transition-all active:bg-surface-container-low/50">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="inline-flex items-stretch bg-surface-container-low rounded-md overflow-hidden text-xs font-bold font-sans">
+<span class="bg-blue-700 text-white px-1 text-[8px] flex items-center">TR</span>
+<span class="px-2 py-0.5 text-on-surface">28 KF 902</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">09:10</span>
+<span class="text-[10px] text-on-surface-variant font-mono bg-surface-container-low px-1.5 py-0.2 rounded">#P-2611-015</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-100 text-blue-800">
+<span class="material-symbols-outlined text-[13px] text-blue-700">filter_alt</span>
+          Elemeye Gitti
+        </span>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-2.5 min-w-0 flex-1">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Shelled roasted brown hazelnuts in pile commercial wholesale quality Giresun hazelnut kernels" src="img/gelen-5.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="text-xs font-bold text-on-surface truncate">Giresun Yağlı Fındık İçi</h4>
+<span class="text-[11px] text-on-surface-variant truncate">Tirebolu Fındık Koop.</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0 pl-2">
+<div class="text-right">
+<span class="text-xs font-extrabold text-on-surface font-mono">4.420</span>
+<span class="text-[10px] font-bold text-on-surface-variant">kg</span>
+</div>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-container shadow-xs active:scale-90 transition-all" title="Etiket Yazdır">
+<span class="material-symbols-outlined text-[17px]">print</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CARD 5: ACCEPTED (48 D 1280) -->
+<div class="bg-surface rounded-2xl shadow-sm p-3.5 flex flex-col gap-2 relative overflow-hidden transition-all active:bg-surface-container-low/50">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="inline-flex items-stretch bg-surface-container-low rounded-md overflow-hidden text-xs font-bold font-sans">
+<span class="bg-blue-700 text-white px-1 text-[8px] flex items-center">TR</span>
+<span class="px-2 py-0.5 text-on-surface">48 D 1280</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">08:35</span>
+<span class="text-[10px] text-on-surface-variant font-mono bg-surface-container-low px-1.5 py-0.2 rounded">#P-2611-014</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
+<span class="material-symbols-outlined text-[13px] text-emerald-700">check_circle</span>
+          Kabul Edildi
+        </span>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-2.5 min-w-0 flex-1">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Raw peeled almonds natural organic nuts pile top down macro shot food photography" src="img/gelen-6.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="text-xs font-bold text-on-surface truncate">Yerli Duble Badem İçi</h4>
+<span class="text-[11px] text-on-surface-variant truncate">Datça Badem Üreticileri Birl.</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0 pl-2">
+<div class="text-right">
+<span class="text-xs font-extrabold text-on-surface font-mono">3.150</span>
+<span class="text-[10px] font-bold text-on-surface-variant">kg</span>
+</div>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-container shadow-xs active:scale-90 transition-all" title="Etiket Yazdır">
+<span class="material-symbols-outlined text-[17px]">print</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CARD 6: IN QUALITY CONTROL (02 HZ 730) -->
+<div class="bg-surface rounded-2xl shadow-sm p-3.5 flex flex-col gap-2 relative overflow-hidden transition-all active:bg-surface-container-low/50">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="inline-flex items-stretch bg-surface-container-low rounded-md overflow-hidden text-xs font-bold font-sans">
+<span class="bg-blue-700 text-white px-1 text-[8px] flex items-center">TR</span>
+<span class="px-2 py-0.5 text-on-surface">02 HZ 730</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">08:05</span>
+<span class="text-[10px] text-on-surface-variant font-mono bg-surface-container-low px-1.5 py-0.2 rounded">#P-2611-013</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-900">
+<span class="material-symbols-outlined text-[13px] text-amber-700 animate-spin" style="animation-duration: 5s;">hourglass_empty</span>
+          Kalitede
+        </span>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-2.5 min-w-0 flex-1">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Red skin raw unshelled pistachios in container harvested produce high angle view" src="img/gelen-7.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="text-xs font-bold text-on-surface truncate">Antep Fıstığı (Kırmızı Kabuk)</h4>
+<span class="text-[11px] text-on-surface-variant truncate">Kahta Çerezcilik</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0 pl-2">
+<div class="text-right">
+<span class="text-xs font-extrabold text-on-surface font-mono">4.880</span>
+<span class="text-[10px] font-bold text-on-surface-variant">kg</span>
+</div>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-container shadow-xs active:scale-90 transition-all" title="Etiket Yazdır">
+<span class="material-symbols-outlined text-[17px]">print</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CARD 7: ACCEPTED (42 KNY 615) -->
+<div class="bg-surface rounded-2xl shadow-sm p-3.5 flex flex-col gap-2 relative overflow-hidden transition-all active:bg-surface-container-low/50">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="inline-flex items-stretch bg-surface-container-low rounded-md overflow-hidden text-xs font-bold font-sans">
+<span class="bg-blue-700 text-white px-1 text-[8px] flex items-center">TR</span>
+<span class="px-2 py-0.5 text-on-surface">42 KNY 615</span>
+</div>
+<span class="text-[11px] text-on-surface-variant">07:45</span>
+<span class="text-[10px] text-on-surface-variant font-mono bg-surface-container-low px-1.5 py-0.2 rounded">#P-2611-012</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
+<span class="material-symbols-outlined text-[13px] text-emerald-700">check_circle</span>
+          Kabul Edildi
+        </span>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-2.5 min-w-0 flex-1">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Striped sunflower seeds snack food roasted salty pile macro clean food commercial photo" src="img/gelen-8.webp"/>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="text-xs font-bold text-on-surface truncate">Çerezlik Ayçekirdeği</h4>
+<span class="text-[11px] text-on-surface-variant truncate">Selçuklu Tahıl &amp; Bakliyat</span>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0 pl-2">
+<div class="text-right">
+<span class="text-xs font-extrabold text-on-surface font-mono">2.140</span>
+<span class="text-[10px] font-bold text-on-surface-variant">kg</span>
+</div>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-container shadow-xs active:scale-90 transition-all" title="Etiket Yazdır">
+<span class="material-symbols-outlined text-[17px]">print</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button (+ Araç Girişi) -->
+<div class="fixed bottom-20 right-4 z-40">
+<button class="group flex items-center gap-2 bg-primary hover:bg-primary-hover text-on-primary pl-4 pr-5 py-3.5 rounded-full shadow-lg shadow-primary/30 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">add</span>
+<span class="text-xs font-bold tracking-wide">Yeni Araç Girişi</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for active bottom tab state highlighting
+  document.addEventListener('DOMContentLoaded', () => {
+    const navItems = document.querySelectorAll('nav a');
+    navItems.forEach(item => {
+      if (item.getAttribute('data-path') === 'bugun-gelen') {
+        item.classList.remove('text-on-surface-variant');
+        item.classList.add('text-primary', 'font-bold');
+        
+        // Add subtle indicator dot badge to simulate 7 entries
+        const badge = document.createElement('span');
+        badge.className = 'absolute top-1.5 right-4 w-4 h-4 bg-primary text-white rounded-full text-[9px] font-extrabold flex items-center justify-center shadow-xs';
+        badge.textContent = '7';
+        item.classList.add('relative');
+        item.appendChild(badge);
+      }
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-primary font-bold scale-[1.02]"><div class="flex justify-around items-center h-16 px-2"><a class="flex flex-col items-center justify-center min-w-[64px] h-12 gap-1 text-on-surface-variant transition-all touch-manipulation" data-path="arac-girisi" href="#"><span class="material-symbols-rounded text-[22px]">local_shipping</span><span class="text-[11px] leading-tight">Araç Girişi</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-12 gap-1 text-on-surface-variant transition-all touch-manipulation" data-path="bugun-gelen" href="#"><span class="material-symbols-rounded text-[22px]">inventory</span><span class="text-[11px] leading-tight">Bugün Gelen</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-12 gap-1 text-on-surface-variant transition-all touch-manipulation" data-path="etiket" href="#"><span class="material-symbols-rounded text-[22px]">qr_code_scanner</span><span class="text-[11px] leading-tight">Etiket</span></a><a class="flex flex-col items-center justify-center min-w-[64px] h-12 gap-1 text-on-surface-variant transition-all touch-manipulation" data-path="mesajlar" href="#"><span class="material-symbols-rounded text-[22px]">chat</span><span class="text-[11px] leading-tight">Mesajlar</span></a></div></nav></body></html>
