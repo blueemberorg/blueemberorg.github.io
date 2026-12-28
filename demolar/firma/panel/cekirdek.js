@@ -1,9 +1,9 @@
 /* telefon ile panelin ortak kaydı: ikisi de buradan okur, buraya yazar, biri değiştirince öbürü hemen görür */
-const SUR=8,AN='firma_panel_v8',HAT='firma_hat';
+const SUR=9,AN='firma_panel_v9',HAT='firma_hat';
 const oku=(k,b)=>{try{return JSON.parse(localStorage.getItem(k))||b}catch(e){return b}},yaz=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let S=oku(AN,null);if(!S||S.v!==SUR)S=TOHUM();
 const nf=n=>Math.round(n).toLocaleString('tr-TR'),tl=n=>nf(n)+' TL',low=s=>String(s).toLocaleLowerCase('tr');
-const bul=(L,i)=>L.find(x=>x.id===i),ESK=k=>(S.esk=S.esk||{pr:[],mu:[],ek:[]})[k],/* silinenler: eski siparişlerde adı ve fotoğrafı görünmeye devam eder */C=i=>bul(S.mu,i)||bul(ESK('mu'),i),P=i=>bul(S.pr,i)||bul(ESK('pr'),i),F=i=>bul(S.fm,i),O=n=>S.sip.find(o=>o.no===n),K=n=>S.ek.find(e=>e.n===n);
+const bul=(L,i)=>L.find(x=>x.id===i),ESK=k=>(S.esk=S.esk||{pr:[],mu:[],ek:[]})[k],/* silinenler: eski siparişlerde adı ve fotoğrafı görünmeye devam eder */C=i=>bul(S.mu,i)||bul(ESK('mu'),i),P=i=>bul(S.pr,i)||bul(ESK('pr'),i)||EKP(i),F=i=>bul(S.fm,i),O=n=>S.sip.find(o=>o.no===n),K=n=>S.ek.find(e=>e.n===n);
 const bas=n=>n.split(' ').filter(w=>/[A-ZÇĞİÖŞÜ]/.test(w[0])).map(w=>w[0]).slice(0,2).join('');
 const saat=()=>new Date().toTimeString().slice(0,5);
 const ciro=()=>S.sip.filter(o=>o.bg&&o.d&&o.d<4).reduce((a,o)=>a+o.t,0);
@@ -17,6 +17,8 @@ const yeniNo=()=>'SP-'+(1+Math.max(...S.sip.map(o=>+o.no.slice(3))));
 const sipAc=(c,it,kn,on=0,t=0,ko=0)=>{const no=yeniNo();if(it){t=Math.round(it.reduce((a,[i,q,f])=>a+q*f,0)*1.2);ko=it.reduce((a,x)=>a+x[1],0);it.forEach(x=>{const p=P(x[0]);p.st=Math.max(0,p.st-x[1])})}const as=c.b+t>c.l,d=as||on?0:1,o={no,c:c.id,ko,t,d,z:saat(),kn,kl:it?it.length:3,bg:1,it:it||null,nt:''};S.sip.unshift(o);c.son='Bugün';if(!d)S.ony.unshift(['a'+Date.now(),as?'limit':'siparis',as?'Cari limit aşımı':'Yeni sipariş',c.n,`${no} · ${ko} koli · ${tl(t)}`,no]);else c.b+=t;return o};
 const stokGeri=o=>(o.it||[]).forEach(x=>{const p=P(x[0]);if(p)p.st+=x[1]});
 const sipIptal=o=>{if(o.d>2)return;const c=C(o.c);if(o.d)c.b=Math.max(0,c.b-o.t);if(!c.b)c.g=0;stokGeri(o);o.d=4;S.ony=S.ony.filter(a=>a[5]!==o.no)};
+/* tekstil modeli ve teklif kalemi de siparişte ürün gibi görünür */
+const EKP=i=>{const v=S.vr.find(v=>v.id===i);if(v)return {id:i,n:v.n,g:v.g,b:'adet',sku:v.k,kat:'Tekstil',p:v.f,l:v.f,st:0,min:0};if(/^TKF/.test(i||'')){const [n,j]=i.split('/'),t=S.tk.find(t=>t.no===n),k=t&&t.kl[+j];return {id:i,n:k?k[0]:'Teklif kalemi',g:k&&k[5]||BOSF,b:k?k[4]:'adet',sku:n,kat:'Proje',p:k?k[3]:0,st:0,min:0}}};
 const kats=()=>[...new Set(S.pr.map(p=>p.kat))];
 const yeniSku=()=>'TR-'+(1+Math.max(800,...[...S.pr,...ESK('pr')].map(p=>+(/^TR-(\d+)$/.exec(p.sku)||[0,0])[1])));
 const urunEkle=x=>{const p=Object.assign({id:'u'+Date.now(),sku:yeniSku(),kat:'Genel',min:10,b:'koli',g:BOSF,on:1,st:0},x);p.l=p.l||Math.round(p.p*1.12);S.pr.unshift(p);return p};
@@ -28,8 +30,8 @@ const saha=()=>(bul(S.ek,'e2')||bul(ESK('ek'),'e2')||{n:'Elif Kaya'}).n;
 /* fotoğraf: telefondan çekilen büyük resim küçültülür, kayıtla birlikte durur */
 const BOSF="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' fill='%23eef2f7'/%3E%3Cpath d='M24 29h7l4-5h10l4 5h7a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4V33a4 4 0 0 1 4-4z' fill='none' stroke='%2394a3b8' stroke-width='3'/%3E%3Ccircle cx='40' cy='42' r='8' fill='none' stroke='%2394a3b8' stroke-width='3'/%3E%3C/svg%3E";
 const kucult=(f,cb,kare)=>{const u=URL.createObjectURL(f),m=new Image();m.onload=()=>{const k=Math.min(1,420/Math.max(m.width,m.height)),n=Math.min(m.width,m.height),w=kare?200:Math.round(m.width*k),h=kare?200:Math.round(m.height*k),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);kare?x.drawImage(m,(m.width-n)/2,(m.height-n)/3,n,n,0,0,w,h):x.drawImage(m,0,0,w,h);URL.revokeObjectURL(u);cb(c.toDataURL('image/jpeg',.82))};m.onerror=()=>{URL.revokeObjectURL(u);cb(null)};m.src=u};
-const sipKarar=(o,ev)=>{if(o&&!o.d){o.d=ev?1:4;if(ev)C(o.c).b+=o.t;else stokGeri(o)}S.ony=S.ony.filter(a=>!o||a[5]!==o.no)};
-const onyKarar=(a,ev)=>{const o=O(a[5]);if(o)sipKarar(o,ev);S.ony=S.ony.filter(x=>x[0]!==a[0]);if(ev&&a[1]==='fiyat'){const p=P(a[5]);p.p=Math.round(p.p*.92)}if(ev&&a[1]==='iade'){const m=C(a[5]);m.b=Math.max(0,m.b-14200)}return `${a[3]}: ${low(a[2])} ${ev?'onaylandı':'reddedildi'}`};
+const sipKarar=(o,ev)=>{if(o&&!o.d){const x=S.ony.find(a=>a[5]===o.no);if(!x)S.kg.unshift([saat(),'Sipariş',C(o.c).n,o.no+' · '+tl(o.t),ev?1:0]);o.d=ev?1:4;if(ev)C(o.c).b+=o.t;else stokGeri(o)}S.ony=S.ony.filter(a=>!o||a[5]!==o.no)};
+const onyKarar=(a,ev)=>{const o=O(a[5]);if(o)sipKarar(o,ev);S.ony=S.ony.filter(x=>x[0]!==a[0]);if(ev&&a[1]==='fiyat'){const p=P(a[5]);p.p=Math.round(p.p*.92)}if(a[1]==='iade'){const m=C(a[5]),x=S.ia.find(i=>i.no===a[6]);if(x)x.d=ev?1:2;if(ev&&m&&x)m.b=Math.max(0,m.b-x.t)}S.kg.unshift([saat(),a[2],a[3],a[4],ev?1:0]);S.kg=S.kg.slice(0,40);return `${a[3]}: ${low(a[2])} ${ev?'onaylandı':'reddedildi'}`};
 const tahAl=(c,n,tur='Nakit',kim='Murat Kaya')=>{n=Math.min(n,c.b);S.tahs+=n;S.th.unshift([c.n,n,tur,saat(),kim]);c.b-=n;if(!c.b)c.g=0;(c.h=c.h||[]).unshift([tur+' tahsilat','Bugün '+saat(),n]);return n};
 /* telefondaki resim ekranlardan gelen cümlenin veride karşılığı */
 function isle(t){let m;

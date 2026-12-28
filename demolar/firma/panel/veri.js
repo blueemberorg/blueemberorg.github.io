@@ -28,7 +28,9 @@ const MU=[
 ['c10','İç Anadolu Lojistik','Eskişehir','Can Yılmaz',72800,250000,'Dün',0],
 ['c11','Akdeniz Gıda Ticaret','Antalya','Selin Öztürk',61500,180000,'3 gün önce',0],
 ['c12','Trakya Tedarik','Tekirdağ','Selin Öztürk',27900,100000,'Dün',0]
-].map(a=>({id:a[0],n:a[1],il:a[2],rep:a[3],b:a[4],l:a[5],son:a[6],g:a[7],h:null}));
+].map(a=>({id:a[0],n:a[1],il:a[2],rep:a[3],b:a[4],l:a[5],son:a[6],g:a[7],h:null,zy:{c1:'09:40',c2:'10:50'}[a[0]]||''}));
+/* görev: iş, bitti mi, öncelik, saat, yer, telefonda açılacak ekran */
+const GV={e1:[['SP-98241 siparişini hazırla, 34 koli',0,'Acil','11:30','Rampa 2, koridor B','ac:p-siparis-detay|SP-98241'],['Giriş kontrolü, Ege Lojistik',0,'Yüksek','13:00','Rampa 1','ac:d-form|mk'],['A3 koridoru raf sayımı',0,'Normal','15:00','Koridor A3','go:d-sayim'],['34 DKM 890 aracını yükle',0,'Normal','16:30','Peron 4','go:s8'],['Gün başı kontrol formu',1,'Normal','08:10','Merkez depo',''],['Soğuk oda ölçümü',1,'Normal','09:00','Soğuk oda','']],e2:[['Bereket Süpermarket ziyareti',0,'Yüksek','10:30','Nilüfer','go:g06'],['Yıldız Market tahsilatı',1,'Normal','09:40','Nilüfer','']],e3:[['PK-409 partisini paletle',0,'Normal','14:00','Hat 2','']],e6:[['P-2611-14 numunesini ölç',0,'Yüksek','12:30','Laboratuvar','go:s1']],e7:[['Fırın 2 kavurmasını bitir',0,'Yüksek','14:30','Fırın 2','go:s1']]};
 const EK=[
 ['e1','Ahmet Yılmaz','Depo sorumlusu','Depo','ahmet','Sipariş SP-98241 paketleniyor',7,12,'Çalışıyor','08:02'],
 ['e2','Elif Kaya','Saha satış','Saha','elif','Nilüfer müşteri ziyareti',9,10,'Sahada','08:15'],
@@ -39,7 +41,7 @@ const EK=[
 ['e7','Cemal Usta','Üretim ustası','Üretim','cemal','Kavurma hattı 1',6,7,'Çalışıyor','07:45'],
 ['e8','Emre Şahin','Depo personeli','Depo','','',0,0,'İzinli','']
 ].map(a=>({id:a[0],n:a[1],r:a[2],bl:a[3],f:'',is:a[5],t:a[6],m:a[7],d:a[8],gr:a[9],
- y:{Depo:[1,1,1,0,0],Saha:[1,0,1,1,0],'Üretim':[0,1,1,0,0],Ofis:[1,1,1,1,1]}[a[3]],gv:[]}));
+ y:{Depo:[1,1,1,0,0],Saha:[1,0,1,1,0],'Üretim':[0,1,1,0,0],Ofis:[1,1,1,1,1]}[a[3]],gv:GV[a[0]]||[]}));
 const TP={yn:['Evet / Hayır','check_box'],num:['Sayı','123'],sec:['Çoktan seçim','checklist'],bar:['Barkod / metin','barcode_scanner'],foto:['Fotoğraf','photo_camera'],isi:['Sıcaklık','thermostat'],imza:['İmza','draw'],metin:['Metin','notes'],konum:['Konum','location_on'],tarih:['Tarih ve saat','calendar_month']};
 const q=(l,t,z=1,x={})=>Object.assign({l,t,z,ip:''},x);
 const FM=[
@@ -65,7 +67,7 @@ const kurSip=()=>{const L=[
  const D=[1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,0,0,0],M=['c2','c11','c1','c8','c5','c10','c9','c12','c6','c3','c4','c7'],T=[21300,16900,9800,27650,38200,12450,18700,44100,7650,29900,15200,33800];
  D.forEach((d,i)=>L.push(['SP-'+(98232-i),M[i%12],Math.max(4,Math.round((T[(i*5)%12]+i*50)/560)+i%5),T[(i*5)%12]+i*50,d,(i<14?'Dün ':'22 Ekim ')+String(17-i%9).padStart(2,'0')+':'+String((i*17)%60).padStart(2,'0'),['Bayi uygulaması','Saha satış','Telefon'][i%3],3+i%7]));
  return L.map((a,i)=>({no:a[0],c:a[1],ko:a[2],t:a[3],d:a[4],z:a[5],kn:a[6],kl:(KLM[a[0].slice(3)]||[]).length||a[7],bg:i<9?1:0,it:(KLM[a[0].slice(3)]||[]).map(([u,q])=>[u,q,PR.find(p=>p.id===u).p]),nt:''}))};
-const kalem=o=>{if(o.it&&o.it.length)return o.it;/* kalemler sipariş tutarına birebir denk gelir: son satırda koli iskontosu */
+const kalem=o=>{if(o.it&&o.it.length)return o.it;if(o.vr)return [[o.vr[0],o.vr[2],o.vr[3]]];if(o.tk){const t=S.tk.find(t=>t.no===o.tk);if(t)return t.kl.map((k,j)=>[t.no+'/'+j,k[2],Math.round(k[3]*(1-t.is/100))])}/* kalemler sipariş tutarına birebir denk gelir: son satırda koli iskontosu */
  const a=o.t/1.2;let k=0;const I=[];const s=+o.no.replace(/\D/g,'')%PR.length||0,n=Math.min(o.kl,4);for(let i=0;i<n;i++){const p=PR[(s+i*5)%PR.length],h=a*(i===n-1?1:[.42,.3,.2][i]),r=(i===n-1?a-k:h),m=Math.max(1,(i===n-1?Math.ceil:Math.floor)(r/p.p));I.push([p.id,m,p.p]);k+=m*p.p}return I};
 const KY=[
 ['LOT-2611-07','mk','Ahmet Yılmaz','Bugün 13:18',2,'Nem %8,4, sınır %7',[['Tedarikçi','Ege Lojistik A.Ş.'],['İrsaliye no','IRS-9021'],['Kabul miktarı','1.450 kg'],['Araç sıcaklığı','4 °C'],['Nem oranı','%8,4',1],['Ambalaj durumu','Temiz'],['Etiket okunaklı','Hayır',1]]],
@@ -79,7 +81,7 @@ const KY=[
 ['LOT-2610-97','ay','Can Yılmaz','Dün',0,'',[['Araç plakası','16 NV 128'],['Yüklenen koli','118 koli']]]
 ].map(a=>({no:a[0],f:a[1],k:a[2],z:a[3],s:a[4],u:a[5],c:a[6],d:a[4]?0:1}));
 const TH=[['Örnek Gıda Toptan',32400,'Havale','13:10','Selin Öztürk'],['Kardeşler Market',11000,'Nakit','12:15','Elif Kaya'],['Ege Toptan',20000,'Çek','11:30','Burak Koç'],['Bereket Süpermarket',19000,'Kart','10:05','Selin Öztürk'],['Yıldız Market',10000,'Nakit','09:40','Elif Kaya']];
-const TOHUM=()=>JSON.parse(JSON.stringify({v:8,gir:0,firma:'Firmanız',alt:'Yönetim Paneli',renk:'#1d4ed8',tel:'0224 000 00 00',sube:0,tahs:92400,th:TH,pr:PR,mu:MU,ek:EK,fm:FM,as:AS,ky:KY,sip:kurSip(),
- ony:[['a1','limit','Cari limit aşımı','Marmara Dağıtım A.Ş.','SP-98239 · 84.500 TL · limiti 14.500 TL aşıyor','SP-98239'],['a2','izin','İzin talebi','Ahmet Yılmaz','3 gün yıllık izin, 26-28 Ekim'],['a3','fiyat','Ek iskonto isteği','Palet Streç Film 23µ','Marmara bölgesi için %8 ek iskonto','u3'],['a4','iade','Hasarlı iade','Ege Toptan','4 koli hasarlı ürün, 14.200 TL','c5']],
+const TOHUM=()=>JSON.parse(JSON.stringify(Object.assign(TOHUM2(),{v:9,gir:0,firma:'Firmanız',alt:'Yönetim Paneli',renk:'#1d4ed8',tel:'0224 000 00 00',sube:0,tahs:92400,th:TH,pr:PR,mu:MU,ek:EK,fm:FM,as:AS,ky:KY,sip:kurSip(),
+ ony:[['a1','limit','Cari limit aşımı','Marmara Dağıtım A.Ş.','SP-98239 · 84.500 TL · limiti 14.500 TL aşıyor','SP-98239'],['a2','izin','İzin talebi','Ahmet Yılmaz','3 gün yıllık izin, 26-28 Ekim'],['a3','fiyat','Ek iskonto isteği','Palet Streç Film 23µ','Marmara bölgesi için %8 ek iskonto','u3'],['a4','iade','Hasarlı iade','Kardeşler Market','4 koli Palet Streç Film, 2.720 TL','c4','IAD-1044']],
  bil:[['shopping_cart','Örnek Gıda Toptan sipariş verdi','62 koli, 32.800 TL','13:50','siparis/SP-98240',1],['fact_check','Nem sınırı aşıldı: LOT-2611-07','Ahmet Yılmaz, mal kabul formu','13:18','formlar/kayit/LOT-2611-07',1],['payments','Elif Kaya tahsilat girdi','Kardeşler Market, 11.000 TL','12:15','bayi/c4',1],['warning','6 ürün kritik stokta','Streç film, karton koli ve 4 ürün','09:00','urun',0]],
- mod:{bayi:1,saha:1,form:1,depo:1,odeme:1,kampanya:0,uretim:1,efatura:0,ihracat:0},gor:0}));
+ mod:{bayi:1,saha:1,form:1,depo:1,odeme:1,kampanya:1,uretim:1,tekstil:1,proje:1,servis:1,abonelik:1,efatura:1,ihracat:0},gor:0})));
