@@ -20,6 +20,7 @@
     { key: 'usta', id: 'usta', ref: 1, tag: 'Restoran & Sadakat', accent: '#920012', glow: 'rgba(146,0,18,.26)', title: 'Usta Çiğköfte', desc: 'Kendi siparişi, damga kartı ve restoran paneli.' },
     { key: 'egitim', id: 'tekamul', ref: 1, tag: 'Eğitim & Video Ders', accent: '#9a7b2d', glow: 'rgba(200,164,80,.32)', title: 'Tekamül Akademisi', desc: 'Video dersler, abonelik ve içerik yönetim paneli.' },
     { key: 'yemek', id: 'super', no: 1, img: 'super-yemek', tag: 'Yemek & Teslimat', accent: '#16a34a', glow: 'rgba(22,163,74,.28)', title: 'Yemek ve Market', desc: 'Restoran listesi, menü, sepet, kurye ve canlı takip.' },
+    { key: 'gunes', id: 'gunes', no: 7, tag: 'Üretim Takibi', accent: '#0f7490', glow: 'rgba(15,116,144,.28)', title: 'Güneş Kuruyemiş', desc: 'Mal kabulden sevkiyata aşama aşama üretim takibi.' },
     { key: 'eticaret', id: 'anka', no: 1, tag: 'E-ticaret & Mağaza', accent: '#15803d', glow: 'rgba(21,128,61,.28)', title: 'Anka Gıda', desc: 'Ürün vitrini, kampanya, sepet ve hızlı ödeme.' },
     { key: 'dugun', id: 'dugun', tag: 'Rezervasyon & Teklif', accent: '#db2777', glow: 'rgba(219,39,119,.28)', title: 'Düğünüm', desc: 'Mekan arama, teklif alma, kupon ve geri sayım.' },
     { key: 'toptan', id: 'meyve', tag: 'Toptan Sipariş', accent: '#9f1239', glow: 'rgba(159,18,57,.26)', title: 'Taze Toptan', desc: 'Kasa fiyatı, sepet, ödeme ve sevkiyat takibi.' },
@@ -37,7 +38,13 @@
       h('span', null, 'Demoyu aç'));
   };
   window.RefEtiket = function (p) { return p.g.ref ? h('span', { className: 'gs-ref' }, 'Referans') : null; };
+  // üç düğme: arayüz sayfası, uygulama demosu, web demosu (/demolar/demo.js)
   window.DemoyuGor = function (p) {
-    return h('button', { type: 'button', className: 'gs-btn', onClick: function () { ac(p.g); }, 'aria-label': p.g.title + ' demosunu gör' }, 'Demoyu gör');
+    var d = (window.DEMO_L || {})[p.g.id] || {}, dur = function (e) { e.stopPropagation(); };
+    var u = p.g.id === 'genel' ? '/firma-uygulamasi/ekranlar/' : '/demolar/arayuz/' + p.g.id + '/';
+    var b = function (m, t) { return h('button', { type: 'button', onClick: function () { window.DEMO_AC && window.DEMO_AC(p.g.id, m, m === 'tel' ? p.g.no : null); }, 'aria-label': p.g.title + ': ' + t }, t); };
+    return h('div', { className: 'ar-b', onMouseDown: dur },
+      h('a', { className: 'ar-1', href: u, draggable: false, 'aria-label': p.g.title + ' arayüzünü gör' }, 'Arayüzü gör'),
+      b('tel', 'Uygulama demosunu gör'), d.web ? b('web', 'Web demosunu gör') : null);
   };
 })();

@@ -359,3 +359,118 @@ button.tab:focus-visible,.gd:focus-visible,.arr:focus-visible{outline:2px solid 
 .ggrid .gcard{flex:none;scroll-snap-align:start}
 .gbilgi{flex-direction:column;align-items:flex-start}
 }
+
+.sorn{margin:64px 0 28px}.sorn h3{font-size:clamp(24px,2.6vw,34px);font-weight:800;letter-spacing:-.03em}.sorn p{color:var(--mut);font-size:16.5px;margin-top:4px}
+.ggrid.hep.uc{grid-template-columns:repeat(3,220px);justify-content:start}
+.stum{margin-top:40px}.stum a{font-weight:700;font-size:16px;color:var(--ink);text-decoration:underline;text-decoration-color:#68cec0;text-decoration-thickness:2px;text-underline-offset:6px}
+#referanslar .gcard .ar-b{margin-top:14px}
+
+/* 28.12: telefonda sık ve yan yana düzen */
+@media(max-width:760px){
+.firma-page section{padding:32px 0}
+.firma-page .wrap{padding:0 16px}
+.firma-page .sec-head{gap:10px;margin-bottom:20px}
+.firma-page .sec-head h2,.firma-page .chead .h,.firma-page .fqg .h,.firma-page .bd-h h2{font-size:29px;line-height:1.08;margin-top:8px}
+.firma-page .sec-head p,.firma-page .chead p,.firma-page .bd-h p,.firma-page .fqg .lead{font-size:15px;line-height:1.5;margin-top:0}
+.firma-page .chead p{margin-top:10px}
+.firma-page .eyebrow{font-size:11.5px}
+.firma-page .btn{font-size:14.5px;padding:13px 18px}
+/* giriş */
+.firma-page .hero{padding:26px 0 36px}
+.firma-page .hero>.wrap>.pill{font-size:12px;padding:7px 12px;line-height:1.35}
+.firma-page .hero h1{font-size:clamp(33px,9.6vw,42px);line-height:1.03;margin-top:16px}
+.firma-page .bar{width:72px;height:4px;margin-top:16px}
+.firma-page .hero .lead{font-size:15.5px;line-height:1.5;margin-top:14px}
+.firma-page .ask{margin-top:20px;border-radius:20px;padding:14px 14px 12px}
+.firma-page .ask textarea{font-size:16px;min-height:104px}
+.firma-page .ask small{font-size:12px;line-height:1.4}
+.firma-page .ask .btn{width:100%;min-height:46px}
+.firma-page .chips,.firma-page .more{display:grid;grid-auto-flow:column;grid-template-rows:auto auto;grid-auto-columns:max-content;justify-content:start;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px -16px 0;padding:3px 16px 8px;max-width:none}
+.firma-page .chips::-webkit-scrollbar,.firma-page .more::-webkit-scrollbar{display:none}
+.firma-page .chip,.firma-page .more span{min-height:40px;display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;font-size:13.5px;box-shadow:inset 0 0 0 1px var(--line);font-weight:600}
+.firma-page .chip.on{box-shadow:none}
+.firma-page .htabs{margin-top:20px;padding:4px 16px;gap:6px}
+.firma-page .tab,.firma-page .htabs .tab{padding:8px 14px;font-size:13.5px;min-height:40px}
+.firma-page .htabs + .rail{margin-top:12px;gap:14px;padding:6px 16px 10px;scroll-padding-inline:16px}
+.firma-page .rail>div{width:164px}
+.firma-page .rail .ph{width:164px;height:340px;border-radius:26px;padding:5px}.firma-page .rail .ph .sc{border-radius:21px}
+.firma-page .rail .ph .sc:before{width:48px;height:15px;top:6px}
+.firma-page .rail .cap{margin-top:12px}.firma-page .rail .cap b{font-size:15.5px}.firma-page .rail .cap span{font-size:12.5px;line-height:1.4}.firma-page .rail .cap small{font-size:12px}
+.firma-page .railbar{padding:0 16px;margin-top:6px}.firma-page .arr{width:44px;height:44px}
+.firma-page .callout{margin-top:18px;border-radius:20px;padding:18px;gap:14px}
+.firma-page .callout p{font-size:20px}
+.firma-page .callout p + div{width:100%;gap:8px!important;flex-wrap:nowrap!important}.firma-page .callout .btn{flex:1;padding:12px 8px;font-size:13.5px}
+.firma-page .clients{padding:18px 0}.firma-page .clients p{font-size:11.5px;margin-bottom:12px}.firma-page .brands img{height:26px}.firma-page .brands .tr{gap:36px}
+/* ikişerli kartlar */
+.firma-page .trust,.firma-page .dgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.firma-page section:has(>.trust){padding:26px 0 6px!important}
+.firma-page .tc,.firma-page .dc{padding:14px;border-radius:18px}
+.firma-page .tc .ic,.firma-page .dc .ic{width:34px;height:34px;margin-bottom:10px;box-shadow:none}.firma-page .tc .ic .ms,.firma-page .dc .ic .ms{font-size:18px}
+.firma-page .tc b,.firma-page .dc b{font-size:15px;line-height:1.25;margin:0;display:block}
+.firma-page .tc p,.firma-page .dc p{font-size:13px;line-height:1.42;margin-top:5px}
+/* genel firma uygulaması */
+.firma-page .bd-h{gap:10px;margin-bottom:18px}
+.firma-page .bd-big{padding:20px 16px 0;gap:16px;border-radius:22px;margin:0}
+.firma-page .bd-big h3{font-size:22px;margin-bottom:6px}
+.firma-page .bd-big p{font-size:14px;line-height:1.45;margin-bottom:12px}
+.firma-page .bd-rol{flex-wrap:nowrap;gap:6px;margin-bottom:10px}
+.firma-page .bd-rol button{flex:1 1 auto;min-height:40px;padding:8px 6px;font-size:12.5px;white-space:nowrap}
+.firma-page .bd-act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.firma-page .bd-act .bd-b{width:auto;min-height:44px;padding:10px 2px;font-size:12.5px;letter-spacing:-.01em}
+.firma-page .bd-act .bd-b:last-child{grid-column:1/-1}
+.firma-page .bd-shot{height:216px}
+.firma-page .bd-shot .t{width:31%}
+/* referanslar */
+.firma-page #gtabs{margin:0 -16px 16px;padding:3px 16px;gap:6px}
+.firma-page .ggrid,.firma-page .ggrid.hep{gap:14px;margin:0 -16px;padding:4px 16px 8px;scroll-padding-inline:16px}
+.firma-page .ggrid .gcard{width:156px}
+.firma-page .ggrid .ph{width:156px;height:324px;border-radius:25px;padding:4.6px}.firma-page .ggrid .ph .sc{border-radius:20.5px}
+.firma-page .gcard .k{margin-top:12px;font-size:12.5px!important}.firma-page .ggrid .gcard b{font-size:16px;margin-top:2px}
+.firma-page #referanslar .gcard .ar-b{margin-top:9px;gap:6px}.firma-page .gcard .ar-b a,.firma-page .gcard .ar-b button{font-size:12.5px;letter-spacing:-.015em;white-space:nowrap;min-height:40px;padding:7px 2px}
+.firma-page .gbilgi{gap:12px;margin-bottom:18px}.firma-page .gbilgi h3,.firma-page .sorn h3{font-size:21px}.firma-page .gbilgi p,.firma-page .sorn p{font-size:14.5px}
+.firma-page .gbilgi>div:last-child{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}.firma-page .gbilgi .btn{padding:12px 6px;font-size:13px}.firma-page .gbilgi .btn:first-child{grid-column:1/-1}
+.firma-page .sorn{margin:34px 0 14px}.firma-page .stum{margin-top:18px}.firma-page .stum a{font-size:14.5px}
+/* 3 adım */
+.firma-page .stepnav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.firma-page .sn{flex-direction:column;gap:6px;text-align:center;padding:10px 4px;border-radius:16px;font-size:12.5px;line-height:1.25}
+.firma-page .sn b{width:26px;height:26px;font-size:13px}
+.firma-page .stage{padding:16px;gap:18px;border-radius:20px}
+.firma-page .pane h3{font-size:22px;line-height:1.15}.firma-page .pane p.d{font-size:14.5px;line-height:1.45;margin:6px 0 14px}
+.firma-page .roles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.firma-page .role{flex-wrap:wrap;gap:8px 0;padding:11px;border-radius:15px;justify-content:space-between}
+.firma-page .role .ri{width:32px;height:32px;border-radius:10px}.firma-page .role .ri .ms{font-size:18px}
+.firma-page .role .tg{order:1;transform:scale(.82);transform-origin:100% 50%}.firma-page .role>div:nth-child(2){order:2;flex:1 0 100%}
+.firma-page .role b{font-size:14px;line-height:1.25}.firma-page .role small{font-size:12.5px;line-height:1.35;display:block}
+.firma-page .builder{padding:12px;border-radius:16px}.firma-page .builder>div:first-child b{font-size:16px!important}.firma-page .fq{padding:8px 10px;margin-bottom:6px;font-size:14px;gap:9px}.firma-page .fq .qi{width:30px;height:30px}.firma-page .tag{font-size:11.5px;padding:4px 8px}.firma-page .rule{font-size:12.5px;gap:6px}
+.firma-page .store{padding:12px;gap:12px}.firma-page .appic{width:54px;height:54px;font-size:27px;border-radius:15px}
+.firma-page .brand{gap:14px}.firma-page .inp{width:180px;font-size:16px}
+.firma-page .stage>.ph{width:176px;height:365px;border-radius:28px;padding:5px;margin:0 auto}.firma-page .stage>.ph .sc{border-radius:23px}.firma-page .stage>.ph .sc:before{width:52px;height:16px;top:7px}
+/* yana kaydırılan kartlar */
+.firma-page #ftabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 12px;padding:3px 16px;gap:6px}.firma-page #ftabs::-webkit-scrollbar{display:none}.firma-page #ftabs .tab{flex:none}
+.firma-page .fgrid,.firma-page .proc,.firma-page .gain,.firma-page .qa,.firma-page .pk{display:flex;align-items:stretch;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;margin:0 -16px;padding:4px 16px 14px;scrollbar-width:none}
+.firma-page .fgrid::-webkit-scrollbar,.firma-page .proc::-webkit-scrollbar,.firma-page .gain::-webkit-scrollbar,.firma-page .qa::-webkit-scrollbar,.firma-page .pk::-webkit-scrollbar{display:none}
+.firma-page .fgrid>*,.firma-page .qa>*{flex:0 0 78%;scroll-snap-align:start}.firma-page .proc>*,.firma-page .gain>*{flex:0 0 60%;scroll-snap-align:start}.firma-page .pk>*{flex:0 0 84%;scroll-snap-align:start}
+.firma-page .fgrid{align-items:flex-start}
+.firma-page .fcol,.firma-page .pc,.firma-page .gn,.firma-page .qa>div{padding:16px;border-radius:18px}
+.firma-page .fcol h4{font-size:16px;gap:8px}.firma-page .fcol h4 small{white-space:nowrap;font-size:11.5px;padding:3px 8px}.firma-page .fcol ul{margin-top:8px}.firma-page .fcol li{font-size:14px;padding:6px 0;gap:8px}.firma-page .fcol li .ms{font-size:18px}
+.firma-page .note{font-size:13.5px;margin-top:8px}
+.firma-page .pc .no{width:32px;height:32px;font-size:14px}.firma-page .pc .w{margin-top:10px;font-size:11.5px}.firma-page .pc b,.firma-page .gn b,.firma-page .qa b{font-size:16px;line-height:1.25}.firma-page .pc p,.firma-page .gn p,.firma-page .qa p{font-size:13.5px;line-height:1.45}
+.firma-page .pc{display:flex;flex-direction:column}.firma-page .pc p{flex:1}.firma-page .pc .out{font-size:12.5px;margin-top:10px;padding:7px 10px}
+.firma-page .gn .n{font-size:22px}.firma-page .gn b{margin-top:4px}.firma-page .gn i{margin-top:10px}
+.firma-page .qa small{display:none}.firma-page .qa b{margin-top:0}
+.firma-page .pk{padding-top:18px}.firma-page .pkc{padding:20px 18px;border-radius:20px}.firma-page .pkc .badge{left:18px}.firma-page .pkc h3{font-size:19px}.firma-page .pkc .pr{font-size:25px;margin-top:8px}.firma-page .pkc p.d{font-size:14px}.firma-page .pkc .dur{margin-top:8px;font-size:13.5px}.firma-page .pkc ul{margin:12px 0 16px;gap:7px}.firma-page .pkc li{font-size:14px}
+.firma-page .mods{gap:7px;margin-top:16px}.firma-page .mod{padding:9px 10px;font-size:13px;border-radius:13px;min-height:44px;gap:8px}.firma-page .mod .bx{width:20px;height:20px}.firma-page .pickrow{margin-top:14px;gap:8px}
+/* panel, kendi adınız, tablo, form */
+.firma-page .panel{padding:20px 16px;gap:18px;border-radius:22px}.firma-page .panel h2{font-size:26px}.firma-page .panel p{font-size:14.5px;margin-top:8px}.firma-page .panel ul{margin-top:12px;gap:6px}.firma-page .panel li{font-size:14px}.firma-page .browser{border-radius:12px}.firma-page .browser .top{height:26px;padding:0 10px}.firma-page .browser .top i{width:7px;height:7px}.firma-page .browser .top b{font-size:11px;margin-left:6px}
+.firma-page .wl{gap:22px}.firma-page .wl h2{font-size:29px!important}.firma-page .wl p{font-size:15px!important;margin-top:8px!important}.firma-page .wl h5{margin-top:16px;font-size:11.5px}.firma-page .wl ul{margin-top:4px}.firma-page .wl li{font-size:14px;padding:7px 0}
+.firma-page .wl .ph{width:176px!important;height:365px;border-radius:28px;padding:5px}.firma-page .wl .ph .sc{border-radius:23px}.firma-page .wl .ph .sc:before{width:52px;height:16px;top:7px}.firma-page .themes{margin-top:14px;gap:8px}.firma-page .themes span{padding:8px 13px;font-size:13px}
+.firma-page .skg,.firma-page .icg{margin:16px -16px 0;padding:4px 16px 12px;gap:10px;scroll-padding-inline:16px}.firma-page .icg>*{flex-basis:78%}.firma-page .ik{padding:16px;border-radius:18px}.firma-page .ik h3{font-size:18px}.firma-page .ik .lg{width:44px;height:44px}.firma-page .ik p{font-size:14px;margin-top:12px}
+.firma-page .itb{margin-top:18px}.firma-page .its{margin:0 -16px;padding:0 16px}.firma-page .its button{min-height:44px;font-size:14px;padding:9px 10px}.firma-page .isr{padding:12px 4px}.firma-page .marq{margin-top:10px}.firma-page .marq span{font-size:13px;padding:7px 13px 7px 7px}
+.firma-page th,.firma-page td{padding:10px 11px;font-size:13px;min-width:112px}
+.firma-page .fqg{gap:18px}.firma-page .fql{gap:8px}.firma-page .fql button{padding:14px 16px;font-size:15px}.firma-page .fql p{padding:0 16px 16px;font-size:14px}
+.firma-page .fwrap{gap:22px}.firma-page .fwrap h2{font-size:27px}.firma-page .fwrap .lead{font-size:15px;margin-top:10px}.firma-page .fwrap ul{margin-top:14px;gap:9px}.firma-page .fwrap li{font-size:14.5px}.firma-page .fcard{padding:18px 16px;border-radius:20px}.firma-page .fcard input,.firma-page .fcard select,.firma-page .fcard textarea{font-size:16px}
+.firma-page .wa-float{width:46px;height:46px;font-size:13px;right:14px;bottom:18px}
+.firma-page footer{padding:28px 0 76px}
+.firma-page .svc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.firma-page .svc>div{padding:14px;border-radius:18px}.firma-page .svc .ms{width:34px;height:34px;font-size:18px;margin-bottom:10px;box-shadow:none}.firma-page .svc b{font-size:15px;line-height:1.25}.firma-page .svc p{font-size:13px;line-height:1.42}
+.firma-page .rv{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;margin:0 -16px;padding:4px 16px 14px;scrollbar-width:none}.firma-page .rv::-webkit-scrollbar{display:none}.firma-page .rv>div{flex:0 0 78%;scroll-snap-align:start;padding:16px;border-radius:18px}.firma-page .rv .q{font-size:30px}.firma-page .rv p{font-size:14px;line-height:1.5;margin-top:8px}.firma-page .rv .who{margin-top:14px;font-size:14px}.firma-page .rv .who i{width:34px;height:34px;font-size:12px}
+}

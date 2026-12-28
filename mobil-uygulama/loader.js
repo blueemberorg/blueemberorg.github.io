@@ -1,5 +1,5 @@
 (function () {
-  var VERSION = '20261227a';
+  var VERSION = '20261227b';
   var files = [
     'phone.js',
     'techlogos.js',
