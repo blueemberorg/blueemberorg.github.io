@@ -7,7 +7,7 @@
     { label: 'Mobil Uygulama Hizmetleri', href: '/ajans' },
     { label: 'Sağlık Sektörü Çözümleri', href: '/saglik' },
     { label: 'Üretici ve Toptancı Çözümleri', href: '/firma-uygulamasi' },
-    { label: 'E-ticaret', href: '/eticaret' }
+    { label: 'Yemek ve Market', href: '/yemek-market-uygulamasi' }
   ];
 
   var patched = false;
